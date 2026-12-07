@@ -22,16 +22,16 @@ jobs:
         id: done
         run: |
           T=$(TZ=America/New_York date +%Y-%m-%d)
-          if [ "${{ inputs.force }}" != "true" ] && [ -f daily.json ] && grep -q "\"as_of\": \"$T\"" daily.json; then echo "skip=yes" >> $GITHUB_OUTPUT; else echo "skip=no" >> $GITHUB_OUTPUT; fi
+          if [ "${{ inputs.force }}" != "true" ] && [ -f spy/daily.json ] && grep -q "\"as_of\": \"$T\"" spy/daily.json; then echo "skip=yes" >> $GITHUB_OUTPUT; else echo "skip=no" >> $GITHUB_OUTPUT; fi
       - if: steps.done.outputs.skip == 'no'
         run: cd model && python build_daily.py ../out ${{ inputs.force && '--force' || '' }} > /dev/null
       - if: steps.done.outputs.skip == 'no'
         name: Publish
         run: |
           [ -f out/daily.json ] || exit 0
-          cp out/daily.json daily.json
+          cp out/daily.json spy/daily.json
           git config user.name "capitalrodeo-bot"; git config user.email "actions@users.noreply.github.com"
-          git add daily.json
+          git add spy/daily.json
           git diff --cached --quiet && exit 0
           git commit -q -m "daily $(TZ=America/Chicago date '+%Y-%m-%d')"
           for i in 1 2 3; do git pull -q --rebase && git push -q && break; sleep 5; done

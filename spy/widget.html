@@ -1,4 +1,4 @@
-<!-- CapitalRodeo SPY Outlook widget. Paste this whole block into Google Sites: Insert > Embed > Embed code. Suggested embed size: full width, about 1150 px tall. -->
+<!-- CapitalRodeo SPY Barometer widget. Paste this whole block into Google Sites: Insert > Embed > Embed code. Suggested embed size: full width, about 1150 px tall. -->
 <div id="crw" class="crw">
 <style>
 .crw{--bg:#0E1726;--panel:#16223A;--line:#26324A;--fg:#F4EFE6;--mut:#A9B4C7;--gold:#F2C14E;--bull:#5AA9FF;--bear:#FF7A45;--neu:#3A475F;
@@ -42,7 +42,7 @@
 .crw-foot{font-size:12px;color:#8A97AD;margin-top:16px;display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap}
 .crw-err{color:var(--bear);font-size:14px;margin-top:10px}
 </style>
-<div class="crw-top"><div class="crw-brand">CAPITALRODEO · S&amp;P 500 OUTLOOK</div><div><span class="crw-pill" id="crw-pill">Loading</span> <span class="crw-upd" id="crw-upd"></span></div></div>
+<div class="crw-top"><div class="crw-brand">CAPITALRODEO · SPY BAROMETER</div><div><span class="crw-pill" id="crw-pill">Loading</span> <span class="crw-upd" id="crw-upd"></span></div></div>
 <div class="crw-h" id="crw-h">Loading today's outlook…</div>
 <p class="crw-sub" id="crw-sub"></p>
 <div class="crw-card">
@@ -74,7 +74,7 @@
 <div class="crw-foot"><span>Proprietary 12-factor model · Data: Yahoo Finance, may be delayed</span><span>Educational only. Not financial advice.</span></div>
 <script>
 (function(){
- var BASE='https://capitalguy.github.io/capitalrodeo-data/';
+ var BASE='https://capitalguy.github.io/capitalrodeo-data/spy/';
  var $=function(id){return document.getElementById(id)};
  var f0=function(v){return Math.round(v).toLocaleString('en-US')};
  var sg=function(v,d){return (v>0?'+':v<0?'−':'')+Math.abs(v).toFixed(d)};
