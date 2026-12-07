@@ -1,28 +1,98 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>CapitalRodeo Barometers</title>
+<title>Market Barometers · CapitalRodeo</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
 <style>
-body{margin:0;background:#0E1726;color:#F4EFE6;font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
-.w{max-width:880px;margin:0 auto;padding:48px 24px}
-.b{font-weight:700;letter-spacing:3px;color:#F2C14E;font-size:15px}
-h1{font-size:40px;margin:12px 0 8px}
-p{color:#A9B4C7;margin:0 0 28px;line-height:1.5}
-.g{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
-a.c,div.c{display:block;background:#16223A;border-radius:14px;padding:22px;color:#F4EFE6;text-decoration:none;border:1px solid #26324A}
-a.c:hover{border-color:#F2C14E}
-.c h2{font-size:20px;margin:0 0 6px}.c span{font-size:14px;color:#A9B4C7}
-.s{display:inline-block;font-size:12px;font-weight:600;padding:3px 9px;border-radius:999px;margin-bottom:12px}
-.live{background:#5AA9FF;color:#0E1726}.soon{background:#3A475F;color:#F4EFE6}
-.f{font-size:12px;color:#8A97AD;margin-top:32px}
-</style></head><body><div class="w">
-<div class="b">CAPITALRODEO</div>
-<h1>Market Barometers</h1>
-<p>Proprietary multi-indicator readings of the market, updated through the trading day.</p>
-<div class="g">
-<a class="c" href="https://live.capitalrodeo.com/spy/" target="_blank" rel="noopener"><span class="s live">Live</span><h2>SPY Barometer</h2><span>Next-session range, 12-factor composite and bull vs bear odds for the S&amp;P 500.</span></a>
-<div class="c"><span class="s soon">Coming soon</span><h2>Day Trading Barometer</h2><span>Intraday conditions for active traders.</span></div>
-<div class="c"><span class="s soon">Coming soon</span><h2>Swing Trading Barometer</h2><span>Multi-day setups and trend health.</span></div>
-<div class="c"><span class="s soon">Coming soon</span><h2>Long-Term Investment Barometer</h2><span>Valuation and trend for long-horizon investors.</span></div>
+html,body{margin:0;padding:0;background:transparent}
+.mb{--bg:#0E1726;--panel:#16223A;--line:#26324A;--fg:#F4EFE6;--mut:#A9B4C7;--gold:#F2C14E;--bull:#5AA9FF;--bear:#FF7A45;--neu:#3A475F;
+ width:1100px;background:var(--bg);color:var(--fg);font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;border-radius:18px;padding:36px;box-sizing:border-box;line-height:1.4}
+.mb *{box-sizing:border-box}
+.dsp{font-family:"Space Grotesk",Inter,sans-serif;font-weight:700}
+.mb-brand{letter-spacing:4px;color:var(--gold);font-size:18px}
+.mb h1{font-size:44px;margin:10px 0 6px;line-height:1.1}
+.mb-intro{color:var(--mut);font-size:17px;margin:0 0 26px;max-width:760px}
+.mb-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.mb-card{display:flex;flex-direction:column;background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:24px;color:var(--fg);text-decoration:none;min-height:250px;transition:border-color .15s}
+a.mb-card:hover{border-color:var(--gold)}
+.mb-pill{align-self:flex-start;font-size:13px;font-weight:600;padding:4px 11px;border-radius:999px;margin-bottom:14px}
+.mb-live{background:var(--bull);color:var(--bg)}.mb-soon{background:var(--neu);color:var(--fg)}
+.mb-card h2{font-size:28px;margin:0 0 6px}
+.mb-desc{color:var(--mut);font-size:15px;margin:0}
+.mb-stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:18px}
+.mb-stat{background:var(--bg);border-radius:12px;padding:12px}
+.mb-k{font-size:12px;color:var(--mut)}.mb-v{font-size:20px;margin-top:4px;white-space:nowrap}
+.mb-cta{margin-top:auto;padding-top:16px;color:var(--gold);font-weight:600;font-size:15px}
+.mb-upd{font-size:12px;color:var(--mut);margin-top:8px}
+.mb-foot{font-size:13px;color:#8A97AD;margin-top:22px;display:flex;justify-content:space-between}
+</style></head><body>
+<div id="mb-fit"><div class="mb" id="mb">
+<div class="mb-brand dsp">CAPITALRODEO</div>
+<h1 class="dsp">Market Barometers</h1>
+<p class="mb-intro">Proprietary multi-indicator readings of the market, updated through the trading day. Each barometer weighs trend, momentum, volume and volatility, and says where the edge is, and where it isn't.</p>
+<div class="mb-grid">
+ <a class="mb-card" data-page="spy" href="https://www.capitalrodeo.com/market-barometers/spy-baro" target="_top">
+  <span class="mb-pill mb-live">Live</span>
+  <h2 class="dsp">SPY Barometer</h2>
+  <p class="mb-desc">Today's range map, 12-factor gauge, premarket pulse and bull vs bear odds for the S&amp;P 500.</p>
+  <div class="mb-stats">
+   <div class="mb-stat"><div class="mb-k">S&amp;P 500</div><div class="mb-v dsp" id="mb-px">—</div></div>
+   <div class="mb-stat"><div class="mb-k">Gauge</div><div class="mb-v dsp" id="mb-g">—</div></div>
+   <div class="mb-stat"><div class="mb-k">Verdict</div><div class="mb-v dsp" id="mb-vd">—</div></div>
+  </div>
+  <div class="mb-upd" id="mb-upd"></div>
+  <div class="mb-cta">Open the SPY Barometer →</div>
+ </a>
+ <a class="mb-card" data-page="day" href="https://www.capitalrodeo.com/market-barometers/day-trading-baro" target="_top">
+  <span class="mb-pill mb-soon">Coming soon</span>
+  <h2 class="dsp">Day Trading Barometer</h2>
+  <p class="mb-desc">Intraday conditions for active traders: opening drive, range expansion and momentum through the session.</p>
+  <div class="mb-cta">Learn more →</div>
+ </a>
+ <a class="mb-card" data-page="swing" href="https://www.capitalrodeo.com/market-barometers/swing-trading-baro" target="_top">
+  <span class="mb-pill mb-soon">Coming soon</span>
+  <h2 class="dsp">Swing Trading Barometer</h2>
+  <p class="mb-desc">Multi-day setups and trend health for trades held from a few days to a few weeks.</p>
+  <div class="mb-cta">Learn more →</div>
+ </a>
+ <a class="mb-card" data-page="inv" href="https://www.capitalrodeo.com/market-barometers/investment-baro" target="_top">
+  <span class="mb-pill mb-soon">Coming soon</span>
+  <h2 class="dsp">Investment Barometer</h2>
+  <p class="mb-desc">Valuation, long-term trend and risk for investors with a horizon of years, not days.</p>
+  <div class="mb-cta">Learn more →</div>
+ </a>
 </div>
-<div class="f">Educational only. Not financial advice. Market data from Yahoo Finance, may be delayed.</div>
-</div></body></html>
+<div class="mb-foot"><span>Proprietary models · capitalrodeo.com · Data: Yahoo Finance, may be delayed</span><span>Educational only. Not financial advice.</span></div>
+</div></div>
+<script>
+(function(){
+ var $=function(id){return document.getElementById(id)};
+ var inFrame=window.self!==window.top;
+ function fit(){var f=$('mb-fit'),w=$('mb');if(inFrame){document.documentElement.style.overflow='hidden';document.body.style.overflow='hidden'}
+  w.style.transform='none';var W=1100,H=w.offsetHeight,vw=document.documentElement.clientWidth||window.innerWidth,vh=window.innerHeight;
+  var s=vw/W;if(inFrame&&vh>0)s=Math.min(s,vh/H);if(!(s>0))s=1;
+  w.style.transformOrigin='top left';w.style.transform='scale('+s+')';f.style.width=(W*s)+'px';f.style.height=(H*s)+'px';f.style.margin='0 auto';f.style.overflow='hidden'}
+ // Links open the page on capitalrodeo.com in the same tab; if the embed box blocks that, they open in a new tab.
+ document.querySelectorAll('a.mb-card').forEach(function(a){a.addEventListener('click',function(e){
+  if(!inFrame)return; e.preventDefault(); var url=a.href, left=false;
+  window.addEventListener('pagehide',function(){left=true},{once:true});
+  try{window.top.location.href=url}catch(err){window.open(url,'_blank','noopener');return}
+  setTimeout(function(){if(!left&&document.visibilityState==='visible')window.open(url,'_blank','noopener')},2500);
+ })});
+ function word(v){return v>=6.5?'Bullish':v<=4.5?'Bearish':'Neutral'}
+ function load(){var t='?t='+Date.now();
+  Promise.all([fetch('spy/live.json'+t).then(function(r){return r.json()}),fetch('spy/daily.json'+t).then(function(r){return r.json()})]).then(function(x){
+   var L=x[0],D=x[1],pre=L.phase==='premarket';
+   if(pre){$('mb-px').textContent=(L.gap_pct>0?'+':L.gap_pct<0?'−':'')+Math.abs(L.gap_pct).toFixed(2)+'%';$('mb-px').previousElementSibling.textContent='Futures'}
+   else{var c=(L.last/L.prev_close-1)*100;$('mb-px').textContent=(c>0?'+':c<0?'−':'')+Math.abs(c).toFixed(2)+'%'}
+   $('mb-px').style.color=($('mb-px').textContent.charAt(0)==='+')?'var(--bull)':($('mb-px').textContent.charAt(0)==='−'?'var(--bear)':'var(--fg)');
+   $('mb-g').textContent=D.composite.toFixed(1)+' '+word(D.composite);
+   var a=D.p_up,b=D.p_up_weighted;$('mb-vd').textContent=(a>=60&&b>=50)?'Bulls':(a<=40&&b<=50)?'Bears':'No edge';
+   $('mb-upd').textContent='Updated '+L.updated_label;fit();
+  }).catch(function(){});
+ }
+ window.addEventListener('resize',fit);if(document.fonts&&document.fonts.ready)document.fonts.ready.then(fit);
+ fit();load();setInterval(load,5*60*1000);
+})();
+</script>
+</body></html>
