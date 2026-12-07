@@ -124,12 +124,13 @@
   }
   $('crw-err').hidden=true;
  }
+ function fail(msg){var e=$('crw-err');e.hidden=false;e.textContent=msg;$('crw-pill').textContent='Offline';$('crw-h').textContent='Live data is unavailable right now'}
  function load(){
   if(window.CRW_PREVIEW){render(window.CRW_PREVIEW.live,window.CRW_PREVIEW.daily);return}
   var t='?t='+Date.now();
   Promise.all([fetch(BASE+'live.json'+t).then(function(r){return r.json()}),fetch(BASE+'daily.json'+t).then(function(r){return r.json()}).catch(function(){return null})])
-  .then(function(x){render(x[0],x[1])})
-  .catch(function(){var e=$('crw-err');e.hidden=false;e.textContent='Live data is unavailable right now. Please try again in a few minutes.'});
+  .then(function(x){try{render(x[0],x[1])}catch(err){fail('Display error: '+err.message)}})
+  .catch(function(err){fail('Could not load the data ('+(err&&err.message||'network')+'). Please try again in a few minutes.')});
  }
  load(); setInterval(load,5*60*1000);
 })();
