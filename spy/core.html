@@ -1,0 +1,214 @@
+<div id="crw-fit"><div id="crw" class="crw">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<style>
+.crw{--bg:#0E1726;--panel:#16223A;--line:#26324A;--fg:#F4EFE6;--mut:#A9B4C7;--gold:#F2C14E;--bull:#5AA9FF;--bear:#FF7A45;--neu:#3A475F;
+ width:1200px;background:var(--bg);color:var(--fg);font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;border-radius:18px;padding:32px;box-sizing:border-box;line-height:1.35}
+.crw *{box-sizing:border-box}
+.crw .dsp{font-family:"Space Grotesk",Inter,sans-serif;font-weight:700}
+.crw-top{display:flex;justify-content:space-between;align-items:center;gap:12px}
+.crw-brand{letter-spacing:4px;color:var(--gold);font-size:18px}
+.crw-pill{font-size:14px;font-weight:600;padding:4px 12px;border-radius:999px;background:var(--neu)}
+.crw-pill.open{background:var(--bull);color:var(--bg)}.crw-pill.premarket{background:var(--gold);color:var(--bg)}
+.crw-upd{font-size:14px;color:var(--mut);margin-left:8px}
+.crw-h{font-size:36px;margin:16px 0 4px;line-height:1.1}
+.crw-sub{font-size:17px;color:var(--mut);margin:0 0 18px}
+.crw-card{background:var(--panel);border-radius:16px;padding:22px}
+.crw-k{font-size:14px;color:var(--mut)}
+.crw-lab{font-size:13px;letter-spacing:2px;color:var(--mut);text-transform:uppercase}
+.crw-v{font-size:34px;margin-top:6px;font-variant-numeric:tabular-nums}
+.crw-n{font-size:14px;color:var(--mut);margin-top:4px}
+.crw-g3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:16px}
+.crw-g2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:16px}
+.crw-map{position:relative;height:150px;margin:10px 6px 0}
+.crw-axis{position:absolute;left:0;right:0;top:66px;height:2px;background:#33415C}
+.crw-band{position:absolute;top:50px;height:34px;border:2px solid var(--gold);background:rgba(242,193,78,.16);border-radius:8px}
+.crw-exp{position:absolute;top:61px;height:12px;background:var(--bull);border-radius:6px}
+.crw-day{position:absolute;top:90px;height:8px;background:var(--fg);border-radius:4px}
+.crw-mk{position:absolute;transform:translateX(-50%);text-align:center;font-size:13px;color:var(--mut);white-space:nowrap}
+.crw-mk b{display:block;color:var(--fg);font-size:16px}
+.crw-tick{position:absolute;width:0;border-left:2px dashed var(--mut)}
+.crw-ends{display:flex;justify-content:space-between;font-size:13px;color:var(--mut)}
+.crw-legend{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:13px;color:var(--mut);margin-top:8px}
+.crw-sw{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:6px;vertical-align:-1px}
+.crw-bar{height:12px;background:var(--line);border-radius:6px;overflow:hidden;margin-top:6px}
+.crw-bar>div{height:100%;border-radius:6px}
+.crw-row{display:flex;justify-content:space-between;align-items:baseline;font-size:15px;margin-top:12px}
+.crw-cardh{font-size:28px;margin:6px 0 10px;line-height:1.1}
+.crw-gauge{display:flex;flex-direction:column;align-items:center}
+.crw-score{font-size:44px;line-height:1}
+.crw-tg{display:flex;flex-direction:column;gap:6px}
+.crw-tg>span{font-size:13px;color:var(--mut)}
+.crw-tiles{display:grid;gap:8px}
+.crw-t{height:64px;border-radius:10px;display:flex;flex-direction:column;align-items:center;justify-content:center}
+.crw-t b{font-family:"Space Grotesk",Inter,sans-serif;font-size:24px}.crw-t span{font-size:11px;font-weight:600}
+.crw-mini{background:var(--bg);border-radius:12px;padding:12px}
+.crw-mini .crw-v{font-size:26px}
+.crw-tug{display:flex;height:40px;border-radius:9px;overflow:hidden;margin-top:6px;position:relative;font-family:"Space Grotesk",Inter,sans-serif;font-weight:700;font-size:16px;color:var(--bg)}
+.crw-tug>div{display:flex;align-items:center;padding:0 12px;white-space:nowrap}
+.crw-tug i{position:absolute;top:0;bottom:0;border-left:2px dashed var(--bg)}
+.crw-plan{background:var(--bg);border-radius:12px;padding:14px 16px;margin-top:14px}
+.crw-plan div{font-size:15px;margin-top:6px}.crw-plan b{color:var(--gold);margin-right:10px}
+.crw-foot{font-size:13px;color:#8A97AD;margin-top:18px;display:flex;justify-content:space-between;gap:8px}
+.crw-err{color:var(--bear);font-size:15px;margin-top:10px}
+</style>
+<div class="crw-top"><div class="crw-brand dsp">CAPITALRODEO · SPY BAROMETER</div><div><span class="crw-pill" id="crw-pill">Loading</span><span class="crw-upd" id="crw-upd"></span></div></div>
+<div class="crw-h dsp" id="crw-h">Loading today's barometer…</div>
+<p class="crw-sub" id="crw-sub"></p>
+<div class="crw-card">
+ <div class="crw-k">Today's range map (S&amp;P 500 points)</div>
+ <div class="crw-map" id="crw-map"></div>
+ <div class="crw-ends"><span id="crw-min"></span><span id="crw-max"></span></div>
+ <div class="crw-legend"><span><i class="crw-sw" style="background:var(--bull)"></i>Expected range</span><span><i class="crw-sw" style="background:rgba(242,193,78,.4);border:1px solid var(--gold)"></i>80% close zone</span><span><i class="crw-sw" style="background:var(--fg)"></i>Range so far</span></div>
+</div>
+<div class="crw-g3">
+ <div class="crw-card"><div class="crw-k">Expected range</div><div class="crw-v dsp" id="crw-rng"></div><div class="crw-n" id="crw-rngn"></div></div>
+ <div class="crw-card"><div class="crw-k">VIX</div><div class="crw-v dsp" id="crw-vix"></div><div class="crw-n" id="crw-vixn"></div></div>
+ <div class="crw-card"><div class="crw-k" id="crw-histk">After similar opens</div><div class="crw-v dsp" id="crw-hist"></div><div class="crw-n" id="crw-histn"></div></div>
+</div>
+<div class="crw-g2">
+ <div class="crw-card">
+  <div class="crw-lab">Market gauge</div>
+  <div class="crw-cardh dsp">Today reads <span id="crw-gword"></span></div>
+  <div class="crw-gauge">
+   <svg width="420" height="230" viewBox="0 0 640 350" role="img" aria-label="Composite gauge from 1 bearish to 10 bullish">
+    <path id="crw-a1" fill="none" stroke="#FF7A45" stroke-width="44"></path><path id="crw-a2" fill="none" stroke="#5B6880" stroke-width="44"></path><path id="crw-a3" fill="none" stroke="#5AA9FF" stroke-width="44"></path>
+    <line id="crw-needle" x1="320" y1="320" x2="320" y2="115" stroke="#F4EFE6" stroke-width="10" stroke-linecap="round"></line><circle cx="320" cy="320" r="20" fill="#F4EFE6"></circle>
+    <text x="58" y="346" fill="#A9B4C7" font-size="22" text-anchor="middle">1 · Bearish</text><text x="582" y="346" fill="#A9B4C7" font-size="22" text-anchor="middle">Bullish · 10</text>
+   </svg>
+   <div class="crw-score dsp"><span id="crw-comp"></span><span style="font-size:22px;color:var(--mut)"> / 10</span></div>
+   <div class="crw-n">Composite of 12 proprietary indicators</div>
+  </div>
+ </div>
+ <div class="crw-card">
+  <div class="crw-lab">12-factor signal board</div>
+  <div class="crw-cardh dsp" id="crw-counts"></div>
+  <div style="display:grid;grid-template-columns:5fr 1fr;gap:12px">
+   <div class="crw-tg"><span>Price, trend &amp; momentum</span><div class="crw-tiles" id="crw-tA" style="grid-template-columns:repeat(5,minmax(0,1fr))"></div></div>
+   <div class="crw-tg"><span>Volatility</span><div class="crw-tiles" id="crw-tC"></div></div>
+  </div>
+  <div class="crw-tg" style="margin-top:14px"><span>Volume &amp; money flow: the part that tends to move first</span><div class="crw-tiles" id="crw-tB" style="grid-template-columns:repeat(6,minmax(0,1fr))"></div></div>
+  <div class="crw-legend" style="margin-top:14px"><span>Each indicator rated 1 to 10:</span><span><i class="crw-sw" style="background:var(--bull)"></i>6.5+</span><span><i class="crw-sw" style="background:var(--neu)"></i>4.6–6.4</span><span><i class="crw-sw" style="background:var(--bear)"></i>4.5 or less</span></div>
+  <div style="border-top:1px solid var(--line);margin-top:14px;padding-top:2px">
+  <div class="crw-row"><b id="crw-ow"></b><b class="dsp" id="crw-ov"></b></div><div class="crw-bar"><div id="crw-compb"></div></div>
+  <div class="crw-row"><span>Price, trend &amp; momentum</span><b class="dsp" id="crw-ps"></b></div><div class="crw-bar"><div id="crw-psb"></div></div>
+  <div class="crw-row"><span>Volume &amp; money flow</span><b class="dsp" id="crw-vs"></b></div><div class="crw-bar"><div id="crw-vsb"></div></div>
+  </div>
+ </div>
+</div>
+<div class="crw-g2">
+ <div class="crw-card">
+  <div class="crw-lab" id="crw-plab">Premarket pulse</div>
+  <div class="crw-cardh dsp" id="crw-ph"></div>
+  <div style="display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px">
+   <div class="crw-mini"><div class="crw-k" id="crw-p1k">S&amp;P futures</div><div class="crw-v dsp" id="crw-p1"></div><div class="crw-n" id="crw-p1n"></div></div>
+   <div class="crw-mini"><div class="crw-k">VIX</div><div class="crw-v dsp" id="crw-p2"></div><div class="crw-n" id="crw-p2n"></div></div>
+   <div class="crw-mini"><div class="crw-k" id="crw-p3k">SPY</div><div class="crw-v dsp" id="crw-p3"></div><div class="crw-n" id="crw-p3n"></div></div>
+  </div>
+  <div class="crw-plan" style="margin-top:12px">
+   <div style="margin-top:0"><b style="color:var(--fg);margin:0" id="crw-pbk"></b></div>
+   <div class="crw-row" style="margin-top:10px"><span>Closed above the prior close</span><b class="dsp" id="crw-b1t"></b></div><div class="crw-bar"><div id="crw-b1" style="background:var(--bull)"></div></div>
+   <div class="crw-row"><span>Closed above the open</span><b class="dsp" id="crw-b2t"></b></div><div class="crw-bar"><div id="crw-b2" style="background:var(--bull)"></div></div>
+   <div class="crw-row"><span>Gap filled (touched the prior close)</span><b class="dsp" id="crw-b3t"></b></div><div class="crw-bar"><div id="crw-b3" style="background:var(--gold)"></div></div>
+  </div>
+ </div>
+ <div class="crw-card">
+  <div class="crw-lab">Bull vs bear</div>
+  <div class="crw-cardh dsp" id="crw-verdict"></div>
+  <div class="crw-row" style="margin-top:4px"><span>Long-run model</span><span class="crw-k">all history since 1993</span></div><div class="crw-tug" id="crw-tug1"></div>
+  <div class="crw-row"><span>Recent-weighted model</span><span class="crw-k">last 4 weeks count more</span></div><div class="crw-tug" id="crw-tug2"></div>
+  <div class="crw-n" style="margin-top:8px">Dashed lines mark 40% and 60%. Only a call beyond them has historically counted as an edge.</div>
+  <div class="crw-plan"><div class="dsp" style="color:var(--gold);font-size:17px;margin-top:0">Today's game plan</div><div id="crw-plan1"></div><div id="crw-plan2"></div><div id="crw-plan3"></div></div>
+ </div>
+</div>
+<div class="crw-err" id="crw-err" hidden></div>
+<div class="crw-foot"><span>Proprietary 12-factor model · capitalrodeo.com · Data: Yahoo Finance, may be delayed</span><span>Educational only. Not financial advice.</span></div>
+<script>
+(function(){
+ var BASE='__BASE__';
+ var $=function(id){return document.getElementById(id)};
+ var f0=function(v){return Math.round(v).toLocaleString('en-US')};
+ var sg=function(v,d){return (v>0?'+':v<0?'−':'')+Math.abs(v).toFixed(d)};
+ var col=function(v){return v>=6.5?'var(--bull)':v<=4.5?'var(--bear)':'var(--neu)'};
+ var word=function(v){return v>=6.5?'Bullish':v<=4.5?'Bearish':'Neutral'};
+ function el(tag,cls,style,txt){var e=document.createElement(tag);if(cls)e.className=cls;if(style)e.style.cssText=style;if(txt!=null)e.textContent=txt;return e}
+ function txt(id,v){$(id).textContent=v}
+ function bar(id,v){var b=$(id);b.style.width=Math.max(2,(v-1)/9*100)+'%';b.style.background=col(v)}
+ function pbar(id,v){$(id).style.width=Math.max(2,v)+'%';txt(id+'t',v.toFixed(1)+'%')}
+ function tug(id,p){var t=$(id);t.textContent='';t.appendChild(el('div','','width:'+p+'%;background:var(--bull)','Bull '+Math.round(p)+'%'));t.appendChild(el('div','','flex:1;justify-content:flex-end;background:var(--bear)',(100-Math.round(p))+'% Bear'));t.appendChild(el('i','','left:40%'));t.appendChild(el('i','','left:60%'))}
+ function tiles(id,rs){var T=$(id);T.textContent='';rs.forEach(function(r){var d=el('div','crw-t','background:'+col(r)+';color:'+(r>4.5&&r<6.5?'var(--fg)':'var(--bg)'));d.appendChild(el('b','',null,r.toFixed(1)));d.appendChild(el('span','',null,word(r)));T.appendChild(d)})}
+ function gauge(s){var cx=320,cy=320,r=250,pt=function(v){var t=(v-1)/9*Math.PI;return [cx-r*Math.cos(t),cy-r*Math.sin(t)]};
+  var arc=function(a,b){var p=pt(a),q=pt(b);return 'M '+p[0].toFixed(1)+' '+p[1].toFixed(1)+' A '+r+' '+r+' 0 0 1 '+q[0].toFixed(1)+' '+q[1].toFixed(1)};
+  $('crw-a1').setAttribute('d',arc(1,4.5));$('crw-a2').setAttribute('d',arc(4.5,6.5));$('crw-a3').setAttribute('d',arc(6.5,10));
+  var t=(s-1)/9*Math.PI;$('crw-needle').setAttribute('x2',(cx-205*Math.cos(t)).toFixed(1));$('crw-needle').setAttribute('y2',(cy-205*Math.sin(t)).toFixed(1))}
+ function render(L,D){
+  var ph=L.phase,pre=ph==='premarket',pill=$('crw-pill');
+  pill.textContent=pre?'Premarket':ph==='open'?'Market open':'Closed';pill.className='crw-pill '+ph;
+  txt('crw-upd','Updated '+L.updated_label);
+  var chg=L.last!=null?(L.last/L.prev_close-1)*100:null;
+  if(pre){txt('crw-h',Math.abs(L.gap_pct)<0.2?'Futures point to a flat open near '+f0(L.open):'Futures point to a '+(L.gap_pct>0?'higher':'lower')+' open near '+f0(L.open));
+   txt('crw-sub','Implied gap '+sg(L.gap_pct,2)+'% from the prior close of '+f0(L.prev_close)+'. Futures can move before the 8:30 AM CT open.')}
+  else{txt('crw-h','S&P 500 '+(ph==='open'?'at ':'closed at ')+f0(L.last)+' ('+sg(chg,2)+'%)');
+   txt('crw-sub','Opened '+sg(L.gap_pct,2)+'% at '+f0(L.open)+'. Day range so far '+f0(L.day_low)+'–'+f0(L.day_high)+'.')}
+  var exLo=L.open-L.range_pts/2,exHi=L.open+L.range_pts/2;
+  var vals=[L.band_low,L.band_high,exLo,exHi,L.prev_close].concat(L.day_low!=null?[L.day_low,L.day_high]:[]);
+  var lo=Math.min.apply(null,vals),hi=Math.max.apply(null,vals),pad=(hi-lo)*.12;lo=Math.floor((lo-pad)/10)*10;hi=Math.ceil((hi+pad)/10)*10;
+  var P=function(v){return (v-lo)/(hi-lo)*100};var m=$('crw-map');m.textContent='';
+  m.appendChild(el('div','crw-axis'));
+  m.appendChild(el('div','crw-band','left:'+P(L.band_low)+'%;width:'+(P(L.band_high)-P(L.band_low))+'%'));
+  m.appendChild(el('div','crw-exp','left:'+P(exLo)+'%;width:'+(P(exHi)-P(exLo))+'%'));
+  if(L.day_low!=null)m.appendChild(el('div','crw-day','left:'+P(L.day_low)+'%;width:'+Math.max(.6,P(L.day_high)-P(L.day_low))+'%'));
+  m.appendChild(el('div','crw-tick','left:'+P(L.prev_close)+'%;top:30px;height:70px'));
+  var mk=function(v,label,top){var d=el('div','crw-mk','left:'+Math.min(94,Math.max(6,P(v)))+'%;top:'+top+'px');d.appendChild(document.createTextNode(label));d.appendChild(el('b','',null,f0(v)));m.appendChild(d)};
+  mk(L.prev_close,'Prior close',0);mk(pre?L.open:(L.last!=null?L.last:L.open),pre?'Implied open':(ph==='open'?'Now':'Close'),106);
+  txt('crw-min',f0(lo));txt('crw-max',f0(hi));
+  txt('crw-rng','±'+f0(L.range_pts/2)+' pts');
+  txt('crw-rngn',L.range_used_pts!=null?('Used so far: '+f0(L.range_used_pts)+' of '+f0(L.range_pts)+' pts ('+Math.round(L.range_used_pts/L.range_pts*100)+'%)'):(L.range_pct.toFixed(2)+'% high-to-low expected'));
+  txt('crw-vix',L.vix_now.toFixed(1));txt('crw-vixn',sg(L.vix_now-L.vix_prev,2)+' vs the prior close');
+  var gb=L.gap_bucket.indexOf('Flat')===0?'a flat open':'a '+L.gap_bucket.toLowerCase().replace('-','–');
+  txt('crw-histk','After '+gb+' (since 2010)');txt('crw-hist',L.close_up.toFixed(0)+'% closed up');txt('crw-histn','Gap filled '+L.gap_filled.toFixed(0)+'% · '+L.bucket_days.toLocaleString('en-US')+' days');
+  txt('crw-plab',pre?'Premarket pulse':'Opening pulse');
+  txt('crw-ph',pre?(Math.abs(L.gap_pct)<0.2?'Flat open ahead':L.gap_pct>0?'Futures point higher':'Futures point lower'):(Math.abs(L.gap_pct)<0.2?'Opened flat':L.gap_pct>0?'Opened higher':'Opened lower'));
+  txt('crw-p1k',pre?'S&P futures':'Opening gap');txt('crw-p1',sg(L.gap_pct,2)+'%');txt('crw-p1n',(pre?'implied open ':'open ')+f0(L.open));
+  txt('crw-p2',L.vix_now.toFixed(1));txt('crw-p2n',sg(L.vix_now-L.vix_prev,2)+' vs the close');
+  txt('crw-p3k',pre?'SPY premarket':'SPY now');
+  if(L.spy_last!=null){txt('crw-p3',L.spy_last.toFixed(2));txt('crw-p3n',sg((L.spy_last/L.spy_prev-1)*100,2)+'% vs the close')}else{txt('crw-p3','—');txt('crw-p3n','not trading yet')}
+  txt('crw-pbk','After '+gb+' since 2010 ('+L.bucket_days.toLocaleString('en-US')+' days)');
+  pbar('crw-b1',L.close_up);pbar('crw-b2',L.close_above_open);pbar('crw-b3',L.gap_filled);
+  var zone=f0(L.band_low)+'–'+f0(L.band_high);
+  if(D){
+   gauge(D.composite);txt('crw-comp',D.composite.toFixed(1));
+   var gw=$('crw-gword');gw.textContent=word(D.composite).toUpperCase();gw.style.color=D.composite>=6.5?'var(--bull)':D.composite<=4.5?'var(--bear)':'var(--gold)';
+   txt('crw-ow','Overall: '+word(D.composite));txt('crw-ov',D.composite.toFixed(1));bar('crw-compb',D.composite);txt('crw-ps',D.price_score.toFixed(1));bar('crw-psb',D.price_score);txt('crw-vs',D.volume_score.toFixed(1));bar('crw-vsb',D.volume_score);
+   var all=[];D.tiles.forEach(function(g){all=all.concat(g.ratings);if(g.group.indexOf('Price')===0)tiles('crw-tA',g.ratings);else if(g.group.indexOf('Vol')===0&&g.group.indexOf('Volume')!==0)tiles('crw-tC',g.ratings);else tiles('crw-tB',g.ratings)});
+   var nb=all.filter(function(r){return r>=6.5}).length,ne=all.filter(function(r){return r<=4.5}).length,nn=all.length-nb-ne;
+   var c=$('crw-counts');c.textContent='';c.appendChild(el('span','','color:var(--bull)',nb+' bullish'));c.appendChild(document.createTextNode(' · '));c.appendChild(el('span','','color:#C9D1DE',nn+' neutral'));c.appendChild(document.createTextNode(' · '));c.appendChild(el('span','','color:var(--bear)',ne+' bearish'));
+   tug('crw-tug1',D.p_up);tug('crw-tug2',D.p_up_weighted);
+   var a=D.p_up,b=D.p_up_weighted,up=a>=60&&b>=50,dn=a<=40&&b<=50;
+   txt('crw-verdict',up?'Bulls hold the edge today':dn?'Bears hold the edge today':'No edge today: trade the range');
+   var used=L.range_used_pts!=null?('Range used so far: '+f0(L.range_used_pts)+' of about '+f0(L.range_pts)+' points'):('Expect about '+f0(L.range_pts)+' points of travel, both ways');
+   var plan=up||dn?['Lean '+(up?'long':'short')+', but only with a stop you can live with','80% close zone: '+zone,used]:['Respect the 80% close zone: '+zone,used,'Size small and let the first hour show its hand'];
+   [1,2,3].forEach(function(i){var p=$('crw-plan'+i);p.textContent='';p.appendChild(el('b','',null,String(i)));p.appendChild(document.createTextNode(plan[i-1]))});
+  }
+  $('crw-err').hidden=true;fit();
+ }
+ function fail(msg){var e=$('crw-err');e.hidden=false;e.textContent=msg;txt('crw-pill','Offline');txt('crw-h','Live data is unavailable right now');fit()}
+ function fit(){var f=$('crw-fit'),w=$('crw');if(!f||!w)return;var inFrame=window.self!==window.top;
+  if(inFrame){document.documentElement.style.overflow='hidden';document.body.style.overflow='hidden'}
+  w.style.transform='none';var W=1200,H=w.offsetHeight,vw=document.documentElement.clientWidth||window.innerWidth,vh=window.innerHeight;
+  var s=vw/W;if(inFrame&&vh>0)s=Math.min(s,vh/H);if(!(s>0))s=1;
+  w.style.transformOrigin='top left';w.style.transform='scale('+s+')';
+  f.style.width=(W*s)+'px';f.style.height=(H*s)+'px';f.style.margin='0 auto';f.style.overflow='hidden'}
+ function load(){
+  if(window.CRW_PREVIEW){render(window.CRW_PREVIEW.live,window.CRW_PREVIEW.daily);return}
+  var t='?t='+Date.now();
+  Promise.all([fetch(BASE+'live.json'+t).then(function(r){return r.json()}),fetch(BASE+'daily.json'+t).then(function(r){return r.json()}).catch(function(){return null})])
+  .then(function(x){try{render(x[0],x[1])}catch(err){fail('Display error: '+err.message)}})
+  .catch(function(err){fail('Could not load the data ('+(err&&err.message||'network')+'). Please try again in a few minutes.')});
+ }
+ window.addEventListener('resize',fit);
+ if(document.fonts&&document.fonts.ready)document.fonts.ready.then(fit);
+ load();setInterval(load,5*60*1000);
+})();
+</script>
+</div></div>
