@@ -1,0 +1,41 @@
+name: Live outlook (every 15 min, 3 AM-4 PM CT)
+on:
+  schedule:
+    - cron: '*/15 8-22 * * 1-5'   # UTC; the gate below keeps only 3:00 AM-4:05 PM Central (handles daylight saving)
+  workflow_dispatch:
+    inputs:
+      force: {description: 'Run outside live hours', type: boolean, default: false}
+concurrency: {group: publish, cancel-in-progress: false}
+permissions: {contents: write}
+jobs:
+  live:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Gate on Central time
+        id: gate
+        run: |
+          H=$(TZ=America/Chicago date +%-H); M=$(TZ=America/Chicago date +%-M); D=$(TZ=America/Chicago date +%u)
+          MIN=$((H*60+M))
+          if [ "${{ inputs.force }}" = "true" ] || { [ $D -le 5 ] && [ $MIN -ge 180 ] && [ $MIN -le 965 ]; }; then echo "run=yes" >> $GITHUB_OUTPUT; else echo "run=no" >> $GITHUB_OUTPUT; fi
+      - if: steps.gate.outputs.run == 'yes'
+        uses: actions/checkout@v4
+      - if: steps.gate.outputs.run == 'yes'
+        uses: actions/checkout@v4
+        with: {repository: Capitalguy/capitalrodeo-model, token: '${{ secrets.MODEL_REPO_TOKEN }}', path: model}
+      - if: steps.gate.outputs.run == 'yes'
+        uses: actions/setup-python@v5
+        with: {python-version: '3.12', cache: pip, cache-dependency-path: model/requirements.txt}
+      - if: steps.gate.outputs.run == 'yes'
+        run: pip install -q -r model/requirements.txt
+      - if: steps.gate.outputs.run == 'yes'
+        run: cd model && python spy_live.py ../out ${{ inputs.force && '--force' || '' }}
+      - if: steps.gate.outputs.run == 'yes'
+        name: Publish
+        run: |
+          [ -f out/live.json ] || exit 0
+          cp out/live.json live.json
+          git config user.name "capitalrodeo-bot"; git config user.email "actions@users.noreply.github.com"
+          git add live.json
+          git diff --cached --quiet && exit 0
+          git commit -q -m "live $(TZ=America/Chicago date '+%Y-%m-%d %H:%M CT')"
+          for i in 1 2 3; do git pull -q --rebase && git push -q && break; sleep 5; done

@@ -1,0 +1,137 @@
+<!-- CapitalRodeo SPY Outlook widget. Paste this whole block into Google Sites: Insert > Embed > Embed code. Suggested embed size: full width, about 1150 px tall. -->
+<div id="crw" class="crw">
+<style>
+.crw{--bg:#0E1726;--panel:#16223A;--line:#26324A;--fg:#F4EFE6;--mut:#A9B4C7;--gold:#F2C14E;--bull:#5AA9FF;--bear:#FF7A45;--neu:#3A475F;
+ background:var(--bg);color:var(--fg);font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;border-radius:18px;padding:24px;max-width:760px;margin:0 auto;box-sizing:border-box;line-height:1.35}
+.crw *{box-sizing:border-box}
+.crw-top{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+.crw-brand{font-weight:700;letter-spacing:3px;color:var(--gold);font-size:15px}
+.crw-pill{font-size:13px;font-weight:600;padding:4px 10px;border-radius:999px;background:var(--neu)}
+.crw-pill.open{background:var(--bull);color:var(--bg)}.crw-pill.premarket{background:var(--gold);color:var(--bg)}
+.crw-upd{font-size:13px;color:var(--mut)}
+.crw-h{font-size:28px;font-weight:700;margin:14px 0 4px;line-height:1.15}
+.crw-sub{font-size:15px;color:var(--mut);margin:0 0 16px}
+.crw-card{background:var(--panel);border-radius:14px;padding:16px;margin-top:12px}
+.crw-k{font-size:13px;color:var(--mut)}
+.crw-v{font-size:26px;font-weight:700;margin-top:4px;font-variant-numeric:tabular-nums}
+.crw-n{font-size:13px;color:var(--mut);margin-top:2px}
+.crw-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:12px}
+.crw-grid .crw-card{margin-top:0}
+.crw-map{position:relative;height:150px;margin:8px 4px 0}
+.crw-axis{position:absolute;left:0;right:0;top:66px;height:2px;background:#33415C}
+.crw-band{position:absolute;top:50px;height:34px;border:2px solid var(--gold);background:rgba(242,193,78,.18);border-radius:8px}
+.crw-exp{position:absolute;top:61px;height:12px;background:var(--bull);border-radius:6px;opacity:.9}
+.crw-day{position:absolute;top:88px;height:8px;background:var(--fg);border-radius:4px}
+.crw-mk{position:absolute;transform:translateX(-50%);text-align:center;font-size:12px;color:var(--mut);white-space:nowrap}
+.crw-mk b{display:block;color:var(--fg);font-size:14px}
+.crw-tick{position:absolute;width:0;border-left:2px dashed var(--mut)}
+.crw-ends{display:flex;justify-content:space-between;font-size:12px;color:var(--mut)}
+.crw-legend{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:12px;color:var(--mut);margin-top:8px}
+.crw-sw{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:5px;vertical-align:-1px}
+.crw-bar{height:12px;background:var(--line);border-radius:6px;overflow:hidden;margin-top:6px}
+.crw-bar>div{height:100%;border-radius:6px}
+.crw-row{display:flex;justify-content:space-between;font-size:14px;margin-top:10px}
+.crw-tiles{display:flex;flex-wrap:wrap;gap:14px;margin-top:6px}
+.crw-tg{display:flex;flex-direction:column;gap:6px}
+.crw-tg span{font-size:12px;color:var(--mut)}
+.crw-tg div{display:flex;gap:5px}
+.crw-t{width:34px;height:34px;border-radius:7px;display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:700}
+.crw-tug{display:flex;height:30px;border-radius:8px;overflow:hidden;margin-top:6px;position:relative;font-size:13px;font-weight:700;color:var(--bg)}
+.crw-tug>div{display:flex;align-items:center;padding:0 10px}
+.crw-tug i{position:absolute;top:0;bottom:0;border-left:2px dashed var(--bg)}
+.crw-foot{font-size:12px;color:#8A97AD;margin-top:16px;display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap}
+.crw-err{color:var(--bear);font-size:14px;margin-top:10px}
+</style>
+<div class="crw-top"><div class="crw-brand">CAPITALRODEO · S&amp;P 500 OUTLOOK</div><div><span class="crw-pill" id="crw-pill">Loading</span> <span class="crw-upd" id="crw-upd"></span></div></div>
+<div class="crw-h" id="crw-h">Loading today's outlook…</div>
+<p class="crw-sub" id="crw-sub"></p>
+<div class="crw-card">
+ <div class="crw-k">Today's range map (S&amp;P 500 points)</div>
+ <div class="crw-map" id="crw-map"></div>
+ <div class="crw-ends"><span id="crw-min"></span><span id="crw-max"></span></div>
+ <div class="crw-legend"><span><i class="crw-sw" style="background:var(--bull)"></i>Expected range</span><span><i class="crw-sw" style="background:rgba(242,193,78,.4);border:1px solid var(--gold)"></i>80% close zone</span><span><i class="crw-sw" style="background:var(--fg)"></i>Range so far</span></div>
+</div>
+<div class="crw-grid" style="margin-top:12px">
+ <div class="crw-card"><div class="crw-k">Expected range</div><div class="crw-v" id="crw-rng"></div><div class="crw-n" id="crw-rngn"></div></div>
+ <div class="crw-card"><div class="crw-k">VIX</div><div class="crw-v" id="crw-vix"></div><div class="crw-n" id="crw-vixn"></div></div>
+ <div class="crw-card"><div class="crw-k" id="crw-histk">After similar opens</div><div class="crw-v" id="crw-hist"></div><div class="crw-n" id="crw-histn"></div></div>
+</div>
+<div class="crw-card">
+ <div class="crw-k">12-factor composite (1 very bearish, 10 very bullish)</div>
+ <div class="crw-row"><b id="crw-compw">Overall</b><b id="crw-comp"></b></div><div class="crw-bar"><div id="crw-compb"></div></div>
+ <div class="crw-row"><span>Price, trend &amp; momentum</span><b id="crw-ps"></b></div><div class="crw-bar"><div id="crw-psb"></div></div>
+ <div class="crw-row"><span>Volume &amp; money flow</span><b id="crw-vs"></b></div><div class="crw-bar"><div id="crw-vsb"></div></div>
+ <div class="crw-tiles" id="crw-tiles"></div>
+</div>
+<div class="crw-card">
+ <div class="crw-k">Bull vs bear: chance of an up day</div>
+ <div class="crw-row"><span>Long-run model</span><span class="crw-k">since 1993</span></div><div class="crw-tug" id="crw-tug1"></div>
+ <div class="crw-row"><span>Recent-weighted model</span><span class="crw-k">last 4 weeks count more</span></div><div class="crw-tug" id="crw-tug2"></div>
+ <div class="crw-row"><b id="crw-verdict"></b></div>
+ <div class="crw-n">Dashed lines mark 40% and 60%. Only calls beyond them have counted as an edge.</div>
+</div>
+<div class="crw-err" id="crw-err" hidden></div>
+<div class="crw-foot"><span>Proprietary 12-factor model · Data: Yahoo Finance, may be delayed</span><span>Educational only. Not financial advice.</span></div>
+<script>
+(function(){
+ var BASE='https://capitalguy.github.io/capitalrodeo-data/';
+ var $=function(id){return document.getElementById(id)};
+ var f0=function(v){return Math.round(v).toLocaleString('en-US')};
+ var sg=function(v,d){return (v>0?'+':v<0?'−':'')+Math.abs(v).toFixed(d)};
+ var col=function(v){return v>=6.5?'var(--bull)':v<=4.5?'var(--bear)':'var(--neu)'};
+ function el(tag,cls,style,html){var e=document.createElement(tag);if(cls)e.className=cls;if(style)e.style.cssText=style;if(html!=null)e.textContent=html;return e}
+ function bar(id,v){var b=$(id);b.style.width=Math.max(2,(v-1)/9*100)+'%';b.style.background=col(v)}
+ function tug(id,p){var t=$(id);t.textContent='';var a=el('div','','width:'+p+'%;background:var(--bull)','Bull '+Math.round(p)+'%');var b=el('div','','flex:1;justify-content:flex-end;background:var(--bear)',(100-Math.round(p))+'% Bear');t.appendChild(a);t.appendChild(b);t.appendChild(el('i','','left:40%'));t.appendChild(el('i','','left:60%'))}
+ function render(L,D){
+  var ph=L.phase, pill=$('crw-pill');
+  pill.textContent=ph==='premarket'?'Premarket':ph==='open'?'Market open':'Closed';pill.className='crw-pill '+ph;
+  $('crw-upd').textContent='Updated '+L.updated_label;
+  var chg=L.last!=null?(L.last/L.prev_close-1)*100:null;
+  if(ph==='premarket'){$('crw-h').textContent=Math.abs(L.gap_pct)<0.2?'Futures point to a flat open near '+f0(L.open):'Futures point to a '+(L.gap_pct>0?'higher':'lower')+' open near '+f0(L.open);
+   $('crw-sub').textContent='Implied gap '+sg(L.gap_pct,2)+'% from the prior close of '+f0(L.prev_close)+'. Futures can move before the 8:30 AM CT open.'}
+  else{$('crw-h').textContent='S&P 500 '+(ph==='open'?'at ':'closed at ')+f0(L.last)+' ('+sg(chg,2)+'%)';
+   $('crw-sub').textContent='Opened '+sg(L.gap_pct,2)+'% at '+f0(L.open)+'. Day range so far '+f0(L.day_low)+'–'+f0(L.day_high)+'.'}
+  // range map
+  var exLo=L.open-L.range_pts/2, exHi=L.open+L.range_pts/2;
+  var vals=[L.band_low,L.band_high,exLo,exHi,L.prev_close].concat(L.day_low!=null?[L.day_low,L.day_high]:[]);
+  var lo=Math.min.apply(null,vals),hi=Math.max.apply(null,vals),pad=(hi-lo)*.12;lo=Math.floor((lo-pad)/10)*10;hi=Math.ceil((hi+pad)/10)*10;
+  var P=function(v){return (v-lo)/(hi-lo)*100};
+  var m=$('crw-map');m.textContent='';
+  m.appendChild(el('div','crw-axis'));
+  m.appendChild(el('div','crw-band','left:'+P(L.band_low)+'%;width:'+(P(L.band_high)-P(L.band_low))+'%'));
+  m.appendChild(el('div','crw-exp','left:'+P(exLo)+'%;width:'+(P(exHi)-P(exLo))+'%'));
+  if(L.day_low!=null)m.appendChild(el('div','crw-day','left:'+P(L.day_low)+'%;width:'+Math.max(.6,P(L.day_high)-P(L.day_low))+'%'));
+  m.appendChild(el('div','crw-tick','left:'+P(L.prev_close)+'%;top:30px;height:70px'));
+  var mk=function(v,label,top){var d=el('div','crw-mk','left:'+Math.min(92,Math.max(8,P(v)))+'%;top:'+top+'px');d.appendChild(document.createTextNode(label));d.appendChild(el('b','',null,f0(v)));m.appendChild(d)};
+  mk(L.prev_close,'Prior close',0);
+  mk(ph==='premarket'?L.open:(L.last!=null?L.last:L.open),ph==='premarket'?'Implied open':(ph==='open'?'Now':'Close'),106);
+  $('crw-min').textContent=f0(lo);$('crw-max').textContent=f0(hi);
+  // stats
+  $('crw-rng').textContent='±'+f0(L.range_pts/2)+' pts';
+  $('crw-rngn').textContent=L.range_used_pts!=null?('Used so far: '+f0(L.range_used_pts)+' of '+f0(L.range_pts)+' pts ('+Math.round(L.range_used_pts/L.range_pts*100)+'%)'):(L.range_pct.toFixed(2)+'% high-to-low expected');
+  $('crw-vix').textContent=L.vix_now.toFixed(1);$('crw-vixn').textContent=sg(L.vix_now-L.vix_prev,2)+' vs the prior close';
+  var gb=L.gap_bucket.indexOf('Flat')===0?'a flat open':'a '+L.gap_bucket.toLowerCase().replace('-','–');$('crw-histk').textContent='After '+gb+' (since 2010)';
+  $('crw-hist').textContent=L.close_up.toFixed(0)+'% closed up';$('crw-histn').textContent='Gap filled '+L.gap_filled.toFixed(0)+'% · '+L.bucket_days.toLocaleString('en-US')+' days';
+  // composite
+  if(D){
+   var w=D.composite>=6.5?'Bullish':D.composite<=4.5?'Bearish':'Neutral';$('crw-compw').textContent='Overall: '+w;
+   $('crw-comp').textContent=D.composite.toFixed(1);bar('crw-compb',D.composite);
+   $('crw-ps').textContent=D.price_score.toFixed(1);bar('crw-psb',D.price_score);$('crw-vs').textContent=D.volume_score.toFixed(1);bar('crw-vsb',D.volume_score);
+   var T=$('crw-tiles');T.textContent='';D.tiles.forEach(function(g){var box=el('div','crw-tg');box.appendChild(el('span','',null,g.group));var row=el('div');g.ratings.forEach(function(r){row.appendChild(el('div','crw-t','background:'+col(r)+';color:'+(r>4.5&&r<6.5?'var(--fg)':'var(--bg)'),r.toFixed(1)))});box.appendChild(row);T.appendChild(box)});
+   tug('crw-tug1',D.p_up);tug('crw-tug2',D.p_up_weighted);
+   var a=D.p_up,b=D.p_up_weighted;
+   $('crw-verdict').textContent=(a>=60&&b>=50)?'Verdict: bulls hold the edge':(a<=40&&b<=50)?'Verdict: bears hold the edge':'Verdict: no edge today, trade the range';
+  }
+  $('crw-err').hidden=true;
+ }
+ function load(){
+  if(window.CRW_PREVIEW){render(window.CRW_PREVIEW.live,window.CRW_PREVIEW.daily);return}
+  var t='?t='+Date.now();
+  Promise.all([fetch(BASE+'live.json'+t).then(function(r){return r.json()}),fetch(BASE+'daily.json'+t).then(function(r){return r.json()}).catch(function(){return null})])
+  .then(function(x){render(x[0],x[1])})
+  .catch(function(){var e=$('crw-err');e.hidden=false;e.textContent='Live data is unavailable right now. Please try again in a few minutes.'});
+ }
+ load(); setInterval(load,5*60*1000);
+})();
+</script>
+</div>
