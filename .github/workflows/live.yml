@@ -1,22 +1,26 @@
 name: Live outlook (every 15 min, 3 AM-4 PM CT)
+# GitHub often starts scheduled runs late or skips them, so each run keeps going and updates
+# every 15 minutes itself (up to ~5h50m). The extra triggers only make sure a run is always active;
+# while one runs, the next waits in the queue (concurrency) and takes over when it ends.
 on:
   schedule:
-    - cron: '*/15 8-22 * * 1-5'   # UTC; the gate below keeps only 3:00 AM-4:05 PM Central (handles daylight saving)
+    - cron: '7,37 8-22 * * 1-5'   # UTC; the script itself keeps only 3:00 AM-4:05 PM Central (handles daylight saving)
   workflow_dispatch:
     inputs:
-      force: {description: 'Run outside live hours', type: boolean, default: false}
-concurrency: {group: publish, cancel-in-progress: false}
+      force: {description: 'Run once outside live hours', type: boolean, default: false}
+concurrency: {group: live-loop, cancel-in-progress: false}
 permissions: {contents: write}
 jobs:
   live:
     runs-on: ubuntu-latest
+    timeout-minutes: 355
     steps:
       - name: Gate on Central time
         id: gate
         run: |
           H=$(TZ=America/Chicago date +%-H); M=$(TZ=America/Chicago date +%-M); D=$(TZ=America/Chicago date +%u)
           MIN=$((H*60+M))
-          if [ "${{ inputs.force }}" = "true" ] || { [ $D -le 5 ] && [ $MIN -ge 180 ] && [ $MIN -le 965 ]; }; then echo "run=yes" >> $GITHUB_OUTPUT; else echo "run=no" >> $GITHUB_OUTPUT; fi
+          if [ "${{ inputs.force }}" = "true" ] || { [ $D -le 5 ] && [ $MIN -ge 175 ] && [ $MIN -le 960 ]; }; then echo "run=yes" >> $GITHUB_OUTPUT; else echo "run=no" >> $GITHUB_OUTPUT; fi
       - if: steps.gate.outputs.run == 'yes'
         uses: actions/checkout@v4
       - if: steps.gate.outputs.run == 'yes'
@@ -28,14 +32,23 @@ jobs:
       - if: steps.gate.outputs.run == 'yes'
         run: pip install -q -r model/requirements.txt
       - if: steps.gate.outputs.run == 'yes'
-        run: cd model && python spy_live.py ../out ${{ inputs.force && '--force' || '' }}
-      - if: steps.gate.outputs.run == 'yes'
-        name: Publish
+        name: Update every 15 minutes until 4:05 PM CT (or ~5h50m)
         run: |
-          [ -f out/live.json ] || exit 0
-          cp out/live.json spy/live.json
           git config user.name "capitalrodeo-bot"; git config user.email "actions@users.noreply.github.com"
-          git add spy/live.json
-          git diff --cached --quiet && exit 0
-          git commit -q -m "live $(TZ=America/Chicago date '+%Y-%m-%d %H:%M CT')"
-          for i in 1 2 3; do git pull -q --rebase && git push -q && break; sleep 5; done
+          START=$(date +%s)
+          while true; do
+            ( cd model && python spy_live.py ../out ${{ inputs.force && '--force' || '' }} > /dev/null ) || echo "update failed, will retry next slot"
+            if [ -f out/live.json ]; then
+              cp out/live.json spy/live.json; rm -f out/live.json
+              git add spy/live.json
+              if ! git diff --cached --quiet; then
+                git commit -q -m "live $(TZ=America/Chicago date '+%Y-%m-%d %H:%M CT')"
+                for i in 1 2 3; do git pull -q --rebase && git push -q && break; sleep 5; done
+              fi
+            fi
+            [ "${{ inputs.force }}" = "true" ] && break
+            NOW=$(date +%s); H=$(TZ=America/Chicago date +%-H); M=$(TZ=America/Chicago date +%-M)
+            [ $((H*60+M)) -ge 960 ] && break
+            [ $((NOW-START)) -ge 20700 ] && break
+            sleep $(( 900 - $(date +%s) % 900 + 20 ))
+          done
