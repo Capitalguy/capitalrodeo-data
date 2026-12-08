@@ -20,14 +20,16 @@
 .crw-n{font-size:14px;color:var(--mut);margin-top:4px}
 .crw-g3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:16px}
 .crw-g2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:16px}
-.crw-map{position:relative;height:150px;margin:10px 6px 0}
-.crw-axis{position:absolute;left:0;right:0;top:66px;height:2px;background:#33415C}
-.crw-band{position:absolute;top:50px;height:34px;border:2px solid var(--gold);background:rgba(242,193,78,.16);border-radius:8px}
-.crw-exp{position:absolute;top:61px;height:12px;background:var(--bull);border-radius:6px}
-.crw-day{position:absolute;top:90px;height:8px;background:var(--fg);border-radius:4px}
+.crw-map{position:relative;height:178px;margin:10px 6px 0}
+.crw-axis{position:absolute;left:0;right:0;top:86px;height:2px;background:#33415C}
+.crw-band{position:absolute;top:70px;height:34px;border:2px solid var(--gold);background:rgba(242,193,78,.16);border-radius:8px}
+.crw-exp{position:absolute;top:81px;height:12px;background:var(--bull);border-radius:6px}
+.crw-day{position:absolute;top:110px;height:8px;background:var(--fg);border-radius:4px}
 .crw-mk{position:absolute;transform:translateX(-50%);text-align:center;font-size:13px;color:var(--mut);white-space:nowrap}
 .crw-mk b{display:block;color:var(--fg);font-size:16px}
 .crw-tick{position:absolute;width:0;border-left:2px dashed var(--mut)}
+.crw-end{position:absolute;font-size:13px;font-weight:600;white-space:nowrap;font-variant-numeric:tabular-nums}
+.crw-up{color:#8FC3FF}.crw-dn{color:#FF9A6E}
 .crw-ends{display:flex;justify-content:space-between;font-size:13px;color:var(--mut)}
 .crw-legend{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:13px;color:var(--mut);margin-top:8px}
 .crw-sw{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:6px;vertical-align:-1px}
@@ -40,7 +42,7 @@
 .crw-tg{display:flex;flex-direction:column;gap:6px}
 .crw-tg>span{font-size:13px;color:var(--mut)}
 .crw-tiles{display:grid;gap:8px}
-.crw-t{height:64px;border-radius:10px;display:flex;flex-direction:column;align-items:center;justify-content:center}
+.crw-t{height:72px;border-radius:10px;display:flex;flex-direction:column;align-items:center;justify-content:center}
 .crw-t b{font-family:"Space Grotesk",Inter,sans-serif;font-size:24px}.crw-t span{font-size:11px;font-weight:600}
 .crw-mini{background:var(--bg);border-radius:12px;padding:12px}
 .crw-mini .crw-v{font-size:26px}
@@ -63,7 +65,7 @@
  <div class="crw-hd"><div class="crw-k">Today's range map (S&amp;P 500 points)</div><div style="display:flex;gap:6px"><span class="crw-tag crw-tl"><i class="crw-dot"></i>Live · every 15 min</span><span class="crw-tag crw-to"><svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg><span class="crw-tot">Set at the 8:30 open</span></span><span class="crw-tag crw-tc"><svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><rect x="4" y="5" width="16" height="16" rx="2"/><path d="M16 3v4M8 3v4M4 11h16"/></svg><span class="crw-tct">From the close</span></span></div></div>
  <div class="crw-map" id="crw-map"></div>
  <div class="crw-ends"><span id="crw-min"></span><span id="crw-max"></span></div>
- <div class="crw-legend"><span><i class="crw-sw" style="background:var(--bull)"></i>Expected range <span class="crw-tag crw-to"><svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg></span></span><span><i class="crw-sw" style="background:rgba(242,193,78,.4);border:1px solid var(--gold)"></i>80% close zone <span class="crw-tag crw-to"><svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg></span></span><span><i class="crw-sw" style="background:var(--fg)"></i>Range so far <span class="crw-tag crw-tl"><i class="crw-dot"></i>Live</span></span></div>
+ <div class="crw-legend"><span><i class="crw-sw" style="background:var(--bull)"></i>Expected range <b id="crw-lg1"></b> <span class="crw-tag crw-to"><svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg></span></span><span><i class="crw-sw" style="background:rgba(242,193,78,.4);border:1px solid var(--gold)"></i>80% close zone <b id="crw-lg2"></b> <span class="crw-tag crw-to"><svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg></span></span><span><i class="crw-sw" style="background:var(--fg)"></i>Range so far <b id="crw-lg3"></b> <span class="crw-tag crw-tl"><i class="crw-dot"></i>Live</span></span></div>
 </div>
 <div class="crw-g3">
  <div class="crw-card"><div class="crw-hd"><div class="crw-k">Expected range</div><span class="crw-tag crw-to"><svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg></span></div><div class="crw-v dsp" id="crw-rng"></div><div class="crw-n"><span id="crw-rngn"></span> <span id="crw-rngtag"><span class="crw-tag crw-tl"><i class="crw-dot"></i>Live</span></span></div></div>
@@ -72,28 +74,38 @@
 </div>
 <div class="crw-g2">
  <div class="crw-card">
-  <div class="crw-hd"><div class="crw-lab">Market gauge</div><span class="crw-tag crw-tc"><svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><rect x="4" y="5" width="16" height="16" rx="2"/><path d="M16 3v4M8 3v4M4 11h16"/></svg><span class="crw-tct">From the close</span></span></div>
+  <div class="crw-hd"><div class="crw-lab">Market gauge</div><span class="crw-tag crw-tl"><i class="crw-dot"></i>Live · with the overnight move</span></div>
   <div class="crw-cardh dsp">Today reads <span id="crw-gword"></span></div>
   <div class="crw-gauge">
    <svg width="420" height="230" viewBox="0 0 640 350" role="img" aria-label="Composite gauge from 1 bearish to 10 bullish">
     <path id="crw-a1" fill="none" stroke="#FF7A45" stroke-width="44"></path><path id="crw-a2" fill="none" stroke="#5B6880" stroke-width="44"></path><path id="crw-a3" fill="none" stroke="#5AA9FF" stroke-width="44"></path>
-    <line id="crw-needle" x1="320" y1="320" x2="320" y2="115" stroke="#F4EFE6" stroke-width="10" stroke-linecap="round"></line><circle cx="320" cy="320" r="20" fill="#F4EFE6"></circle>
+    <line id="crw-needle0" x1="320" y1="320" x2="320" y2="115" stroke="#A9B4C7" stroke-width="6" stroke-dasharray="14 10" stroke-linecap="round" opacity=".8"></line><line id="crw-needle" x1="320" y1="320" x2="320" y2="115" stroke="#F4EFE6" stroke-width="10" stroke-linecap="round"></line><circle cx="320" cy="320" r="20" fill="#F4EFE6"></circle>
     <text x="58" y="346" fill="#A9B4C7" font-size="22" text-anchor="middle">1 · Bearish</text><text x="582" y="346" fill="#A9B4C7" font-size="22" text-anchor="middle">Bullish · 10</text>
    </svg>
    <div class="crw-score dsp"><span id="crw-comp"></span><span style="font-size:22px;color:var(--mut)"> / 10</span></div>
-   <div class="crw-n">Composite of 12 proprietary indicators</div>
+   <div class="crw-n" id="crw-gdelta">Composite of 12 proprietary indicators</div>
+  </div>
+  <div class="crw-plan" style="margin-top:14px">
+   <div class="crw-hd" style="margin-top:0"><b style="color:var(--fg);margin:0" id="crw-ydh">Yesterday's trend</b><span class="crw-tag crw-tl"><i class="crw-dot"></i>Live</span></div>
+   <div style="display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:10px">
+    <div class="crw-mini" style="background:var(--panel)"><div class="crw-k" id="crw-y1k">Session</div><div class="crw-v dsp" style="font-size:22px" id="crw-y1"></div><div class="crw-n" id="crw-y1n"></div></div>
+    <div class="crw-mini" style="background:var(--panel)"><div class="crw-k">After hours</div><div class="crw-v dsp" style="font-size:22px" id="crw-y2"></div><div class="crw-n" id="crw-y2n"></div></div>
+    <div class="crw-mini" style="background:var(--panel)"><div class="crw-k" id="crw-y3k">Overnight futures</div><div class="crw-v dsp" style="font-size:22px" id="crw-y3"></div><div class="crw-n" id="crw-y3n"></div></div>
+   </div>
+   <div style="margin-top:12px"><span class="crw-k">Today's lean, not a forecast</span><div class="dsp" style="font-size:18px;margin-top:4px" id="crw-lean"></div></div>
   </div>
  </div>
  <div class="crw-card">
-  <div class="crw-hd"><div class="crw-lab">12-factor signal board</div><span class="crw-tag crw-tc"><svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><rect x="4" y="5" width="16" height="16" rx="2"/><path d="M16 3v4M8 3v4M4 11h16"/></svg><span class="crw-tct">From the close</span></span></div>
+  <div class="crw-hd"><div class="crw-lab">12-factor signal board</div><span style="display:flex;gap:6px"><span class="crw-tag crw-tl"><i class="crw-dot"></i>Price: live</span><span class="crw-tag crw-tc"><svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><rect x="4" y="5" width="16" height="16" rx="2"/><path d="M16 3v4M8 3v4M4 11h16"/></svg><span class="crw-tct">From the close</span></span></span></div>
   <div class="crw-cardh dsp" id="crw-counts"></div>
   <div style="display:grid;grid-template-columns:5fr 1fr;gap:12px">
-   <div class="crw-tg"><span>Price, trend &amp; momentum</span><div class="crw-tiles" id="crw-tA" style="grid-template-columns:repeat(5,minmax(0,1fr))"></div></div>
+   <div class="crw-tg"><span>Price, trend &amp; momentum <span class="crw-tag crw-tl"><i class="crw-dot"></i>Live</span></span><div class="crw-tiles" id="crw-tA" style="grid-template-columns:repeat(5,minmax(0,1fr))"></div></div>
    <div class="crw-tg"><span>Volatility</span><div class="crw-tiles" id="crw-tC"></div></div>
   </div>
-  <div class="crw-tg" style="margin-top:14px"><span>Volume &amp; money flow: the part that tends to move first</span><div class="crw-tiles" id="crw-tB" style="grid-template-columns:repeat(6,minmax(0,1fr))"></div></div>
-  <div class="crw-legend" style="margin-top:14px"><span>Each indicator rated 1 to 10:</span><span><i class="crw-sw" style="background:var(--bull)"></i>6.5+</span><span><i class="crw-sw" style="background:var(--neu)"></i>4.6–6.4</span><span><i class="crw-sw" style="background:var(--bear)"></i>4.5 or less</span></div>
+  <div class="crw-tg" style="margin-top:14px"><span>Volume &amp; money flow: the part that tends to move first <span class="crw-tag crw-tc"><svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><rect x="4" y="5" width="16" height="16" rx="2"/><path d="M16 3v4M8 3v4M4 11h16"/></svg><span class="crw-tct">From the close</span></span></span><div class="crw-tiles" id="crw-tB" style="grid-template-columns:repeat(6,minmax(0,1fr))"></div></div>
+  <div class="crw-legend" style="margin-top:14px"><span>Each indicator rated 1 to 10, ▲▼ change since the close:</span><span><i class="crw-sw" style="background:var(--bull)"></i>6.5+</span><span><i class="crw-sw" style="background:var(--neu)"></i>4.6–6.4</span><span><i class="crw-sw" style="background:var(--bear)"></i>4.5 or less</span></div>
   <div style="border-top:1px solid var(--line);margin-top:14px;padding-top:2px">
+  <div class="crw-n" id="crw-basis" style="margin-top:10px"></div>
   <div class="crw-row"><b id="crw-ow"></b><b class="dsp" id="crw-ov"></b></div><div class="crw-bar"><div id="crw-compb"></div></div>
   <div class="crw-row"><span>Price, trend &amp; momentum</span><b class="dsp" id="crw-ps"></b></div><div class="crw-bar"><div id="crw-psb"></div></div>
   <div class="crw-row"><span>Volume &amp; money flow</span><b class="dsp" id="crw-vs"></b></div><div class="crw-bar"><div id="crw-vsb"></div></div>
@@ -140,7 +152,8 @@
  function bar(id,v){var b=$(id);b.style.width=Math.max(2,(v-1)/9*100)+'%';b.style.background=col(v)}
  function pbar(id,v){$(id).style.width=Math.max(2,v)+'%';txt(id+'t',v.toFixed(1)+'%')}
  function tug(id,p){var t=$(id);t.textContent='';t.appendChild(el('div','','width:'+p+'%;background:var(--bull)','Bull '+Math.round(p)+'%'));t.appendChild(el('div','','flex:1;justify-content:flex-end;background:var(--bear)',(100-Math.round(p))+'% Bear'));t.appendChild(el('i','','left:40%'));t.appendChild(el('i','','left:60%'))}
- function tiles(id,rs){var T=$(id);T.textContent='';rs.forEach(function(r){var d=el('div','crw-t','background:'+col(r)+';color:'+(r>4.5&&r<6.5?'var(--fg)':'var(--bg)'));d.appendChild(el('b','',null,r.toFixed(1)));d.appendChild(el('span','',null,word(r)));T.appendChild(d)})}
+ function tiles(id,rs,ps){var T=$(id);T.textContent='';rs.forEach(function(r,i){var d=el('div','crw-t','background:'+col(r)+';color:'+(r>4.5&&r<6.5?'var(--fg)':'var(--bg)'));d.appendChild(el('b','',null,r.toFixed(1)));var p=ps?ps[i]:null;d.appendChild(el('span','',null,word(r)));if(p!=null&&Math.abs(r-p)>=0.3)d.appendChild(el('span','','font-size:10px;font-weight:600;opacity:.85',(r>p?'▲ ':'▼ ')+'from '+p.toFixed(1)));T.appendChild(d)})}
+ function needle0(s){var t=(s-1)/9*Math.PI;$('crw-needle0').setAttribute('x2',(320-205*Math.cos(t)).toFixed(1));$('crw-needle0').setAttribute('y2',(320-205*Math.sin(t)).toFixed(1))}
  function gauge(s){var cx=320,cy=320,r=250,pt=function(v){var t=(v-1)/9*Math.PI;return [cx-r*Math.cos(t),cy-r*Math.sin(t)]};
   var arc=function(a,b){var p=pt(a),q=pt(b);return 'M '+p[0].toFixed(1)+' '+p[1].toFixed(1)+' A '+r+' '+r+' 0 0 1 '+q[0].toFixed(1)+' '+q[1].toFixed(1)};
   $('crw-a1').setAttribute('d',arc(1,4.5));$('crw-a2').setAttribute('d',arc(4.5,6.5));$('crw-a3').setAttribute('d',arc(6.5,10));
@@ -170,10 +183,13 @@
   m.appendChild(el('div','crw-band','left:'+P(L.band_low)+'%;width:'+(P(L.band_high)-P(L.band_low))+'%'));
   m.appendChild(el('div','crw-exp','left:'+P(exLo)+'%;width:'+(P(exHi)-P(exLo))+'%'));
   if(L.day_low!=null)m.appendChild(el('div','crw-day','left:'+P(L.day_low)+'%;width:'+Math.max(.6,P(L.day_high)-P(L.day_low))+'%'));
-  m.appendChild(el('div','crw-tick','left:'+P(L.prev_close)+'%;top:30px;height:70px'));
+  m.appendChild(el('div','crw-tick','left:'+P(L.prev_close)+'%;top:56px;height:64px'));
+  var end=function(v,top,color,side){var d=el('div','crw-end','left:'+P(v)+'%;top:'+top+'px;color:'+color+';transform:translateX('+(side<0?'-100%':'0')+')',(side<0?'':'')+f0(v));m.appendChild(d)};
+  end(exLo,48,'#8FC3FF',-1);end(exHi,48,'#8FC3FF',1);
+  if(L.day_low!=null){end(L.day_low,120,'var(--fg)',-1);end(L.day_high,120,'var(--fg)',1)}
   var mk=function(v,label,top){var d=el('div','crw-mk','left:'+Math.min(94,Math.max(6,P(v)))+'%;top:'+top+'px');d.appendChild(document.createTextNode(label));d.appendChild(el('b','',null,f0(v)));m.appendChild(d)};
-  mk(L.prev_close,'Prior close',0);mk(pre?L.open:(L.last!=null?L.last:L.open),pre?'Implied open':(ph==='open'?'Now':'Close'),106);
-  txt('crw-min',f0(lo));txt('crw-max',f0(hi));
+  mk(L.prev_close,'Prior close',0);mk(pre?L.open:(L.last!=null?L.last:L.open),pre?'Implied open':(ph==='open'?'Now':'Close'),140);
+  txt('crw-lg1',f0(exLo)+'–'+f0(exHi));txt('crw-lg2',f0(L.band_low)+'–'+f0(L.band_high));txt('crw-lg3',L.day_low!=null?f0(L.day_low)+'–'+f0(L.day_high):'opens 8:30 CT');txt('crw-min',f0(lo));txt('crw-max',f0(hi));
   txt('crw-rng','±'+f0(L.range_pts/2)+' pts');
   txt('crw-rngn',L.range_used_pts!=null?('Used so far: '+f0(L.range_used_pts)+' of '+f0(L.range_pts)+' pts ('+Math.round(L.range_used_pts/L.range_pts*100)+'%)'):(L.range_pct.toFixed(2)+'% high-to-low expected'));
   txt('crw-vix',L.vix_now.toFixed(1));txt('crw-vixn',sg(L.vix_now-L.vix_prev,2)+' vs the prior close');
@@ -189,10 +205,22 @@
   pbar('crw-b1',L.close_up);pbar('crw-b2',L.close_above_open);pbar('crw-b3',L.gap_filled);
   var zone=f0(L.band_low)+'–'+f0(L.band_high);
   if(D){
-   gauge(D.composite);txt('crw-comp',D.composite.toFixed(1));
-   var gw=$('crw-gword');gw.textContent=word(D.composite).toUpperCase();gw.style.color=D.composite>=6.5?'var(--bull)':D.composite<=4.5?'var(--bear)':'var(--gold)';
-   txt('crw-ow','Overall: '+word(D.composite));txt('crw-ov',D.composite.toFixed(1));bar('crw-compb',D.composite);txt('crw-ps',D.price_score.toFixed(1));bar('crw-psb',D.price_score);txt('crw-vs',D.volume_score.toFixed(1));bar('crw-vsb',D.volume_score);
-   var all=[];D.tiles.forEach(function(g){all=all.concat(g.ratings);if(g.group.indexOf('Price')===0)tiles('crw-tA',g.ratings);else if(g.group.indexOf('Vol')===0&&g.group.indexOf('Volume')!==0)tiles('crw-tC',g.ratings);else tiles('crw-tB',g.ratings)});
+   var V=L.prov?{c:L.prov.composite,p:L.prov.price_score,v:L.prov.volume_score,c0:L.prov.prev_composite,p0:L.prov.prev_price_score,r:L.prov.ratings,r0:L.prov.prev_ratings}:{c:D.composite,p:D.price_score,v:D.volume_score,c0:D.composite,p0:D.price_score,r:null,r0:null};
+   var dayName=L.yday?L.yday.weekday:'the prior';
+   gauge(V.c);txt('crw-comp',V.c.toFixed(1));needle0(V.c0);
+   var dd=V.c-V.c0;txt('crw-gdelta','Now, with the overnight move · '+V.c0.toFixed(1)+' at '+dayName+"'s close"+(Math.abs(dd)>=0.05?' ('+(dd>0?'▲ ':'▼ ')+Math.abs(dd).toFixed(1)+')':''));
+   if(L.yday){var y=L.yday;txt('crw-ydh',y.weekday+"'s trend and the overnight move");txt('crw-y1k',y.weekday+' session');txt('crw-y1',sg(y.chg_pct,2)+'%');$('crw-y1').className='crw-v dsp '+(y.chg_pct>=0?'crw-up':'crw-dn');
+    txt('crw-y1n','Closed at '+y.close_in_range+'% of its range');
+    if(y.ah_chg_pct!=null){txt('crw-y2',sg(y.ah_chg_pct,2)+'%');$('crw-y2').className='crw-v dsp '+(y.ah_chg_pct>=0?'crw-up':'crw-dn');txt('crw-y2n','SPY '+y.ah_last.toFixed(2)+' at 7 PM ET')}else{txt('crw-y2','—');txt('crw-y2n','no after-hours trades')}
+    var g=pre?L.gap_pct:L.gap_pct;txt('crw-y3k',pre?'Overnight futures':'Opening gap');txt('crw-y3',sg(g,2)+'%');$('crw-y3').className='crw-v dsp '+(g>=0?'crw-up':'crw-dn');
+    txt('crw-y3n',pre?(y.pm_chg_pct!=null?'SPY premarket '+sg(y.pm_chg_pct,2)+'%':'implied open '+f0(L.open)):'open '+f0(L.open));
+    var lean=g>=0.2?(dd>=0.3?'Leaning up: overnight strength is lifting the indicators':'Higher open, but the indicators are not following yet'):g<=-0.2?(dd<=-0.3?'Leaning down: overnight weakness is pulling the indicators lower':'Lower open, but the indicators are holding up'):(dd>=0.3?'Indicators improving on a flat open':dd<=-0.3?'Indicators weakening on a flat open':'No clear lean from the overnight move');
+    if(!pre)lean=lean.replace('overnight','early-session');
+    var le=$('crw-lean');le.textContent=(dd>=0.3?'▲ ':dd<=-0.3?'▼ ':'► ')+lean;le.style.color=dd>=0.3?'#8FC3FF':dd<=-0.3?'#FF9A6E':'var(--fg)'}
+   txt('crw-basis',L.prov?('Price indicators recalculated with '+(pre?"today's implied open of "+f0(L.open):'the session so far')+'. Volume indicators use '+dayName+"'s close."):'');
+   var gw=$('crw-gword');gw.textContent=word(V.c).toUpperCase();gw.style.color=V.c>=6.5?'var(--bull)':V.c<=4.5?'var(--bear)':'var(--gold)';
+   var dl=function(a,b){return Math.abs(a-b)>=0.05?' ('+(a>b?'▲':'▼')+Math.abs(a-b).toFixed(1)+')':''};txt('crw-ow','Overall: '+word(V.c));txt('crw-ov',V.c.toFixed(1)+dl(V.c,V.c0));bar('crw-compb',V.c);txt('crw-ps',V.p.toFixed(1)+dl(V.p,V.p0));bar('crw-psb',V.p);txt('crw-vs',V.v.toFixed(1));bar('crw-vsb',V.v);
+   var all=[];if(V.r){all=V.r.slice();tiles('crw-tA',V.r.slice(0,5),V.r0.slice(0,5));tiles('crw-tB',V.r.slice(5,11),V.r0.slice(5,11));tiles('crw-tC',V.r.slice(11,12),V.r0.slice(11,12))}else{D.tiles.forEach(function(g){all=all.concat(g.ratings);if(g.group.indexOf('Price')===0)tiles('crw-tA',g.ratings);else if(g.group.indexOf('Vol')===0&&g.group.indexOf('Volume')!==0)tiles('crw-tC',g.ratings);else tiles('crw-tB',g.ratings)})}
    var nb=all.filter(function(r){return r>=6.5}).length,ne=all.filter(function(r){return r<=4.5}).length,nn=all.length-nb-ne;
    var c=$('crw-counts');c.textContent='';c.appendChild(el('span','','color:var(--bull)',nb+' bullish'));c.appendChild(document.createTextNode(' · '));c.appendChild(el('span','','color:#C9D1DE',nn+' neutral'));c.appendChild(document.createTextNode(' · '));c.appendChild(el('span','','color:var(--bear)',ne+' bearish'));
    tug('crw-tug1',D.p_up);tug('crw-tug2',D.p_up_weighted);
