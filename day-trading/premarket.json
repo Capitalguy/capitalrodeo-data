@@ -1,0 +1,206 @@
+{
+ "asof": "2026-12-10T03:52-06:00",
+ "asof_label": "3:52 AM CT",
+ "session_date": "2026-12-10",
+ "prior_session": "2026-12-09",
+ "instruments": {
+  "SPY": {
+   "rating": 2.1,
+   "label": "Bearish",
+   "z": -1.17,
+   "prev_close": 724.75,
+   "exp_gap_pct": -0.75,
+   "exp_open": 719.32,
+   "range_pct": 1.38,
+   "range_lo": 714.37,
+   "range_hi": 724.27,
+   "gap_fill": 0.453,
+   "agreement": 2,
+   "groups": {
+    "asia": 6.8,
+    "europe": 3.8,
+    "futures": 2.6,
+    "cross": 5.2,
+    "yesterday": 6.8
+   },
+   "yday": {
+    "cc_pct": 0.05,
+    "pos": 0.78
+   },
+   "hit": {
+    "all": 0.672,
+    "strong": 0.791,
+    "n": 366
+   }
+  },
+  "QQQ": {
+   "rating": 1.9,
+   "label": "Bearish",
+   "z": -1.33,
+   "prev_close": 653.69,
+   "exp_gap_pct": -1.23,
+   "exp_open": 645.66,
+   "range_pct": 1.83,
+   "range_lo": 639.74,
+   "range_hi": 651.57,
+   "gap_fill": 0.409,
+   "agreement": 2,
+   "groups": {
+    "asia": 6.8,
+    "europe": 3.8,
+    "futures": 2.3,
+    "cross": 5.2,
+    "yesterday": 7.7
+   },
+   "yday": {
+    "cc_pct": 0.61,
+    "pos": 0.88
+   },
+   "hit": {
+    "all": 0.689,
+    "strong": 0.845,
+    "n": 366
+   }
+  }
+ },
+ "confidence": "Low",
+ "event_risk": "HIGH",
+ "next_event": {
+  "time": "7:30 AM",
+  "ts": "2026-12-10T07:30:00-06:00",
+  "title": "Core CPI m/m",
+  "impact": "High"
+ },
+ "events": [
+  {
+   "time": "7:30 AM",
+   "ts": "2026-12-10T07:30:00-06:00",
+   "title": "Core CPI m/m",
+   "impact": "High"
+  },
+  {
+   "time": "7:30 AM",
+   "ts": "2026-12-10T07:30:00-06:00",
+   "title": "Core CPI y/y",
+   "impact": "High"
+  },
+  {
+   "time": "7:30 AM",
+   "ts": "2026-12-10T07:30:00-06:00",
+   "title": "CPI m/m",
+   "impact": "High"
+  },
+  {
+   "time": "7:30 AM",
+   "ts": "2026-12-10T07:30:00-06:00",
+   "title": "CPI y/y",
+   "impact": "High"
+  }
+ ],
+ "tiles": [
+  {
+   "key": "asia",
+   "name": "Asia (closed)",
+   "dot": "closed",
+   "detail": "Nikkei +0.8%, Hang Seng -0.1%, Shanghai +0.5%, KOSPI +1.7%",
+   "ratings": {
+    "SPY": 6.8,
+    "QQQ": 6.8
+   }
+  },
+  {
+   "key": "europe",
+   "name": "Europe",
+   "dot": "live",
+   "detail": "DAX -0.5%, Euro Stoxx 50 -0.6%, FTSE -0.3%, CAC -0.4%",
+   "ratings": {
+    "SPY": 3.8,
+    "QQQ": 3.8
+   }
+  },
+  {
+   "key": "futures",
+   "name": "US futures",
+   "dot": "live",
+   "detail": "ES -0.78%, NQ -1.29%, RTY -0.83% vs the Dec 9 close",
+   "ratings": {
+    "SPY": 2.6,
+    "QQQ": 2.3
+   }
+  },
+  {
+   "key": "cross",
+   "name": "Cross-asset",
+   "dot": "live",
+   "detail": "VIX +4.6%, Dollar +0.2%, 10-yr note +0.0%, Oil +0.0%, Gold -2.1%, Bitcoin -4.7%",
+   "ratings": {
+    "SPY": 5.2,
+    "QQQ": 5.2
+   }
+  },
+  {
+   "key": "yesterday",
+   "name": "Yesterday",
+   "dot": "closed",
+   "detail": "SPY +0.05%, QQQ +0.61%; SPY closed at 78% of its range",
+   "ratings": {
+    "SPY": 6.8,
+    "QQQ": 7.7
+   }
+  },
+  {
+   "key": "news",
+   "name": "Headlines (B)",
+   "dot": "live",
+   "ratings": {
+    "SPY": 3.9,
+    "QQQ": 3.9
+   },
+   "detail": "58 headlines \u00b7 20 positive, 29 negative \u00b7 themes: Tech and AI, Geopolitics, Fed and rates",
+   "in_score": false
+  },
+  {
+   "key": "calendar",
+   "name": "Event calendar (C)",
+   "dot": "live",
+   "risk": "HIGH",
+   "detail": "Core CPI m/m at 7:30 AM CT \u00b7 4 US events today",
+   "in_score": false
+  }
+ ],
+ "news": {
+  "n": 58,
+  "pos": 20,
+  "neg": 29,
+  "net": -0.056,
+  "rating": 3.9,
+  "themes": [
+   "Tech and AI",
+   "Geopolitics",
+   "Fed and rates"
+  ],
+  "feeds": 6
+ },
+ "vix": 21.61,
+ "raw": {
+  "^GDAXI": -0.55,
+  "^STOXX50E": -0.567,
+  "^FTSE": -0.323,
+  "^FCHI": -0.42,
+  "^VIX": 4.598,
+  "DX-Y.NYB": 0.184,
+  "JPY=X": -0.012,
+  "CL=F": 0.0,
+  "GC=F": -2.14,
+  "BTC-USD": -4.694,
+  "ZN=F": 0.015,
+  "ES=F": -0.781,
+  "NQ=F": -1.286,
+  "RTY=F": -0.829,
+  "^N225": 0.773,
+  "^HSI": -0.084,
+  "000001.SS": 0.485,
+  "^KS11": 1.715
+ },
+ "frozen": false
+}
