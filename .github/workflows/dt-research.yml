@@ -1,0 +1,18 @@
+name: Day Trading research (manual)
+on:
+  workflow_dispatch:
+permissions: {contents: read}
+jobs:
+  research:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+        with: {repository: Capitalguy/capitalrodeo-model, token: '${{ secrets.MODEL_REPO_TOKEN }}', path: model}
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.12'}
+      - run: pip install -q requests pandas numpy yfinance
+      - run: cd model && python dt_research.py ../research
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: {name: research, path: research}
