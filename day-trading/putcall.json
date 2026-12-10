@@ -127,7 +127,7 @@
   "etp_p50": 1.1
  },
  "oi": {
-  "asof": "2026-12-10T03:52-06:00",
+  "asof": "2026-12-10T03:55-06:00",
   "weeks": [
    {
     "week": "2026-12-11",
@@ -150,8 +150,8 @@
     "calls": 1586544.0,
     "puts": 2462957.0,
     "ratio": 1.552,
-    "norm": 1.048,
-    "lean": -0.48
+    "norm": 2.013,
+    "lean": 0.229
    },
    {
     "week": "2026-12-25",
@@ -198,8 +198,8 @@
     "calls": 733795.0,
     "puts": 1478538.0,
     "ratio": 2.015,
-    "norm": 1.048,
-    "lean": -0.922
+    "norm": 2.013,
+    "lean": -0.001
    },
    {
     "week": "2027-01-22",
@@ -258,8 +258,8 @@
     "calls": 146401.0,
     "puts": 833819.0,
     "ratio": 5.695,
-    "norm": 1.048,
-    "lean": -4.432
+    "norm": 2.013,
+    "lean": -1.83
    },
    {
     "week": "2027-02-26",
@@ -306,8 +306,8 @@
     "calls": 490289.0,
     "puts": 1164950.0,
     "ratio": 2.376,
-    "norm": 1.048,
-    "lean": -1.266
+    "norm": 2.013,
+    "lean": -0.181
    },
    {
     "week": "2027-03-26",
@@ -354,8 +354,8 @@
     "calls": 66604.0,
     "puts": 145114.0,
     "ratio": 2.179,
-    "norm": 1.048,
-    "lean": -1.078
+    "norm": 2.013,
+    "lean": -0.083
    },
    {
     "week": "2027-04-23",
@@ -414,7 +414,7 @@
     "calls": 0,
     "puts": 0,
     "ratio": null,
-    "norm": 1.048,
+    "norm": 2.013,
     "lean": null
    },
    {
@@ -458,11 +458,12 @@
   "total_puts": 8081864.0,
   "ratio": 1.702,
   "norm_weekly": 1.157,
-  "norm_monthly": 1.048,
-  "norm_source": "provisional: from today's full option chain (0/60 days of history logged)",
-  "lean": -0.837,
-  "rating": 1.0,
-  "put_heavy": 11,
+  "norm_monthly": 2.013,
+  "norm_source": "provisional: average of the window itself until 60 days are logged (1/60)",
+  "lean": -0.099,
+  "rating": null,
+  "baseline_days": 1,
+  "put_heavy": 10,
   "with_exp": 15,
   "biggest": "Dec 18"
  },
