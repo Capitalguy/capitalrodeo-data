@@ -49,6 +49,21 @@ h1{margin:6px 0 4px;font-size:34px}
 .soon{display:flex;flex-direction:column;gap:8px;font-size:13px;color:var(--mut)}
 .soon ul{margin:0;padding-left:18px;columns:2;column-gap:24px}
 .err{background:#3a1f1a;color:#FFB59A;padding:10px 14px;border-radius:8px;font-size:13px}
+.cn{display:grid;grid-template-columns:minmax(0,1.45fr) minmax(0,1fr);gap:22px;align-items:start}
+.cal{max-height:560px;overflow-y:auto;padding:0}
+.cal table{width:100%;border-collapse:collapse;font-size:12.5px}
+.cal th{position:sticky;top:0;background:var(--bg);text-align:right;color:var(--mut);font-weight:500;padding:9px 10px;border-bottom:1px solid var(--line)}
+.cal th:nth-child(-n+2){text-align:left}
+.cal td{padding:6px 10px;border-bottom:1px solid var(--chip);text-align:right;white-space:nowrap}
+.cal td:nth-child(2){text-align:left;white-space:normal}.cal td:first-child{text-align:left;color:var(--mut)}
+.cal tr.day td{background:var(--panel);color:var(--gold);font-weight:600;text-align:left;padding:7px 10px}
+.cal tr.past td{opacity:.72}.cal tr.next td{background:#1f2c48}
+.imp{display:inline-block;width:7px;height:7px;border-radius:50%;margin-right:7px;vertical-align:middle}
+.tone{font-size:11.5px;font-weight:600;padding:1px 6px;border-radius:5px;background:var(--chip)}
+.nw{display:flex;flex-direction:column;gap:0}
+.nw a{color:var(--fg);text-decoration:none;font-size:13.5px;font-weight:600;line-height:1.35}.nw a:hover{color:var(--gold)}
+.ni{padding:10px 0;border-bottom:1px solid var(--chip);display:flex;gap:10px}.ni:last-child{border-bottom:0}
+.nm{font-size:11.5px;color:var(--mut);margin-top:3px}
 footer{display:flex;justify-content:space-between;font-size:12px;color:var(--dim);border-top:1px solid var(--line);padding-top:12px}
 </style>
 </head>
@@ -78,6 +93,15 @@ footer{display:flex;justify-content:space-between;font-size:12px;color:var(--dim
    <div class="note" id="lv-note"></div>
   </section>
  </div>
+ <section class="win">
+  <div class="wh"><h2 class="dsp">Economic Calendar &amp; News</h2><span id="cn-upd">Every 15 min</span></div>
+  <div class="g4" id="cn-stats"></div>
+  <div class="cn">
+   <div class="card cal" id="cn-cal"></div>
+   <div class="card"><div style="display:flex;justify-content:space-between;font-size:13px"><span style="font-weight:600">Most market-moving news</span><span class="sm">last 24 hours</span></div><div class="nw" id="cn-news"></div></div>
+  </div>
+  <div class="note">Calendar: US releases from the Nasdaq economic calendar, times in CT. <span style="color:#F2C14E">●</span> high impact, <span style="color:#8A97AD">●</span> medium. Surprise = actual vs consensus, colored by what it usually means for stocks: hotter inflation or higher jobless claims read bearish, stronger growth bullish, jobs mixed. News: ranked by topic (Fed, inflation, jobs, growth weigh most), how many outlets run the story, how recent it is and how strong its tone is; links open the original article. Sources: Finviz news (WSJ, Bloomberg, Reuters, MarketWatch, CNBC and others), WSJ, MarketWatch, CNBC, Nasdaq, Yahoo Finance, Federal Reserve and BEA feeds.</div>
+ </section>
  <section class="win">
   <div class="wh"><h2 class="dsp">Put/Call Ratio</h2><span id="pc-upd">Options sentiment · SPY/QQQ every 5 min in session · Cboe history since 2006</span></div>
   <div class="pc3">
@@ -116,7 +140,7 @@ footer{display:flex;justify-content:space-between;font-size:12px;color:var(--dim
   var ne=p.next_event;
   $('pm-stats').innerHTML=stat('Expected range SPY',I.SPY.range_lo.toFixed(2)+'–'+I.SPY.range_hi.toFixed(2))+stat('Expected range QQQ',I.QQQ.range_lo.toFixed(2)+'–'+I.QQQ.range_hi.toFixed(2))+
    stat('Confidence',p.confidence+(p.event_risk==='HIGH'?' · data day':''),p.confidence==='Low'?'#FF9A6E':null)+stat('Next event',ne?ne.title+' '+ne.time:'None today');
-  $('pm-tiles').innerHTML=p.tiles.map(function(t){
+  $('pm-tiles').innerHTML=p.tiles.filter(function(t){return t.key!=='calendar'}).map(function(t){
    var c;if(t.key==='calendar'){c=chip('Risk '+t.risk,t.risk==='HIGH'?'#FF9A6E':t.risk==='MEDIUM'?'#F2C14E':'#C9D1DE')}
    else{c=chip('SPY '+t.ratings.SPY.toFixed(1),col(t.ratings.SPY))+chip('QQQ '+t.ratings.QQQ.toFixed(1),col(t.ratings.QQQ))}
    var dot=fr&&t.dot==='live'?'open':t.dot;
@@ -141,6 +165,29 @@ footer{display:flex;justify-content:space-between;font-size:12px;color:var(--dim
   $('lv-note').textContent='Rule-based v1: the score weighs VWAP, the opening range, breadth and the morning check most; the dashed gold needle is the premarket call frozen at the open. Day type: trend day when price holds beyond the opening range and VWAP with broad participation; gap fading or extending when the session moves against or with the opening gap. Every reading is logged and the rules will be tuned after 4–6 weeks.';
  }
  function todayCT(){var n=new Date(new Date().toLocaleString('en-US',{timeZone:'America/Chicago'}));return n.getFullYear()+'-'+String(n.getMonth()+1).padStart(2,'0')+'-'+String(n.getDate()).padStart(2,'0')}
+
+ function renderCN(c){
+  if(!c){return}
+  $('cn-upd').textContent='Every 15 min · Updated '+c.asof_label;
+  var C=c.calendar||{},days=C.days||[],nx=C.next_high,today=days.filter(function(d){return d.today})[0];
+  var rel=today?today.events.filter(function(e){return e.released&&e.impact==='High'}):[],last=rel[rel.length-1];
+  function tcol(t){return t==='bullish'?'#5AA9FF':t==='bearish'?'#FF7A45':t==='mixed'?'#F2C14E':'#C9D1DE'}
+  var cnt=0;days.forEach(function(d){if(!d.past)d.events.forEach(function(e){if(e.impact==='High'&&!e.released)cnt++})});
+  var mins=nx?Math.round((new Date(nx.ts)-new Date())/60000):null;
+  $('cn-stats').innerHTML=stat('Next high-impact release',nx?nx.event+' · '+(new Date(nx.ts).toLocaleDateString('en-US',{weekday:'short',timeZone:'America/Chicago'}))+' '+nx.time:'None in the next week')+
+   stat('Countdown',mins==null?'—':mins<0?'Due now':mins<120?mins+' min':mins<2880?Math.round(mins/60)+' h':Math.round(mins/1440)+' days')+
+   stat('Latest result today',last?last.event+' '+last.actual+' vs '+(last.consensus||'—'):'None yet',last?tcol(last.tone):null)+stat('High-impact releases ahead',cnt+' in the next 5 trading days');
+  var h='<table><thead><tr><th>Time CT</th><th>Event</th><th>Actual</th><th>Consensus</th><th>Previous</th><th>Surprise</th></tr></thead><tbody>';
+  days.forEach(function(d){h+='<tr class="day"><td colspan="6">'+esc(d.label)+(d.today?' · today':'')+(d.ok?'':' · not available')+'</td></tr>';
+   if(!d.events.length)h+='<tr><td></td><td class="sm">No high or medium-impact US releases</td><td></td><td></td><td></td><td></td></tr>';
+   d.events.forEach(function(e){var isn=nx&&e.ts===nx.ts&&e.event===nx.event;
+    h+='<tr class="'+(e.released?'past':'')+(isn?' next':'')+'"><td>'+esc(e.time)+'</td><td><i class="imp" style="background:'+(e.impact==='High'?'#F2C14E':'#8A97AD')+'"></i>'+esc(e.event)+'</td><td style="font-weight:600;color:'+(e.tone?tcol(e.tone):'var(--fg)')+'">'+esc(e.actual||'—')+'</td><td>'+esc(e.consensus||'—')+'</td><td>'+esc(e.previous||'—')+'</td><td>'+(e.tone?'<span class="tone" style="color:'+tcol(e.tone)+'">'+esc(e.tone)+'</span>':'')+'</td></tr>'})});
+  $('cn-cal').innerHTML=h+'</tbody></table>';
+  var tr=$('cn-cal').querySelector('tr.next')||$('cn-cal').querySelector('tr.day:nth-of-type(1)');
+  try{var td=[].slice.call($('cn-cal').querySelectorAll('tr.day')).filter(function(r){return /today/.test(r.textContent)})[0];if(td)$('cn-cal').scrollTop=td.offsetTop-40}catch(e){}
+  $('cn-news').innerHTML=(c.news||[]).map(function(n){var u=/^https?:\/\//.test(n.url)?n.url:'#';
+   return '<div class="ni"><i class="dot" style="margin-top:5px;flex:none;background:'+tcol(n.tone)+'"></i><div><a href="'+esc(u)+'" target="_blank" rel="noopener nofollow">'+esc(n.title)+'</a><div class="nm">'+esc(n.source)+' · '+esc(n.time)+' CT · '+esc(n.topic)+(n.outlets&&n.outlets.length>1?' · '+n.outlets.length+' outlets':'')+'</div></div></div>'}).join('')||'<div class="sm" style="padding:10px 0">No news loaded</div>';
+ }
 
  function renderPC(c,phase){
   var I=c.intraday||{},cb=c.cboe||{},R=cb.ratios||{},Zn=c.zones||{};
@@ -214,10 +261,10 @@ footer{display:flex;justify-content:space-between;font-size:12px;color:var(--dim
 
  function phaseOf(){var n=new Date(new Date().toLocaleString('en-US',{timeZone:'America/Chicago'})),m=n.getHours()*60+n.getMinutes(),d=n.getDay();
   if(d===0||d===6)return 'closed';return m<510?(m>=120?'pre':'closed'):m<900?'open':'closed'}
- function render(p,c,L){
+ function render(p,c,L,N){
   var ph=phaseOf(),pl=$('pill');pl.className='pill'+(ph==='pre'?' pre':ph==='open'?' open':'');pl.textContent=ph==='pre'?'Premarket':ph==='open'?'Market open':'Market closed';
   var d=new Date(p.session_date+'T12:00:00');$('sub').textContent='SPY and QQQ · '+d.toLocaleDateString('en-US',{weekday:'long',month:'short',day:'numeric'});
-  renderPM(p);renderLive(L,ph);if(c)renderPC(c,ph);$('err').hidden=true;fit()}
+  renderPM(p);renderLive(L,ph);renderCN(N);if(c)renderPC(c,ph);$('err').hidden=true;fit()}
  function fail(m){var e=$('err');e.hidden=false;e.textContent=m;$('pill').textContent='Offline';fit()}
  function fit(){var f=$('fit'),w=$('dt');var inFrame=window.self!==window.top;
   if(inFrame){document.documentElement.style.overflow='hidden';document.body.style.overflow='hidden'}
@@ -225,8 +272,8 @@ footer{display:flex;justify-content:space-between;font-size:12px;color:var(--dim
   var s=vw/W;if(inFrame&&vh>0)s=Math.min(s,vh/H);if(!(s>0))s=1;
   w.style.transformOrigin='top left';w.style.transform='scale('+s+')';f.style.width=(W*s)+'px';f.style.height=(H*s)+'px';f.style.margin='0 auto';f.style.overflow='hidden'}
  function load(){var t='?t='+Date.now();
-  Promise.all([fetch(BASE+'premarket.json'+t).then(function(r){return r.json()}),fetch(BASE+'putcall.json'+t).then(function(r){return r.json()}).catch(function(){return null}),fetch(BASE+'live.json'+t).then(function(r){return r.json()}).catch(function(){return null})])
-  .then(function(x){try{render(x[0],x[1],x[2])}catch(e){fail('Display error: '+e.message)}})
+  Promise.all([fetch(BASE+'premarket.json'+t).then(function(r){return r.json()}),fetch(BASE+'putcall.json'+t).then(function(r){return r.json()}).catch(function(){return null}),fetch(BASE+'live.json'+t).then(function(r){return r.json()}).catch(function(){return null}),fetch(BASE+'calnews.json'+t).then(function(r){return r.json()}).catch(function(){return null})])
+  .then(function(x){try{render(x[0],x[1],x[2],x[3])}catch(e){fail('Display error: '+e.message)}})
   .catch(function(e){fail('Could not load the data ('+(e&&e.message||'network')+'). Please try again in a few minutes.')})}
  window.addEventListener('resize',fit);if(document.fonts&&document.fonts.ready)document.fonts.ready.then(fit);
  load();setInterval(load,5*60*1000);
