@@ -1,0 +1,18 @@
+name: Day Trading live gauge test (manual, no commit)
+on:
+  workflow_dispatch:
+permissions: {contents: read}
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with: {repository: Capitalguy/capitalrodeo-model, token: '${{ secrets.MODEL_REPO_TOKEN }}', path: model}
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.12'}
+      - run: pip install -q -r model/requirements-dt.txt
+      - run: |
+          mkdir -p /tmp/d && cp day-trading/premarket*.json /tmp/d/ 2>/dev/null || true
+          cd model && time python dt_live.py /tmp/d && cat /tmp/d/live.json
