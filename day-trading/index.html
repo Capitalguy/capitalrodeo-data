@@ -71,13 +71,11 @@ footer{display:flex;justify-content:space-between;font-size:12px;color:var(--dim
    <div class="note" id="pm-note"></div>
   </section>
   <section class="win">
-   <div class="wh"><h2 class="dsp">Live Gauge</h2><span>Every 5 min · 8:30 AM–3:00 PM CT</span></div>
-   <div class="card soon">
-    <div class="lab" style="color:var(--fg)">Coming in phase 3</div>
-    <div>The live gauge will score the session every 5 minutes after the open. It is built separately because the back-test shows that overnight data cannot tell the direction after the bell; that has to come from what the market does once it trades.</div>
-    <ul><li>Price vs VWAP</li><li>Opening range</li><li>Breadth (sectors, top 50)</li><li>Leadership (QQQ, IWM, RSP)</li><li>Risk appetite</li><li>Fear (VIX)</li><li>Volume pace</li><li>Rates and dollar</li><li>Morning check</li></ul>
-   </div>
-   <div class="g2" id="frozen"></div>
+   <div class="wh"><h2 class="dsp">Live Gauge</h2><span id="lv-upd">Every 5 min · 8:30 AM–3:00 PM CT</span></div>
+   <div class="g2" id="lv-gauges"></div>
+   <div class="g4" id="lv-stats"></div>
+   <div class="g2" id="lv-tiles"></div>
+   <div class="note" id="lv-note"></div>
   </section>
  </div>
  <section class="win">
@@ -102,9 +100,9 @@ footer{display:flex;justify-content:space-between;font-size:12px;color:var(--dim
  function dotc(k){return k==='live'?'var(--live)':k==='open'?'var(--gold)':'var(--dim)'}
  function pct(x,d){return x==null?'—':(x>0?'+':'')+x.toFixed(d==null?2:d)+'%'}
  function needle(r){var f=Math.max(0,Math.min(1,(r-1)/9)),a=Math.PI*(1-f);return [100+64*Math.cos(a),100-64*Math.sin(a)]}
- function gauge(sym,r,note,sub){var n=needle(r);
+ function gauge(sym,r,note,sub,ghost){var n=needle(r),g=ghost==null?null:needle(ghost);
   return '<div class="card gauge"><div class="gtop"><b>'+esc(sym)+'</b><span>'+esc(note)+'</span></div>'+
-  '<svg width="200" height="112" viewBox="0 0 200 112" aria-hidden="true"><path d="M20 100 A80 80 0 0 1 60 30.72" fill="none" stroke="#FF7A45" stroke-width="14"/><path d="M60 30.72 A80 80 0 0 1 140 30.72" fill="none" stroke="#3A475F" stroke-width="14"/><path d="M140 30.72 A80 80 0 0 1 180 100" fill="none" stroke="#5AA9FF" stroke-width="14"/><line x1="100" y1="100" x2="'+n[0].toFixed(1)+'" y2="'+n[1].toFixed(1)+'" stroke="#F4EFE6" stroke-width="3" stroke-linecap="round"/><circle cx="100" cy="100" r="6" fill="#F4EFE6"/></svg>'+
+  '<svg width="200" height="112" viewBox="0 0 200 112" aria-hidden="true"><path d="M20 100 A80 80 0 0 1 60 30.72" fill="none" stroke="#FF7A45" stroke-width="14"/><path d="M60 30.72 A80 80 0 0 1 140 30.72" fill="none" stroke="#3A475F" stroke-width="14"/><path d="M140 30.72 A80 80 0 0 1 180 100" fill="none" stroke="#5AA9FF" stroke-width="14"/>'+(g?'<line x1="100" y1="100" x2="'+g[0].toFixed(1)+'" y2="'+g[1].toFixed(1)+'" stroke="#F2C14E" stroke-width="2" stroke-dasharray="4 4"/>':'')+'<line x1="100" y1="100" x2="'+n[0].toFixed(1)+'" y2="'+n[1].toFixed(1)+'" stroke="#F4EFE6" stroke-width="3" stroke-linecap="round"/><circle cx="100" cy="100" r="6" fill="#F4EFE6"/></svg>'+
   '<div class="big dsp">'+r.toFixed(1)+'</div><div class="lab" style="color:'+col(r)+'">'+esc(lab(r))+'</div><div class="sm">'+sub+'</div></div>'}
  function stat(k,v,c){return '<div class="stat"><span class="k">'+esc(k)+'</span><span class="v"'+(c?' style="color:'+c+'"':'')+'>'+esc(v)+'</span></div>'}
  function chip(t,c){return '<span class="chip" style="color:'+c+'">'+esc(t)+'</span>'}
@@ -125,9 +123,24 @@ footer{display:flex;justify-content:space-between;font-size:12px;color:var(--dim
    return tile(t.name,dot,c,t.detail+(t.in_score===false&&t.key==='news'?' · trial, not in the score':''))}).join('');
   var h=I.SPY.hit,q=I.QQQ.hit;
   $('pm-note').textContent='The score forecasts where SPY and QQQ close today compared with yesterday\'s close, from the overnight moves (weights from a back-test). Walk-forward test over '+h.n+' sessions: direction right '+Math.round(h.all*100)+'% (SPY) and '+Math.round(q.all*100)+'% (QQQ), '+Math.round(h.strong*100)+'% and '+Math.round(q.strong*100)+'% on the strongest 30% of mornings. Tile ratings show each group\'s mood; the score weights them by what the test found, so futures count most. Expected range = high to low around the expected open. Headlines are on trial and not in the score.';
-  if(fr){$('frozen').innerHTML=['SPY','QQQ'].map(function(s){var x=I[s];return '<div class="card"><span class="sm"><i class="dot" style="background:var(--gold)"></i>'+s+' premarket call (frozen)</span><span class="big dsp" style="font-size:26px;color:'+col(x.rating)+'">'+x.rating.toFixed(1)+'</span><span class="sm">'+esc(lab(x.rating))+' · exp. open '+pct(x.exp_gap_pct)+'</span></div>'}).join('')}
-  else $('frozen').innerHTML='';
+
  }
+
+ function renderLive(L,phase){
+  if(!L||L.session_date!==todayCT()){
+   $('lv-gauges').innerHTML='';$('lv-stats').innerHTML='';$('lv-tiles').innerHTML='<div class="card soon" style="grid-column:1/-1"><div class="lab" style="color:var(--fg)">'+(phase==='pre'?'Starts at the 8:30 AM CT open':'No session data yet today')+'</div><div>Every 5 minutes after the open: price vs VWAP, opening range, breadth, leadership, risk appetite, fear, volume pace, rates and dollar, and a check against the premarket call.</div></div>';
+   $('lv-note').textContent='';$('lv-upd').textContent='Every 5 min · 8:30 AM–3:00 PM CT';return}
+  var I=L.instruments,closed=phase!=='open';
+  $('lv-upd').textContent=(closed?'Session closed · last reading ':'Every 5 min · Updated ')+L.asof_label;
+  $('lv-gauges').innerHTML=['SPY','QQQ'].map(function(s){var x=I[s],ch=x.change==null?'':(x.change>0?'▲ +':x.change<0?'▼ ':'● ')+(x.change===0?'0.0':x.change.toFixed(1));
+   return gauge(s,x.rating,ch,(x.call!=null?'<span style="color:#F2C14E">- -</span> Premarket call '+x.call.toFixed(1)+' · ':'')+esc(x.day_type),x.call)}).join('');
+  var f=I.SPY.follow;
+  $('lv-stats').innerHTML=stat('Session SPY',pct(I.SPY.day_pct),I.SPY.day_pct>=0?'#5AA9FF':'#FF7A45')+stat('Session QQQ',pct(I.QQQ.day_pct),I.QQQ.day_pct>=0?'#5AA9FF':'#FF7A45')+
+   stat('Morning lean',f==null?'No clear lean':f?'Holding':'Reversed')+stat('Next update',closed?'Tomorrow 8:30 AM':L.next_update);
+  $('lv-tiles').innerHTML=L.tiles.map(function(t){return tile(t.name,closed&&t.dot==='live'?'closed':t.dot,chip('SPY '+t.ratings.SPY.toFixed(1),col(t.ratings.SPY))+chip('QQQ '+t.ratings.QQQ.toFixed(1),col(t.ratings.QQQ)),t.detail)}).join('');
+  $('lv-note').textContent='Rule-based v1: the score weighs VWAP, the opening range, breadth and the morning check most; the dashed gold needle is the premarket call frozen at the open. Day type: trend day when price holds beyond the opening range and VWAP with broad participation; gap fading or extending when the session moves against or with the opening gap. Every reading is logged and the rules will be tuned after 4–6 weeks.';
+ }
+ function todayCT(){var n=new Date(new Date().toLocaleString('en-US',{timeZone:'America/Chicago'}));return n.getFullYear()+'-'+String(n.getMonth()+1).padStart(2,'0')+'-'+String(n.getDate()).padStart(2,'0')}
 
  function renderPC(c,phase){
   var I=c.intraday||{},cb=c.cboe||{},R=cb.ratios||{},Zn=c.zones||{};
@@ -201,10 +214,10 @@ footer{display:flex;justify-content:space-between;font-size:12px;color:var(--dim
 
  function phaseOf(){var n=new Date(new Date().toLocaleString('en-US',{timeZone:'America/Chicago'})),m=n.getHours()*60+n.getMinutes(),d=n.getDay();
   if(d===0||d===6)return 'closed';return m<510?(m>=120?'pre':'closed'):m<900?'open':'closed'}
- function render(p,c){
+ function render(p,c,L){
   var ph=phaseOf(),pl=$('pill');pl.className='pill'+(ph==='pre'?' pre':ph==='open'?' open':'');pl.textContent=ph==='pre'?'Premarket':ph==='open'?'Market open':'Market closed';
   var d=new Date(p.session_date+'T12:00:00');$('sub').textContent='SPY and QQQ · '+d.toLocaleDateString('en-US',{weekday:'long',month:'short',day:'numeric'});
-  renderPM(p);if(c)renderPC(c,ph);$('err').hidden=true;fit()}
+  renderPM(p);renderLive(L,ph);if(c)renderPC(c,ph);$('err').hidden=true;fit()}
  function fail(m){var e=$('err');e.hidden=false;e.textContent=m;$('pill').textContent='Offline';fit()}
  function fit(){var f=$('fit'),w=$('dt');var inFrame=window.self!==window.top;
   if(inFrame){document.documentElement.style.overflow='hidden';document.body.style.overflow='hidden'}
@@ -212,8 +225,8 @@ footer{display:flex;justify-content:space-between;font-size:12px;color:var(--dim
   var s=vw/W;if(inFrame&&vh>0)s=Math.min(s,vh/H);if(!(s>0))s=1;
   w.style.transformOrigin='top left';w.style.transform='scale('+s+')';f.style.width=(W*s)+'px';f.style.height=(H*s)+'px';f.style.margin='0 auto';f.style.overflow='hidden'}
  function load(){var t='?t='+Date.now();
-  Promise.all([fetch(BASE+'premarket.json'+t).then(function(r){return r.json()}),fetch(BASE+'putcall.json'+t).then(function(r){return r.json()}).catch(function(){return null})])
-  .then(function(x){try{render(x[0],x[1])}catch(e){fail('Display error: '+e.message)}})
+  Promise.all([fetch(BASE+'premarket.json'+t).then(function(r){return r.json()}),fetch(BASE+'putcall.json'+t).then(function(r){return r.json()}).catch(function(){return null}),fetch(BASE+'live.json'+t).then(function(r){return r.json()}).catch(function(){return null})])
+  .then(function(x){try{render(x[0],x[1],x[2])}catch(e){fail('Display error: '+e.message)}})
   .catch(function(e){fail('Could not load the data ('+(e&&e.message||'network')+'). Please try again in a few minutes.')})}
  window.addEventListener('resize',fit);if(document.fonts&&document.fonts.ready)document.fonts.ready.then(fit);
  load();setInterval(load,5*60*1000);
