@@ -44,10 +44,16 @@ a.mb-card:hover{border-color:var(--gold)}
   <div class="mb-cta">Open the SPY Barometer →</div>
  </a>
  <a class="mb-card" data-page="day" href="https://www.capitalrodeo.com/market-barometers/day-trading-baro" target="_top">
-  <span class="mb-pill mb-soon">Coming soon</span>
+  <span class="mb-pill mb-live">Live</span>
   <h2 class="dsp">Day Trading Barometer</h2>
-  <p class="mb-desc">Intraday conditions for active traders: opening drive, range expansion and momentum through the session.</p>
-  <div class="mb-cta">Learn more →</div>
+  <p class="mb-desc">Premarket call for SPY and QQQ from Asia, Europe, futures and cross-asset moves, plus put/call positioning. Live session gauge coming next.</p>
+  <div class="mb-stats">
+   <div class="mb-stat"><div class="mb-k">SPY call</div><div class="mb-v dsp" id="dt-spy">—</div></div>
+   <div class="mb-stat"><div class="mb-k">QQQ call</div><div class="mb-v dsp" id="dt-qqq">—</div></div>
+   <div class="mb-stat"><div class="mb-k">SPY put/call</div><div class="mb-v dsp" id="dt-pc">—</div></div>
+  </div>
+  <div class="mb-upd" id="dt-upd"></div>
+  <div class="mb-cta">Open the Day Trading Barometer →</div>
  </a>
  <a class="mb-card" data-page="swing" href="https://www.capitalrodeo.com/market-barometers/swing-trading-baro" target="_top">
   <span class="mb-pill mb-soon">Coming soon</span>
@@ -91,6 +97,16 @@ a.mb-card:hover{border-color:var(--gold)}
    $('mb-upd').textContent='Updated '+L.updated_label;fit();
   }).catch(function(){});
  }
+ function dtcol(v){return v>=6.6?'var(--bull)':v<=4.4?'var(--bear)':'var(--fg)'}
+ function dtword(v){return v>=6.6?'Bullish':v<=4.4?'Bearish':'Neutral'}
+ function loadDT(){var t='?t='+Date.now();
+  fetch('day-trading/premarket.json'+t).then(function(r){return r.json()}).then(function(p){
+   ['SPY','QQQ'].forEach(function(s){var e=$('dt-'+s.toLowerCase()),v=p.instruments[s].rating;e.textContent=v.toFixed(1)+' '+dtword(v);e.style.color=dtcol(v)});
+   $('dt-upd').textContent=(p.frozen?'Call frozen at the open · ':'Updated ')+new Date(p.session_date+'T12:00:00').toLocaleDateString('en-US',{weekday:'short',month:'short',day:'numeric'})+', '+p.asof_label+(p.event_risk==='HIGH'?' · US data day':'');fit();
+  }).catch(function(){});
+  fetch('day-trading/putcall.json'+t).then(function(r){return r.json()}).then(function(c){var v=((c.intraday||{}).SPY||{}).ratio;if(v!=null)$('dt-pc').textContent=v.toFixed(2)}).catch(function(){});
+ }
+ loadDT();setInterval(loadDT,5*60*1000);
  window.addEventListener('resize',fit);if(document.fonts&&document.fonts.ready)document.fonts.ready.then(fit);
  fit();load();setInterval(load,5*60*1000);
 })();
