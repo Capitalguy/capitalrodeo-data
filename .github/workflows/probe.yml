@@ -18,20 +18,19 @@ jobs:
           def tr(n,f):
               try: print('OK  ',n,'|',f())
               except Exception as e: print('FAIL',n,'|',type(e).__name__,str(e)[:160])
-          for u in ['https://nfs.faireconomy.media/ff_calendar_thisweek.json','https://nfs.faireconomy.media/ff_calendar_nextweek.json',
-                    'https://finviz.com/news.ashx','https://finviz.com/calendar.ashx',
-                    'https://www.barrons.com/market-data/rss','https://feeds.content.dowjones.io/public/rss/RSSMarketsMain',
-                    'https://feeds.content.dowjones.io/public/rss/mw_realtimeheadlines','https://feeds.content.dowjones.io/public/rss/mw_bulletins',
-                    'https://www.morningstar.com/news/rss','https://www.morningstar.com/feeds/news','https://www.morningstar.com/news',
-                    'https://www.barrons.com/real-time','https://seekingalpha.com/market_currents.xml','https://www.nasdaq.com/feed/rssoutbound?category=Markets',
-                    'https://api.tradingeconomics.com/calendar/country/united%20states?c=guest:guest&f=json',
-                    'https://fred.stlouisfed.org/graph/fredgraph.csv?id=CPIAUCSL','https://www.bls.gov/schedule/news_release/current_year.asp',
-                    'https://www.investing.com/economic-calendar/','https://www.marketwatch.com/economy-politics/calendar',
-                    'https://www.reuters.com/markets/','https://www.federalreserve.gov/feeds/press_all.xml','https://www.bls.gov/feed/bls_latest.rss',
-                    'https://apps.bea.gov/rss/rss.xml']:
+          for u in ['https://finviz.com/calendar/economic','https://finviz.com/calendar.ashx?v=economic',
+                    'https://api.nasdaq.com/api/calendar/economicevents?date=2026-12-10','https://api.nasdaq.com/api/calendar/economicevents?date=2026-12-16',
+                    'https://www.nasdaq.com/feed/rssoutbound?category=Economy']:
               def g(u=u):
-                  r=requests.get(u,headers=H,timeout=30); t=r.text
-                  return f"{r.status_code} {len(t)}B {t[:400]!r}"
+                  r=requests.get(u,headers={**H,'Accept':'application/json, text/html'},timeout=30); t=r.text
+                  i=t.find('Actual'); i=t.find('actual') if i<0 else i
+                  return f"{r.status_code} {len(t)}B head {t[:200]!r} ... actual@{i}: {t[max(0,i-300):i+500]!r}"
               tr(u,g)
+          import re as _re
+          def fz():
+              t=requests.get('https://finviz.com/news.ashx',headers=H,timeout=30).text
+              rows=_re.findall(r'class="nn-tab-link"[^>]*href="([^"]+)"[^>]*>([^<]+)<',t)
+              return f"{len(rows)} rows; sample {rows[:6]}; snippet {t[t.find('nn-tab-link')-600:t.find('nn-tab-link')+400]!r}"
+          tr('finviz news parse',fz)
           import json as _j
           tr('ff fields',lambda: _j.dumps(requests.get('https://nfs.faireconomy.media/ff_calendar_thisweek.json',headers=H,timeout=30).json()[:3]))
