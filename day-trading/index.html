@@ -1,0 +1,223 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Day Trading Barometer · CapitalRodeo</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<style>
+html,body{margin:0;background:#0E1726}
+.dt{--bg:#0E1726;--panel:#16223A;--line:#26324A;--chip:#1B2A45;--fg:#F4EFE6;--mut:#A9B4C7;--dim:#8A97AD;--gold:#F2C14E;--bull:#5AA9FF;--bear:#FF7A45;--neu:#3A475F;--live:#6FD08C;
+ width:1200px;background:var(--bg);color:var(--fg);font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;padding:32px;box-sizing:border-box;line-height:1.35;display:flex;flex-direction:column;gap:22px}
+.dt *{box-sizing:border-box}
+.dsp{font-family:"Space Grotesk",Inter,sans-serif;font-weight:700}
+.top{display:flex;justify-content:space-between;align-items:flex-end;gap:20px}
+.brand{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);font-weight:600}
+h1{margin:6px 0 4px;font-size:34px}
+.sub{font-size:14px;color:var(--mut)}
+.legend{display:flex;gap:16px;font-size:12.5px;color:var(--mut);align-items:center}
+.dot{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:6px;vertical-align:middle}
+.pill{font-size:13px;font-weight:600;padding:3px 11px;border-radius:999px;background:var(--neu)}
+.pill.pre{background:var(--gold);color:var(--bg)}.pill.open{background:var(--bull);color:var(--bg)}
+.row2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px;align-items:start}
+.win{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:22px;display:flex;flex-direction:column;gap:16px}
+.wh{display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap}
+.wh h2{margin:0;font-size:23px}
+.wh span{font-size:12.5px;color:var(--mut)}
+.g2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.g4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+.card{background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:14px;display:flex;flex-direction:column;gap:4px}
+.gauge{align-items:center}
+.gtop{align-self:stretch;display:flex;justify-content:space-between;font-size:13px;color:var(--mut)}
+.gtop b{color:var(--fg)}
+.big{font-size:34px;line-height:1}
+.lab{font-size:14px;font-weight:600}
+.sm{font-size:12.5px;color:var(--mut)}
+.stat{border-top:2px solid var(--line);padding-top:8px;display:flex;flex-direction:column;gap:2px}
+.stat .k{font-size:11.5px;color:var(--mut)}.stat .v{font-size:14px;font-weight:600}
+.tile{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:11px 13px;display:flex;flex-direction:column;gap:6px}
+.th{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:6px 8px}
+.tn{font-size:13.5px;font-weight:600;display:flex;align-items:center}
+.chips{display:flex;gap:6px}
+.chip{font-size:12px;font-weight:600;padding:2px 7px;border-radius:6px;background:var(--chip)}
+.td{font-size:12.5px;color:var(--mut);line-height:1.4}
+.note{font-size:12px;color:var(--dim);line-height:1.5}
+.pc3{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.55fr) minmax(0,1fr);gap:22px;align-items:start}
+.list div{display:flex;justify-content:space-between;font-size:12.5px;border-top:1px solid var(--chip);padding-top:5px;margin-top:5px}
+.list span:first-child{color:var(--mut)}
+.soon{display:flex;flex-direction:column;gap:8px;font-size:13px;color:var(--mut)}
+.soon ul{margin:0;padding-left:18px;columns:2;column-gap:24px}
+.err{background:#3a1f1a;color:#FFB59A;padding:10px 14px;border-radius:8px;font-size:13px}
+footer{display:flex;justify-content:space-between;font-size:12px;color:var(--dim);border-top:1px solid var(--line);padding-top:12px}
+</style>
+</head>
+<body>
+<div id="fit"><div id="dt" class="dt">
+ <div class="top">
+  <div><div class="brand">CapitalRodeo · Market Barometers</div><h1 class="dsp">Day Trading Barometer</h1><div class="sub" id="sub">SPY and QQQ</div></div>
+  <div style="display:flex;flex-direction:column;align-items:flex-end;gap:10px">
+   <span class="pill" id="pill">Loading</span>
+   <div class="legend"><span><i class="dot" style="background:var(--live)"></i>Live</span><span><i class="dot" style="background:var(--gold)"></i>Set at open</span><span><i class="dot" style="background:var(--dim)"></i>Prior close / closed</span></div>
+  </div>
+ </div>
+ <div class="err" id="err" hidden></div>
+ <div class="row2">
+  <section class="win">
+   <div class="wh"><h2 class="dsp">Premarket Gauge</h2><span id="pm-upd">Every 15 min · 2:00–8:30 AM CT</span></div>
+   <div class="g2" id="pm-gauges"></div>
+   <div class="g4" id="pm-stats"></div>
+   <div class="g2" id="pm-tiles"></div>
+   <div class="note" id="pm-note"></div>
+  </section>
+  <section class="win">
+   <div class="wh"><h2 class="dsp">Live Gauge</h2><span>Every 5 min · 8:30 AM–3:00 PM CT</span></div>
+   <div class="card soon">
+    <div class="lab" style="color:var(--fg)">Coming in phase 3</div>
+    <div>The live gauge will score the session every 5 minutes after the open. It is built separately because the back-test shows that overnight data cannot tell the direction after the bell; that has to come from what the market does once it trades.</div>
+    <ul><li>Price vs VWAP</li><li>Opening range</li><li>Breadth (sectors, top 50)</li><li>Leadership (QQQ, IWM, RSP)</li><li>Risk appetite</li><li>Fear (VIX)</li><li>Volume pace</li><li>Rates and dollar</li><li>Morning check</li></ul>
+   </div>
+   <div class="g2" id="frozen"></div>
+  </section>
+ </div>
+ <section class="win">
+  <div class="wh"><h2 class="dsp">Put/Call Ratio</h2><span id="pc-upd">Options sentiment · SPY/QQQ every 5 min in session · Cboe history since 2006</span></div>
+  <div class="pc3">
+   <div class="g2" id="pc-cards"></div>
+   <div class="card" id="pc-chart"></div>
+   <div style="display:flex;flex-direction:column;gap:14px"><div class="card" id="pc-where"></div><div class="card list" id="pc-cboe"></div></div>
+  </div>
+  <div class="card" id="oi" style="gap:12px"></div>
+  <div class="note" id="pc-note"></div>
+ </section>
+ <footer><span>Ratings 1 = very bearish · 5.5 = neutral · 10 = very bullish. Proprietary CapitalRodeo assessment, not investment advice. Market data: Yahoo Finance (futures ~10 min, VIX ~15 min delayed), Cboe.</span><span>live.capitalrodeo.com/day-trading/</span></footer>
+</div></div>
+<script>
+(function(){
+ var BASE='';
+ function $(i){return document.getElementById(i)}
+ function esc(s){return String(s==null?'':s).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})}
+ function col(r){return r==null?'#C9D1DE':r>=6.6?'#5AA9FF':r<=4.4?'#FF7A45':'#C9D1DE'}
+ function lab(r){return r==null?'—':r>=8.1?'Bullish':r>=6.6?'Leaning bullish':r>4.4?'Neutral':r>2.9?'Leaning bearish':'Bearish'}
+ function dotc(k){return k==='live'?'var(--live)':k==='open'?'var(--gold)':'var(--dim)'}
+ function pct(x,d){return x==null?'—':(x>0?'+':'')+x.toFixed(d==null?2:d)+'%'}
+ function needle(r){var f=Math.max(0,Math.min(1,(r-1)/9)),a=Math.PI*(1-f);return [100+64*Math.cos(a),100-64*Math.sin(a)]}
+ function gauge(sym,r,note,sub){var n=needle(r);
+  return '<div class="card gauge"><div class="gtop"><b>'+esc(sym)+'</b><span>'+esc(note)+'</span></div>'+
+  '<svg width="200" height="112" viewBox="0 0 200 112" aria-hidden="true"><path d="M20 100 A80 80 0 0 1 60 30.72" fill="none" stroke="#FF7A45" stroke-width="14"/><path d="M60 30.72 A80 80 0 0 1 140 30.72" fill="none" stroke="#3A475F" stroke-width="14"/><path d="M140 30.72 A80 80 0 0 1 180 100" fill="none" stroke="#5AA9FF" stroke-width="14"/><line x1="100" y1="100" x2="'+n[0].toFixed(1)+'" y2="'+n[1].toFixed(1)+'" stroke="#F4EFE6" stroke-width="3" stroke-linecap="round"/><circle cx="100" cy="100" r="6" fill="#F4EFE6"/></svg>'+
+  '<div class="big dsp">'+r.toFixed(1)+'</div><div class="lab" style="color:'+col(r)+'">'+esc(lab(r))+'</div><div class="sm">'+sub+'</div></div>'}
+ function stat(k,v,c){return '<div class="stat"><span class="k">'+esc(k)+'</span><span class="v"'+(c?' style="color:'+c+'"':'')+'>'+esc(v)+'</span></div>'}
+ function chip(t,c){return '<span class="chip" style="color:'+c+'">'+esc(t)+'</span>'}
+ function tile(name,dot,chips,detail){return '<div class="tile"><div class="th"><span class="tn"><i class="dot" style="background:'+dotc(dot)+'"></i>'+esc(name)+'</span><span class="chips">'+chips+'</span></div><div class="td">'+esc(detail)+'</div></div>'}
+
+ function renderPM(p){
+  var I=p.instruments, fr=p.frozen;
+  $('pm-upd').textContent=fr?'Call frozen at the open · '+p.asof_label:'Every 15 min · 2:00–8:30 AM CT · Updated '+p.asof_label;
+  $('pm-gauges').innerHTML=['SPY','QQQ'].map(function(s){var x=I[s];
+   return gauge(s,x.rating,'Agreement '+x.agreement+' of 5','Exp. open '+pct(x.exp_gap_pct)+' · Gap fill '+(x.gap_fill==null?'—':Math.round(x.gap_fill*100)+'%'))}).join('');
+  var ne=p.next_event;
+  $('pm-stats').innerHTML=stat('Expected range SPY',I.SPY.range_lo.toFixed(2)+'–'+I.SPY.range_hi.toFixed(2))+stat('Expected range QQQ',I.QQQ.range_lo.toFixed(2)+'–'+I.QQQ.range_hi.toFixed(2))+
+   stat('Confidence',p.confidence+(p.event_risk==='HIGH'?' · data day':''),p.confidence==='Low'?'#FF9A6E':null)+stat('Next event',ne?ne.title+' '+ne.time:'None today');
+  $('pm-tiles').innerHTML=p.tiles.map(function(t){
+   var c;if(t.key==='calendar'){c=chip('Risk '+t.risk,t.risk==='HIGH'?'#FF9A6E':t.risk==='MEDIUM'?'#F2C14E':'#C9D1DE')}
+   else{c=chip('SPY '+t.ratings.SPY.toFixed(1),col(t.ratings.SPY))+chip('QQQ '+t.ratings.QQQ.toFixed(1),col(t.ratings.QQQ))}
+   var dot=fr&&t.dot==='live'?'open':t.dot;
+   return tile(t.name,dot,c,t.detail+(t.in_score===false&&t.key==='news'?' · trial, not in the score':''))}).join('');
+  var h=I.SPY.hit,q=I.QQQ.hit;
+  $('pm-note').textContent='The score forecasts where SPY and QQQ close today compared with yesterday\'s close, from the overnight moves (weights from a back-test). Walk-forward test over '+h.n+' sessions: direction right '+Math.round(h.all*100)+'% (SPY) and '+Math.round(q.all*100)+'% (QQQ), '+Math.round(h.strong*100)+'% and '+Math.round(q.strong*100)+'% on the strongest 30% of mornings. Tile ratings show each group\'s mood; the score weights them by what the test found, so futures count most. Expected range = high to low around the expected open. Headlines are on trial and not in the score.';
+  if(fr){$('frozen').innerHTML=['SPY','QQQ'].map(function(s){var x=I[s];return '<div class="card"><span class="sm"><i class="dot" style="background:var(--gold)"></i>'+s+' premarket call (frozen)</span><span class="big dsp" style="font-size:26px;color:'+col(x.rating)+'">'+x.rating.toFixed(1)+'</span><span class="sm">'+esc(lab(x.rating))+' · exp. open '+pct(x.exp_gap_pct)+'</span></div>'}).join('')}
+  else $('frozen').innerHTML='';
+ }
+
+ function renderPC(c,phase){
+  var I=c.intraday||{},cb=c.cboe||{},R=cb.ratios||{},Zn=c.zones||{};
+  var inSess=phase==='open';
+  $('pc-upd').textContent='Options sentiment · SPY/QQQ every 5 min in session'+(I.asof_label?' · Updated '+I.asof_label:'')+' · Cboe history since 2006';
+  function card(k,v,sub,r,dot){return '<div class="card"><span class="sm"><i class="dot" style="background:'+dotc(dot)+'"></i>'+esc(k)+'</span><span class="big dsp" style="font-size:28px">'+(v==null?'—':v.toFixed(2))+'</span><span class="sm">'+esc(sub)+'</span><span class="chip" style="align-self:flex-start;color:'+col(r)+'">Rating '+(r==null?'—':r.toFixed(1))+'</span></div>'}
+  var cards='';
+  ['SPY','QQQ'].forEach(function(s){var x=I[s]||{};cards+=card(s+(inSess?' since open':' last session'),x.ratio,x.avg20?'20-day avg '+x.avg20.toFixed(2):'History building ('+(x.n_hist||0)+'/20 days)',x.rating,inSess?'live':'closed')});
+  cards+=card('Cboe ETF products',R.etp,'Prior close · 20-day avg '+((cb.avg20||{}).etp||0).toFixed(2),(cb.ratings||{}).etp,'closed');
+  cards+=card('Cboe equity',R.equity,'Prior close · 20-day avg '+((cb.avg20||{}).equity||0).toFixed(2),(cb.ratings||{}).equity,'closed');
+  $('pc-cards').innerHTML=cards;
+  // 20-session chart: Cboe ETF ratio (+ SPY/QQQ once logged), today's SPY/QQQ as dots
+  var H=c.cboe_hist||[],S=c.spy_hist||[],lo=0.6,hi=1.8,W=440,x0=34,x1=424;
+  var vals=H.map(function(r){return r.etp}).concat(S.map(function(r){return r.spy_ratio}),S.map(function(r){return r.qqq_ratio}),[(I.SPY||{}).ratio,(I.QQQ||{}).ratio]).filter(function(v){return v!=null});
+  vals.forEach(function(v){lo=Math.min(lo,Math.floor(v*10)/10);hi=Math.max(hi,Math.ceil(v*10)/10)});
+  function y(v){return 20+(hi-v)/(hi-lo)*160}
+  var n=Math.max(H.length,1),step=(x1-x0-20)/n;function X(i){return x0+10+i*step}
+  var svg='<svg width="100%" viewBox="0 0 440 200" role="img" aria-label="Put/call ratio, last 20 sessions">';
+  var p90=Zn.etp_p90||1.39,p10=Zn.etp_p10||0.87;
+  svg+='<rect x="'+x0+'" y="20" width="'+(x1-x0)+'" height="'+(y(p90)-20).toFixed(1)+'" fill="#5AA9FF" fill-opacity="0.12"/><rect x="'+x0+'" y="'+y(p10).toFixed(1)+'" width="'+(x1-x0)+'" height="'+(180-y(p10)).toFixed(1)+'" fill="#FF7A45" fill-opacity="0.12"/>';
+  for(var t=Math.ceil(lo*5)/5;t<=hi+1e-9;t+=0.2){svg+='<line x1="'+x0+'" x2="'+x1+'" y1="'+y(t).toFixed(1)+'" y2="'+y(t).toFixed(1)+'" stroke="#26324A"/><text x="28" y="'+(y(t)+4).toFixed(1)+'" text-anchor="end" font-size="10.5" fill="#A9B4C7">'+t.toFixed(1)+'</text>'}
+  svg+='<text x="40" y="'+(y(p90)-6).toFixed(1)+'" font-size="10.5" fill="#8FC3FF">Fear zone (ETF ratio top 10% since 2019)</text><text x="40" y="'+(y(p10)+14).toFixed(1)+'" font-size="10.5" fill="#FF9A6E">Complacency zone (bottom 10%)</text>';
+  function line(arr,key,stroke,dash){var pts=[];arr.forEach(function(r,i){if(r[key]!=null)pts.push(X(i).toFixed(1)+','+y(r[key]).toFixed(1))});return pts.length>1?'<polyline points="'+pts.join(' ')+'" fill="none" stroke="'+stroke+'" stroke-width="2"'+(dash?' stroke-dasharray="4 3"':'')+'/>':''}
+  svg+=line(H,'etp','#C9D1DE',true);
+  var off=Math.max(0,n-S.length);
+  [['spy_ratio','#5AA9FF',''],['qqq_ratio','#C9D1DE',' stroke-dasharray="1 3"']].forEach(function(k){var pts=[];S.slice(-n).forEach(function(r,i){if(r[k[0]]!=null)pts.push(X(off+i).toFixed(1)+','+y(r[k[0]]).toFixed(1))});if(pts.length>1)svg+='<polyline points="'+pts.join(' ')+'" fill="none" stroke="'+k[1]+'" stroke-width="2"'+k[2]+'/>'});
+  var xe=x1-4;['SPY','QQQ'].forEach(function(s){var v=(I[s]||{}).ratio;if(v!=null)svg+='<circle cx="'+xe.toFixed(1)+'" cy="'+y(v).toFixed(1)+'" r="'+(s==='SPY'?5:4)+'" fill="'+(s==='SPY'?'#F2C14E':'#FFE29A')+'"/>'});
+  svg+='</svg>';
+  $('pc-chart').innerHTML='<div style="display:flex;justify-content:space-between;font-size:13px"><span style="font-weight:600">Last 20 sessions + today</span><span class="sm" style="display:flex;gap:12px"><span style="color:#C9D1DE">- - Cboe ETF</span><span style="color:#5AA9FF">— SPY</span><span style="color:#F2C14E">● SPY/QQQ now</span></span></div>'+svg+(S.length<2?'<div class="note">SPY and QQQ lines appear as our own daily log builds (started Dec 10, 2026).</div>':'');
+  // where today sits
+  var a=0.5,b=1.8;function L(v){return Math.max(0,Math.min(100,(v-a)/(b-a)*100))}
+  var marks=[['SPY',(I.SPY||{}).ratio,'#F4EFE6'],['QQQ',(I.QQQ||{}).ratio,'#C9D1DE'],['Cboe ETF',R.etp,'#A9B4C7']].filter(function(m){return m[1]!=null});
+  $('pc-where').innerHTML='<span style="font-size:13px;font-weight:600">Where '+(inSess?'today':'the last session')+' sits</span><div style="display:flex;height:14px;border-radius:7px;overflow:hidden;margin-top:6px"><div style="width:'+L(p10)+'%;background:#FF7A45"></div><div style="width:'+(L(p90)-L(p10))+'%;background:#3A475F"></div><div style="flex:1;background:#5AA9FF"></div></div>'+
+   '<div style="position:relative;height:'+(16+marks.length*14)+'px;font-size:11.5px;font-weight:600">'+marks.map(function(m,i){return '<span style="position:absolute;top:'+(i*14)+'px;left:'+L(m[1])+'%;transform:translateX(-50%);color:'+m[2]+';white-space:nowrap">▲ '+m[0]+' '+m[1].toFixed(2)+'</span>'}).join('')+'</div>'+
+   '<div style="display:flex;justify-content:space-between" class="sm"><span>0.5 complacent</span><span>'+p10.toFixed(2)+'</span><span>'+p90.toFixed(2)+'</span><span>fearful 1.8</span></div>';
+  $('pc-cboe').innerHTML='<span class="tn"><i class="dot" style="background:var(--dim)"></i>Market-wide, Cboe ('+esc(cb.date||'')+')</span>'+[['Total','total'],['Equity','equity'],['Index','index'],['ETF products','etp'],['SPX + SPXW','spx']].map(function(k){return '<div><span>'+k[0]+'</span><span>'+(R[k[1]]==null?'—':R[k[1]].toFixed(2))+'</span></div>'}).join('');
+  renderOI(c.oi);
+  $('pc-note').textContent='How the ratios are rated: each ratio is compared with its 20-day average, and the rating shows how SPY did over the next 5 days after similar readings since 2006 (Cboe data), pulled toward neutral because the effect is small. Unusually heavy put buying has leaned slightly bullish; heavy call buying has not been reliably bearish. SPY and QQQ use the Cboe ETF rating until 20 days of their own history are logged.';
+ }
+
+ function renderOI(o){
+  if(!o){$('oi').innerHTML='';return}
+  var W=o.weeks||[],mx=1;W.forEach(function(w){mx=Math.max(mx,w.calls,w.puts)});var sc=128/mx;
+  function M(v){return v>=1e6?(v/1e6).toFixed(1)+'M':Math.round(v/1e3)+'k'}
+  var svg='<svg width="100%" viewBox="0 0 1100 318" role="img" aria-label="SPY open interest by expiration week"><line x1="50" x2="1090" y1="150" y2="150" stroke="#A9B4C7"/><line x1="50" x2="1090" y1="22" y2="22" stroke="#26324A"/><line x1="50" x2="1090" y1="278" y2="278" stroke="#26324A"/>'+
+   '<text x="44" y="26" text-anchor="end" font-size="10.5" fill="#A9B4C7">'+M(mx)+'</text><text x="44" y="154" text-anchor="end" font-size="10.5" fill="#A9B4C7">0</text><text x="44" y="282" text-anchor="end" font-size="10.5" fill="#A9B4C7">'+M(mx)+'</text>';
+  var slot=1030/Math.max(W.length,1),bw=Math.min(24,slot-10);
+  var lean='<svg width="100%" viewBox="0 0 1100 176" role="img" aria-label="Lean per expiration after removing the normal hedge"><rect x="50" y="10" width="1040" height="70" fill="#5AA9FF" fill-opacity="0.06"/><rect x="50" y="80" width="1040" height="70" fill="#FF7A45" fill-opacity="0.06"/><line x1="50" x2="1090" y1="80" y2="80" stroke="#A9B4C7"/><text x="44" y="24" text-anchor="end" font-size="10.5" fill="#8FC3FF">Calls</text><text x="44" y="84" text-anchor="end" font-size="10.5" fill="#A9B4C7">Norm</text><text x="44" y="146" text-anchor="end" font-size="10.5" fill="#FF9A6E">Puts</text>';
+  W.forEach(function(w,i){var x=58+i*slot,cx=x+bw/2,fw=w.monthly?700:400,lc=w.monthly?'#F4EFE6':'#A9B4C7';
+   if(w.n_exp){var hedge=(w.norm||0)*w.calls,hn=Math.min(w.puts,hedge)*sc,he=Math.max(0,w.puts-hedge)*sc,hg=Math.min(128-hn,Math.max(0,hedge-w.puts)*sc);
+    svg+='<rect x="'+x.toFixed(1)+'" y="'+(150-w.calls*sc).toFixed(1)+'" width="'+bw.toFixed(1)+'" height="'+(w.calls*sc).toFixed(1)+'" rx="2" fill="#5AA9FF"/>'+
+     '<rect x="'+x.toFixed(1)+'" y="151" width="'+bw.toFixed(1)+'" height="'+hn.toFixed(1)+'" fill="#FF7A45" fill-opacity="0.35"/>'+
+     '<rect x="'+x.toFixed(1)+'" y="'+(151+hn).toFixed(1)+'" width="'+bw.toFixed(1)+'" height="'+Math.min(he,128-hn).toFixed(1)+'" fill="#FF7A45"/>'+
+     (hg>0?'<rect x="'+x.toFixed(1)+'" y="'+(151+hn).toFixed(1)+'" width="'+bw.toFixed(1)+'" height="'+hg.toFixed(1)+'" fill="none" stroke="#8FC3FF" stroke-dasharray="3 2"/>':'')+
+     '<text x="'+cx.toFixed(1)+'" y="313" text-anchor="middle" font-size="9.5" fill="'+(w.ratio>w.norm?'#FF9A6E':'#8FC3FF')+'">'+w.ratio.toFixed(2)+'</text>';
+    var lv=Math.max(-1,Math.min(1,w.lean||0)),lh=Math.max(1.5,Math.abs(lv)*66);
+    lean+='<rect x="'+x.toFixed(1)+'" y="'+(lv>=0?80-lh:80).toFixed(1)+'" width="'+bw.toFixed(1)+'" height="'+lh.toFixed(1)+'" rx="2" fill="'+(lv>=0?'#5AA9FF':'#FF7A45')+'"/>';
+   }else{svg+='<text x="'+cx.toFixed(1)+'" y="146" text-anchor="middle" font-size="10" fill="#5B6880">–</text>';lean+='<text x="'+cx.toFixed(1)+'" y="84" text-anchor="middle" font-size="10" fill="#5B6880">–</text>'}
+   svg+='<text x="'+cx.toFixed(1)+'" y="300" text-anchor="middle" font-size="10" font-weight="'+fw+'" fill="'+lc+'">'+esc(w.label)+'</text>';
+   lean+='<text x="'+cx.toFixed(1)+'" y="170" text-anchor="middle" font-size="10" font-weight="'+fw+'" fill="'+lc+'">'+esc(w.label)+'</text>'});
+  svg+='</svg>';lean+='</svg>';
+  var r=o.rating,ready=r!=null;
+  $('oi').innerHTML='<div class="wh"><span style="font-size:15px;font-weight:600;color:var(--fg)">SPY open interest by expiration · next 6 months, by week</span><span style="display:flex;gap:14px;flex-wrap:wrap"><span style="color:#5AA9FF">■ Calls (up)</span><span style="color:#B9846C">■ Puts = normal hedging</span><span style="color:#FF7A45">■ Puts beyond hedging</span><span style="color:#8FC3FF">┆ Hedge gap</span><span>Bold = monthly · – = no listed expiration</span></span></div>'+
+   '<div class="g4">'+stat('Open interest, 6 months','Calls '+M(o.total_calls)+' · Puts '+M(o.total_puts))+stat('Put/call OI ratio, 6 months',(o.ratio||0).toFixed(2)+' raw')+stat('Expirations leaning to puts',o.put_heavy+' of '+o.with_exp+' weeks with expirations')+stat('Largest expiration',o.biggest||'—')+'</div>'+svg+
+   '<div class="wh" style="border-top:1px solid var(--line);padding-top:12px"><span style="font-size:15px;font-weight:600;color:var(--fg)">Hedge-adjusted lean per expiration</span><span style="display:flex;gap:14px"><span style="color:#5AA9FF">▲ more calls than normal</span><span style="color:#FF7A45">▼ puts beyond normal hedging</span></span></div>'+lean+
+   '<div style="display:flex;align-items:center;gap:14px;flex-wrap:wrap;background:var(--panel);border-radius:8px;padding:10px 14px"><span class="sm">6-month verdict, weighted by open interest</span>'+
+   (ready?'<span class="dsp" style="font-size:22px;color:'+col(r)+'">'+r.toFixed(1)+'</span><span style="font-size:14px;font-weight:600;color:'+col(r)+'">'+esc(lab(r))+'</span>':'<span style="font-size:14px;font-weight:600;color:#F2C14E">Baseline building · '+o.baseline_days+'/60 days</span>')+
+   '<span class="sm">'+(ready?'Puts '+(o.lean<0?'above':'below')+' normal hedging by '+Math.abs(Math.round(o.lean*100))+'%':'Until then each expiration is compared with the average of its own kind (weekly '+(o.norm_weekly||0).toFixed(2)+', monthly '+(o.norm_monthly||0).toFixed(2)+' puts per call) in this window, so the bars show which dates are more put- or call-heavy than the rest.')+'</span></div>'+
+   '<div class="note">Small number under each date = put/call open-interest ratio for that week. SPY always carries more puts than calls because funds hedge with SPY puts, so each week is judged against a normal hedge level: puts up to that level are faded, only the part above it counts as bearish positioning, and a shortfall (dashed) counts as bullish. Yahoo lists weekly expirations only for the next few weeks; later weeks show monthly and quarterly dates. Open interest is as of the prior close, refreshed each morning.</div>';
+ }
+
+ function phaseOf(){var n=new Date(new Date().toLocaleString('en-US',{timeZone:'America/Chicago'})),m=n.getHours()*60+n.getMinutes(),d=n.getDay();
+  if(d===0||d===6)return 'closed';return m<510?(m>=120?'pre':'closed'):m<900?'open':'closed'}
+ function render(p,c){
+  var ph=phaseOf(),pl=$('pill');pl.className='pill'+(ph==='pre'?' pre':ph==='open'?' open':'');pl.textContent=ph==='pre'?'Premarket':ph==='open'?'Market open':'Market closed';
+  var d=new Date(p.session_date+'T12:00:00');$('sub').textContent='SPY and QQQ · '+d.toLocaleDateString('en-US',{weekday:'long',month:'short',day:'numeric'});
+  renderPM(p);if(c)renderPC(c,ph);$('err').hidden=true;fit()}
+ function fail(m){var e=$('err');e.hidden=false;e.textContent=m;$('pill').textContent='Offline';fit()}
+ function fit(){var f=$('fit'),w=$('dt');var inFrame=window.self!==window.top;
+  if(inFrame){document.documentElement.style.overflow='hidden';document.body.style.overflow='hidden'}
+  w.style.transform='none';var W=1200,H=w.offsetHeight,vw=document.documentElement.clientWidth||window.innerWidth,vh=window.innerHeight;
+  var s=vw/W;if(inFrame&&vh>0)s=Math.min(s,vh/H);if(!(s>0))s=1;
+  w.style.transformOrigin='top left';w.style.transform='scale('+s+')';f.style.width=(W*s)+'px';f.style.height=(H*s)+'px';f.style.margin='0 auto';f.style.overflow='hidden'}
+ function load(){var t='?t='+Date.now();
+  Promise.all([fetch(BASE+'premarket.json'+t).then(function(r){return r.json()}),fetch(BASE+'putcall.json'+t).then(function(r){return r.json()}).catch(function(){return null})])
+  .then(function(x){try{render(x[0],x[1])}catch(e){fail('Display error: '+e.message)}})
+  .catch(function(e){fail('Could not load the data ('+(e&&e.message||'network')+'). Please try again in a few minutes.')})}
+ window.addEventListener('resize',fit);if(document.fonts&&document.fonts.ready)document.fonts.ready.then(fit);
+ load();setInterval(load,5*60*1000);
+})();
+</script>
+</body>
+</html>
