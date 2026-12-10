@@ -1,6 +1,6 @@
 {
- "asof": "2026-12-10T11:30-06:00",
- "asof_label": "11:30 AM CT",
+ "asof": "2026-12-10T11:45-06:00",
+ "asof_label": "11:45 AM CT",
  "calendar": {
   "days": [
    {
@@ -261,12 +261,12 @@
       "ts": "2026-12-10T10:00:00-06:00",
       "event": "Cleveland CPI",
       "impact": "Medium",
-      "actual": "0.3%",
+      "actual": "",
       "consensus": "",
       "previous": "0.3%",
       "tone": null,
       "surprise": null,
-      "released": true
+      "released": false
      }
     ]
    },
@@ -778,23 +778,38 @@
    "url": "https://www.cnbc.com/2026/12/09/stock-market-today-live-updates.html",
    "source": "CNBC",
    "time": "10:51 AM",
-   "age_min": 39,
+   "age_min": 54,
    "topic": "Fed and rates",
    "tone": "bearish",
    "outlets": [
     "CNBC",
     "MarketWatch",
+    "Nypost",
     "Stocktwits",
     "Yahoo Finance"
    ],
-   "score": 7.88
+   "score": 8.94
+  },
+  {
+   "title": "Gold Falls on Fed Rate-Hike Outlook After U.S. Inflation Data",
+   "url": "https://www.wsj.com/finance/commodities-futures/gold-prices-fall-amid-inflation-concerns-4a6ffd3f?mod=rss_markets_main",
+   "source": "WSJ",
+   "time": "10:44 AM",
+   "age_min": 61,
+   "topic": "Fed and rates",
+   "tone": "bearish",
+   "outlets": [
+    "Motley Fool",
+    "WSJ"
+   ],
+   "score": 4.92
   },
   {
    "title": "Nvidia CEO Jensen Huang to make third congressional appearance in 10 days",
    "url": "https://www.cnbc.com/2026/12/10/nvidia-jensen-huang-capitol-hill-classified.html",
    "source": "CNBC",
    "time": "11:25 AM",
-   "age_min": 5,
+   "age_min": 20,
    "topic": "Megacap earnings",
    "tone": "neutral",
    "outlets": [
@@ -803,14 +818,14 @@
     "Reuters",
     "Yahoo Finance"
    ],
-   "score": 4.87
+   "score": 4.72
   },
   {
    "title": "November CPI report: Gas got cheaper but inflation trend still looks 'worrying'",
    "url": "https://finance.yahoo.com/economy/article/november-cpi-report-gas-got-cheaper-but-inflation-trend-still-looks-worrying-141115511.html",
    "source": "Yahoo Finance",
    "time": "9:56 AM",
-   "age_min": 94,
+   "age_min": 109,
    "topic": "Inflation",
    "tone": "bearish",
    "outlets": [
@@ -818,101 +833,87 @@
     "MarketWatch",
     "Yahoo Finance"
    ],
-   "score": 4.69
+   "score": 4.55
   },
   {
    "title": "Dollar Rises to 20-Month High as CPI Cements Rate-Hike Bets",
    "url": "https://www.bloomberg.com/news/articles/2026-12-10/dollar-rallies-to-20-month-high-as-cpi-cements-rate-hike-bets",
    "source": "Bloomberg",
    "time": "9:36 AM",
-   "age_min": 114,
+   "age_min": 129,
    "topic": "Inflation",
    "tone": "bullish",
    "outlets": [
     "Bloomberg",
     "WSJ"
    ],
-   "score": 4.41
+   "score": 4.27
   },
   {
    "title": "Planning to pay off debt and save more in 2027? What more Fed rate hikes mean for your financial resolutions.",
    "url": "https://www.marketwatch.com/story/planning-to-pay-off-debt-and-save-more-in-2027-why-wednesdays-fed-decision-is-critical-for-your-financial-resolutions-76e94eb6?mod=mw_rss_topstories",
    "source": "MarketWatch",
    "time": "10:17 AM",
-   "age_min": 73,
+   "age_min": 88,
    "topic": "Fed and rates",
    "tone": "neutral",
    "outlets": [
     "247wallst",
     "MarketWatch"
    ],
-   "score": 4.25
+   "score": 4.12
   },
   {
-   "title": "The Fed Just Hiked Rates Again. Here's the Potential Impact of Higher Interest Rates on Bitcoin, Ethereum, and Solana",
-   "url": "https://www.nasdaq.com/articles/fed-just-hiked-rates-again-heres-potential-impact-higher-interest-rates-bitcoin-ethereum",
-   "source": "Nasdaq",
-   "time": "10:40 AM",
-   "age_min": 50,
+   "title": "The Fed Finalizes Bank Capital Rules Over Rare Dissent",
+   "url": "https://www.wsj.com/finance/the-fed-is-set-to-finalize-bank-capital-rules-over-rare-dissent-3f1e6108?mod=rss_markets_main",
+   "source": "WSJ",
+   "time": "11:38 AM",
+   "age_min": 7,
    "topic": "Fed and rates",
-   "tone": "bullish",
+   "tone": "neutral",
    "outlets": [
-    "NYT",
-    "Nasdaq"
+    "WSJ"
    ],
-   "score": 4.07
+   "score": 3.84
   },
   {
    "title": "US Stock Rout Resumes as Angst Around CPI, Fed Path Creeps Back",
    "url": "https://www.bloomberg.com/news/articles/2026-12-10/nasdaq-100-futures-fall-as-nscale-s-cash-crunch-hits-sentiment",
    "source": "Bloomberg",
    "time": "11:30 AM",
-   "age_min": 0,
+   "age_min": 15,
    "topic": "Fed and rates",
    "tone": "neutral",
    "outlets": [
     "Bloomberg"
    ],
-   "score": 3.9
-  },
-  {
-   "title": "Gold Falls on Fed Rate-Hike Outlook After U.S. Inflation Data",
-   "url": "https://www.wsj.com/finance/commodities-futures/gold-prices-fall-amid-inflation-concerns-4a6ffd3f?mod=rss_markets_main",
-   "source": "WSJ",
-   "time": "10:44 AM",
-   "age_min": 46,
-   "topic": "Fed and rates",
-   "tone": "bearish",
-   "outlets": [
-    "WSJ"
-   ],
-   "score": 3.76
+   "score": 3.78
   },
   {
    "title": "Stocks Fall as AI Jitters, Fed Bets Rattle Trading: Markets Wrap",
    "url": "https://www.bloomberg.com/news/articles/2026-12-09/stock-market-today-dow-s-p-live-updates",
    "source": "Bloomberg",
    "time": "10:43 AM",
-   "age_min": 47,
+   "age_min": 62,
    "topic": "Fed and rates",
    "tone": "bearish",
    "outlets": [
     "Bloomberg"
    ],
-   "score": 3.75
+   "score": 3.64
   },
   {
    "title": "US inflation remains high, but lower gasoline prices offer some relief",
    "url": "https://www.reuters.com/business/lower-gasoline-prices-likely-provided-some-relief-us-inflation-november-2026-12-10/",
    "source": "Reuters",
    "time": "10:22 AM",
-   "age_min": 68,
+   "age_min": 83,
    "topic": "Inflation",
    "tone": "bullish",
    "outlets": [
     "Reuters"
    ],
-   "score": 3.66
+   "score": 3.55
   }
  ],
  "news_pool": 224
