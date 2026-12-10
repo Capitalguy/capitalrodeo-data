@@ -5,6 +5,7 @@ Public output of the CapitalRodeo SPY outlook, read by the widget on capitalrode
 Each barometer has its own folder, served at live.capitalrodeo.com/<folder>/.
 
 - `spy/` SPY Barometer: `daily.json` after each US market close; `live.json` every 15 minutes from 3:00 AM to 4:00 PM Central on market days; `index.html` the barometer page; `widget.html` paste-in version.
-- Planned: `day-trading/`, `swing/`, `long-term/`.
+- `day-trading/` Day Trading Barometer (SPY, QQQ): `premarket.json` every 15 min 2:00-8:30 AM CT (frozen at the open); `putcall.json` with open interest each morning and SPY/QQQ ratios every 5 min in session; `pc_log.csv` and `oi_log.csv` daily logs; `index.html` the page. Workflow: `day-trading.yml`.
+- Planned: `swing/`, `long-term/`.
 
-Educational only. Not financial advice. Market data from Yahoo Finance.
+Educational only. Not financial advice. Market data from Yahoo Finance and Cboe.
