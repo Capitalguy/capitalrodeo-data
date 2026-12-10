@@ -1,0 +1,49 @@
+name: Probe data sources (manual)
+on:
+  workflow_dispatch:
+permissions: {contents: read}
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.12'}
+      - run: pip install -q yfinance requests pandas
+      - name: Probe
+        shell: python
+        run: |
+          import requests, json, yfinance as yf, datetime as dt
+          H={'User-Agent':'Mozilla/5.0'}
+          def tr(n,f):
+              try: print('OK  ',n,'|',f())
+              except Exception as e: print('FAIL',n,'|',type(e).__name__,str(e)[:160])
+          syms=['^N225','^HSI','000001.SS','^KS11','^GDAXI','^STOXX50E','^FTSE','^FCHI','ES=F','NQ=F','RTY=F','^VIX','^TNX','DX-Y.NYB','JPY=X','CL=F','GC=F','BTC-USD','SPY','QQQ','RSP']
+          for s in syms:
+              def f(s=s):
+                  r=requests.get(f'https://query1.finance.yahoo.com/v8/finance/chart/{s}?range=max&interval=1d',headers=H,timeout=30).json()['chart']['result'][0]
+                  ts=r['timestamp']; return f"{len(ts)} rows from {dt.datetime.utcfromtimestamp(ts[0]).date()} last {dt.datetime.utcfromtimestamp(ts[-1])}"
+              tr('yahoo '+s,f)
+          def oc():
+              t=yf.Ticker('SPY'); ex=t.options; c=t.option_chain(ex[0])
+              return f"{len(ex)} expiries {ex[:3]}..{ex[-1]}; first: calls {len(c.calls)} vol {c.calls.volume.sum()} OI {c.calls.openInterest.sum()} puts vol {c.puts.volume.sum()} OI {c.puts.openInterest.sum()}"
+          tr('yf SPY options',oc)
+          tr('yf QQQ options',lambda: len(yf.Ticker('QQQ').options))
+          d=(dt.date.today()-dt.timedelta(days=1))
+          while d.weekday()>4: d-=dt.timedelta(days=1)
+          for u in [f'https://cdn.cboe.com/data/us/options/market_statistics/daily/{d}_daily_options',
+                    'https://cdn.cboe.com/resources/options/volume_and_call_put_ratios/totalpc.csv',
+                    'https://cdn.cboe.com/resources/options/volume_and_call_put_ratios/equitypc.csv',
+                    'https://cdn.cboe.com/resources/options/volume_and_call_put_ratios/indexpc.csv',
+                    'https://cdn.cboe.com/resources/options/volume_and_call_put_ratios/spxpc.csv',
+                    'https://cdn.cboe.com/data/us/options/market_statistics/daily/2020-03-16_daily_options',
+                    f'https://www.cboe.com/us/options/market_statistics/daily/?dt={d}',
+                    'https://nfs.faireconomy.media/ff_calendar_thisweek.json',
+                    'https://feeds.finance.yahoo.com/rss/2.0/headline?s=SPY,QQQ&region=US&lang=en-US',
+                    'https://www.cnbc.com/id/100003114/device/rss/rss.html',
+                    'https://feeds.content.dowjones.io/public/rss/mw_topstories',
+                    'https://www.investing.com/rss/news_25.rss']:
+              def g(u=u):
+                  r=requests.get(u,headers=H,timeout=30); t=r.text
+                  return f"{r.status_code} {len(t)}B {t[:300]!r}"
+              tr(u,g)
