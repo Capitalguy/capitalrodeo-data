@@ -1,31 +1,31 @@
 {
- "asof": "2026-12-10T08:30-06:00",
- "asof_label": "8:30 AM CT",
- "session_date": "2026-12-10",
- "prior_session": "2026-12-09",
+ "asof": "2026-12-11T03:49-06:00",
+ "asof_label": "3:49 AM CT",
+ "session_date": "2026-12-11",
+ "prior_session": "2026-12-10",
  "instruments": {
   "SPY": {
-   "rating": 1.5,
-   "label": "Bearish",
-   "z": -1.71,
-   "prev_close": 724.75,
-   "exp_gap_pct": -1.09,
-   "exp_open": 716.86,
-   "range_pct": 1.4,
-   "range_lo": 711.85,
-   "range_hi": 721.88,
-   "gap_fill": 0.395,
-   "agreement": 2,
+   "rating": 4.6,
+   "label": "Neutral",
+   "z": -0.23,
+   "prev_close": 703.5,
+   "exp_gap_pct": -0.51,
+   "exp_open": 699.93,
+   "range_pct": 1.67,
+   "range_lo": 694.07,
+   "range_hi": 705.78,
+   "gap_fill": 0.453,
+   "agreement": 5,
    "groups": {
-    "asia": 6.8,
-    "europe": 3.4,
-    "futures": 1.9,
-    "cross": 6.4,
-    "yesterday": 6.8
+    "asia": 1.7,
+    "europe": 1.2,
+    "futures": 3.3,
+    "cross": 1.7,
+    "yesterday": 1.3
    },
    "yday": {
-    "cc_pct": 0.05,
-    "pos": 0.78
+    "cc_pct": -2.93,
+    "pos": 0.03
    },
    "hit": {
     "all": 0.672,
@@ -34,27 +34,27 @@
    }
   },
   "QQQ": {
-   "rating": 1.6,
-   "label": "Bearish",
-   "z": -1.54,
-   "prev_close": 653.69,
-   "exp_gap_pct": -1.43,
-   "exp_open": 644.34,
-   "range_pct": 1.85,
-   "range_lo": 638.38,
-   "range_hi": 650.3,
-   "gap_fill": 0.409,
-   "agreement": 2,
+   "rating": 4.2,
+   "label": "Leaning bearish",
+   "z": -0.36,
+   "prev_close": 632.6,
+   "exp_gap_pct": -0.76,
+   "exp_open": 627.8,
+   "range_pct": 2.04,
+   "range_lo": 621.41,
+   "range_hi": 634.2,
+   "gap_fill": 0.482,
+   "agreement": 5,
    "groups": {
-    "asia": 6.8,
-    "europe": 3.4,
-    "futures": 2.0,
-    "cross": 6.4,
-    "yesterday": 7.7
+    "asia": 1.7,
+    "europe": 1.2,
+    "futures": 3.2,
+    "cross": 1.7,
+    "yesterday": 1.4
    },
    "yday": {
-    "cc_pct": 0.61,
-    "pos": 0.88
+    "cc_pct": -3.23,
+    "pos": 0.04
    },
    "hit": {
     "all": 0.689,
@@ -63,33 +63,20 @@
    }
   }
  },
- "confidence": "Low",
- "event_risk": "HIGH",
- "next_event": null,
+ "confidence": "Normal",
+ "event_risk": "MEDIUM",
+ "next_event": {
+  "time": "1:00 PM",
+  "ts": "2026-12-11T13:00:00-06:00",
+  "title": "FOMC Member Waller Speaks",
+  "impact": "Medium"
+ },
  "events": [
   {
-   "time": "7:30 AM",
-   "ts": "2026-12-10T07:30:00-06:00",
-   "title": "Core CPI m/m",
-   "impact": "High"
-  },
-  {
-   "time": "7:30 AM",
-   "ts": "2026-12-10T07:30:00-06:00",
-   "title": "Core CPI y/y",
-   "impact": "High"
-  },
-  {
-   "time": "7:30 AM",
-   "ts": "2026-12-10T07:30:00-06:00",
-   "title": "CPI m/m",
-   "impact": "High"
-  },
-  {
-   "time": "7:30 AM",
-   "ts": "2026-12-10T07:30:00-06:00",
-   "title": "CPI y/y",
-   "impact": "High"
+   "time": "1:00 PM",
+   "ts": "2026-12-11T13:00:00-06:00",
+   "title": "FOMC Member Waller Speaks",
+   "impact": "Medium"
   }
  ],
  "tiles": [
@@ -97,50 +84,50 @@
    "key": "asia",
    "name": "Asia (closed)",
    "dot": "closed",
-   "detail": "Nikkei +0.8%, Hang Seng -0.1%, Shanghai +0.5%, KOSPI +1.7%",
+   "detail": "Nikkei -3.8%, Hang Seng -0.9%, Shanghai -0.6%, KOSPI -5.4%",
    "ratings": {
-    "SPY": 6.8,
-    "QQQ": 6.8
+    "SPY": 1.7,
+    "QQQ": 1.7
    }
   },
   {
    "key": "europe",
    "name": "Europe",
    "dot": "live",
-   "detail": "DAX -0.9%, Euro Stoxx 50 -0.7%, FTSE -0.3%, CAC -0.6%",
+   "detail": "DAX -2.7%, Euro Stoxx 50 -2.6%, FTSE -1.8%, CAC -2.0%",
    "ratings": {
-    "SPY": 3.4,
-    "QQQ": 3.4
+    "SPY": 1.2,
+    "QQQ": 1.2
    }
   },
   {
    "key": "futures",
    "name": "US futures",
    "dot": "live",
-   "detail": "ES -1.13%, NQ -1.50%, RTY -1.11% vs the Dec 9 close",
+   "detail": "ES -0.53%, NQ -0.79%, RTY -0.55% vs the Dec 10 close",
    "ratings": {
-    "SPY": 1.9,
-    "QQQ": 2.0
+    "SPY": 3.3,
+    "QQQ": 3.2
    }
   },
   {
    "key": "cross",
    "name": "Cross-asset",
    "dot": "live",
-   "detail": "VIX +6.6%, Dollar +0.5%, 10-yr note +0.0%, Oil +0.6%, Gold -1.9%, Bitcoin -3.5%",
+   "detail": "VIX +3.7%, Dollar -0.6%, 10-yr note +0.3%, Oil -4.3%, Gold +0.7%, Bitcoin -1.3%",
    "ratings": {
-    "SPY": 6.4,
-    "QQQ": 6.4
+    "SPY": 1.7,
+    "QQQ": 1.7
    }
   },
   {
    "key": "yesterday",
    "name": "Yesterday",
    "dot": "closed",
-   "detail": "SPY +0.05%, QQQ +0.61%; SPY closed at 78% of its range",
+   "detail": "SPY -2.93%, QQQ -3.23%; SPY closed at 3% of its range",
    "ratings": {
-    "SPY": 6.8,
-    "QQQ": 7.7
+    "SPY": 1.3,
+    "QQQ": 1.4
    }
   },
   {
@@ -148,55 +135,54 @@
    "name": "Headlines (B)",
    "dot": "live",
    "ratings": {
-    "SPY": 3.4,
-    "QQQ": 3.4
+    "SPY": 2.3,
+    "QQQ": 2.3
    },
-   "detail": "58 headlines \u00b7 16 positive, 25 negative \u00b7 themes: Tech and AI, Fed and rates, Inflation",
+   "detail": "55 headlines \u00b7 15 positive, 28 negative \u00b7 themes: Tech and AI, Geopolitics, Fed and rates",
    "in_score": false
   },
   {
    "key": "calendar",
    "name": "Event calendar (C)",
    "dot": "live",
-   "risk": "HIGH",
-   "detail": "CPI y/y at 7:30 AM CT \u00b7 4 US events today",
+   "risk": "MEDIUM",
+   "detail": "FOMC Member Waller Speaks at 1:00 PM CT",
    "in_score": false
   }
  ],
  "news": {
-  "n": 58,
-  "pos": 16,
-  "neg": 25,
-  "net": -0.075,
-  "rating": 3.4,
+  "n": 55,
+  "pos": 15,
+  "neg": 28,
+  "net": -0.132,
+  "rating": 2.3,
   "themes": [
    "Tech and AI",
-   "Fed and rates",
-   "Inflation"
+   "Geopolitics",
+   "Fed and rates"
   ],
   "feeds": 6
  },
- "vix": 22.03,
+ "vix": 27.31,
  "raw": {
-  "^GDAXI": -0.851,
-  "^STOXX50E": -0.73,
-  "^FTSE": -0.329,
-  "^FCHI": -0.575,
-  "^VIX": 6.631,
-  "DX-Y.NYB": 0.455,
-  "JPY=X": 0.168,
-  "CL=F": 0.633,
-  "GC=F": -1.897,
-  "BTC-USD": -3.55,
-  "ZN=F": 0.015,
-  "ES=F": -1.135,
-  "NQ=F": -1.497,
-  "RTY=F": -1.114,
-  "^N225": 0.773,
-  "^HSI": -0.084,
-  "000001.SS": 0.485,
-  "^KS11": 1.715
+  "^GDAXI": -2.742,
+  "^STOXX50E": -2.608,
+  "^FTSE": -1.777,
+  "^FCHI": -2.04,
+  "^VIX": 3.683,
+  "DX-Y.NYB": -0.557,
+  "JPY=X": -0.362,
+  "CL=F": -4.338,
+  "GC=F": 0.705,
+  "BTC-USD": -1.298,
+  "ZN=F": 0.308,
+  "ES=F": -0.529,
+  "NQ=F": -0.793,
+  "RTY=F": -0.547,
+  "^N225": -3.761,
+  "^HSI": -0.879,
+  "000001.SS": -0.646,
+  "^KS11": -5.359
  },
- "frozen": true,
- "frozen_label": "Call frozen at the open"
+ "frozen": false
 }
