@@ -1,29 +1,29 @@
 {
- "asof": "2026-12-11T08:15-06:00",
- "asof_label": "8:15 AM CT",
+ "asof": "2026-12-11T08:30-06:00",
+ "asof_label": "8:30 AM CT",
  "session_date": "2026-12-11",
  "prior_session": "2026-12-10",
  "instruments": {
   "SPY": {
    "rating": 5.5,
-   "raw_rating": 6.8,
+   "raw_rating": 7.2,
    "pulled": true,
-   "driver": "No group supports a lean (model alone: bullish 6.8, from Europe)",
+   "driver": "No group supports a lean (model alone: bullish 7.2, from Europe)",
    "label": "Neutral",
    "z": 0.0,
    "prev_close": 703.5,
-   "exp_gap_pct": -0.02,
-   "exp_open": 703.35,
+   "exp_gap_pct": 0.06,
+   "exp_open": 703.95,
    "range_pct": 1.61,
-   "range_lo": 697.68,
-   "range_hi": 709.01,
-   "gap_fill": 0.935,
+   "range_lo": 698.27,
+   "range_hi": 709.62,
+   "gap_fill": 0.924,
    "agreement": 0,
    "groups": {
     "asia": 1.7,
-    "europe": 1.8,
-    "futures": 5.3,
-    "cross": 1.9,
+    "europe": 1.9,
+    "futures": 5.6,
+    "cross": 1.8,
     "yesterday": 1.3
    },
    "yday": {
@@ -39,24 +39,24 @@
   },
   "QQQ": {
    "rating": 5.5,
-   "raw_rating": 7.3,
+   "raw_rating": 7.6,
    "pulled": true,
-   "driver": "No group supports a lean (model alone: bullish 7.3, from Europe)",
+   "driver": "No group supports a lean (model alone: bullish 7.6, from Europe)",
    "label": "Neutral",
    "z": 0.0,
    "prev_close": 632.6,
-   "exp_gap_pct": 0.18,
-   "exp_open": 633.72,
+   "exp_gap_pct": 0.27,
+   "exp_open": 634.33,
    "range_pct": 1.99,
-   "range_lo": 627.41,
-   "range_hi": 640.03,
-   "gap_fill": 0.809,
+   "range_lo": 628.02,
+   "range_hi": 640.65,
+   "gap_fill": 0.635,
    "agreement": 0,
    "groups": {
     "asia": 1.7,
-    "europe": 1.8,
-    "futures": 5.9,
-    "cross": 1.9,
+    "europe": 1.9,
+    "futures": 6.2,
+    "cross": 1.8,
     "yesterday": 1.4
    },
    "yday": {
@@ -103,30 +103,30 @@
    "key": "europe",
    "name": "Europe",
    "dot": "live",
-   "detail": "DAX -1.7%, Euro Stoxx 50 -1.6%, FTSE -1.2%, CAC -1.2%",
+   "detail": "DAX -1.6%, Euro Stoxx 50 -1.5%, FTSE -1.1%, CAC -1.2%",
    "ratings": {
-    "SPY": 1.8,
-    "QQQ": 1.8
+    "SPY": 1.9,
+    "QQQ": 1.9
    }
   },
   {
    "key": "futures",
    "name": "US futures",
    "dot": "live",
-   "detail": "ES -0.02%, NQ +0.18%, RTY -0.01% vs the Dec 10 close",
+   "detail": "ES +0.07%, NQ +0.29%, RTY +0.03% vs the Dec 10 close",
    "ratings": {
-    "SPY": 5.3,
-    "QQQ": 5.9
+    "SPY": 5.6,
+    "QQQ": 6.2
    }
   },
   {
    "key": "cross",
    "name": "Cross-asset",
    "dot": "live",
-   "detail": "VIX -0.9%, Dollar -0.4%, 10-yr note +0.3%, Oil -4.7%, Gold +0.7%, Bitcoin -1.7%",
+   "detail": "VIX -0.8%, Dollar -0.5%, 10-yr note +0.3%, Oil -5.1%, Gold +0.9%, Bitcoin -1.5%",
    "ratings": {
-    "SPY": 1.9,
-    "QQQ": 1.9
+    "SPY": 1.8,
+    "QQQ": 1.8
    }
   },
   {
@@ -144,10 +144,10 @@
    "name": "Headlines (B)",
    "dot": "live",
    "ratings": {
-    "SPY": 2.1,
-    "QQQ": 2.1
+    "SPY": 2.5,
+    "QQQ": 2.5
    },
-   "detail": "49 headlines \u00b7 9 positive, 25 negative \u00b7 themes: Tech and AI, Oil and energy, Fed and rates",
+   "detail": "50 headlines \u00b7 10 positive, 22 negative \u00b7 themes: Tech and AI, Fed and rates, Oil and energy",
    "in_score": false
   },
   {
@@ -160,38 +160,39 @@
   }
  ],
  "news": {
-  "n": 49,
-  "pos": 9,
-  "neg": 25,
-  "net": -0.147,
-  "rating": 2.1,
+  "n": 50,
+  "pos": 10,
+  "neg": 22,
+  "net": -0.124,
+  "rating": 2.5,
   "themes": [
    "Tech and AI",
-   "Oil and energy",
-   "Fed and rates"
+   "Fed and rates",
+   "Oil and energy"
   ],
   "feeds": 6
  },
- "vix": 26.11,
+ "vix": 26.13,
  "raw": {
-  "^GDAXI": -1.699,
-  "^STOXX50E": -1.618,
-  "^FTSE": -1.205,
-  "^FCHI": -1.238,
-  "^VIX": -0.873,
-  "DX-Y.NYB": -0.427,
-  "JPY=X": -0.348,
-  "CL=F": -4.719,
-  "GC=F": 0.683,
-  "BTC-USD": -1.75,
-  "ZN=F": 0.264,
-  "ES=F": -0.021,
-  "NQ=F": 0.185,
-  "RTY=F": -0.008,
+  "^GDAXI": -1.625,
+  "^STOXX50E": -1.529,
+  "^FTSE": -1.146,
+  "^FCHI": -1.15,
+  "^VIX": -0.797,
+  "DX-Y.NYB": -0.462,
+  "JPY=X": -0.364,
+  "CL=F": -5.112,
+  "GC=F": 0.869,
+  "BTC-USD": -1.516,
+  "ZN=F": 0.308,
+  "ES=F": 0.067,
+  "NQ=F": 0.287,
+  "RTY=F": 0.026,
   "^N225": -3.761,
   "^HSI": -0.879,
   "000001.SS": -0.646,
   "^KS11": -5.359
  },
- "frozen": false
+ "frozen": true,
+ "frozen_label": "Call frozen at the open"
 }

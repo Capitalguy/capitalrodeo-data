@@ -468,27 +468,33 @@
   "biggest": "Dec 18"
  },
  "intraday": {
-  "asof": "2026-12-10T15:05-06:00",
-  "asof_label": "3:05 PM CT",
+  "asof": "2026-12-11T08:30-06:00",
+  "asof_label": "8:30 AM CT",
   "SPY": {
-   "ratio": 1.227,
-   "calls": 6661816.0,
-   "puts": 8172222.0,
-   "avg20": null,
-   "n_hist": 0,
-   "rating": 5.7,
-   "basis": "Cboe ETF ratio until SPY history builds (0/20 days)",
-   "prior": null
+   "ratio": 1.06,
+   "calls": 596745.0,
+   "puts": 632544.0,
+   "avg20": 1.227,
+   "n_hist": 1,
+   "rating": 8.1,
+   "basis": "Cboe ETF ratio until SPY history builds (1/20 days)",
+   "prior": {
+    "date": "2026-12-10",
+    "ratio": 1.227
+   }
   },
   "QQQ": {
-   "ratio": 1.081,
-   "calls": 4040643.0,
-   "puts": 4367070.0,
-   "avg20": null,
-   "n_hist": 0,
-   "rating": 5.7,
-   "basis": "Cboe ETF ratio until QQQ history builds (0/20 days)",
-   "prior": null
+   "ratio": 1.516,
+   "calls": 301333.0,
+   "puts": 456685.0,
+   "avg20": 1.081,
+   "n_hist": 1,
+   "rating": 8.1,
+   "basis": "Cboe ETF ratio until QQQ history builds (1/20 days)",
+   "prior": {
+    "date": "2026-12-10",
+    "ratio": 1.081
+   }
   }
  },
  "spy_hist": [
