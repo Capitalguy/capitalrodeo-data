@@ -147,9 +147,10 @@ footer{display:flex;justify-content:space-between;font-size:12px;color:var(--dim
  function dotc(k){return k==='live'?'var(--live)':k==='open'?'var(--gold)':'var(--dim)'}
  function pct(x,d){return x==null?'—':(x>0?'+':'')+x.toFixed(d==null?2:d)+'%'}
  function needle(r){var f=Math.max(0,Math.min(1,(r-1)/9)),a=Math.PI*(1-f);return [100+64*Math.cos(a),100-64*Math.sin(a)]}
- function gauge(sym,r,note,sub,ghost){var n=needle(r),g=ghost==null?null:needle(ghost);
+ function gauge(sym,r,note,sub,ghost,mood){var n=needle(r),g=ghost==null?null:needle(ghost),mk='';
+  if(mood!=null){var f=Math.max(0,Math.min(1,(mood-1)/9)),a=Math.PI*(1-f),c=Math.cos(a),si=Math.sin(a),tx=100+94*c,ty=100-94*si,b1x=100+102*c-5*si,b1y=100-102*si-5*c,b2x=100+102*c+5*si,b2y=100-102*si+5*c;mk='<polygon points="'+tx.toFixed(1)+','+ty.toFixed(1)+' '+b1x.toFixed(1)+','+b1y.toFixed(1)+' '+b2x.toFixed(1)+','+b2y.toFixed(1)+'" fill="#F4EFE6"/>'}
   return '<div class="card gauge"><div class="gtop"><b>'+esc(sym)+'</b><span>'+esc(note)+'</span></div>'+
-  '<svg width="200" height="112" viewBox="0 0 200 112" aria-hidden="true"><path d="M20 100 A80 80 0 0 1 60 30.72" fill="none" stroke="#FF7A45" stroke-width="14"/><path d="M60 30.72 A80 80 0 0 1 140 30.72" fill="none" stroke="#3A475F" stroke-width="14"/><path d="M140 30.72 A80 80 0 0 1 180 100" fill="none" stroke="#5AA9FF" stroke-width="14"/>'+(g?'<line x1="100" y1="100" x2="'+g[0].toFixed(1)+'" y2="'+g[1].toFixed(1)+'" stroke="#F2C14E" stroke-width="2" stroke-dasharray="4 4"/>':'')+'<line x1="100" y1="100" x2="'+n[0].toFixed(1)+'" y2="'+n[1].toFixed(1)+'" stroke="#F4EFE6" stroke-width="3" stroke-linecap="round"/><circle cx="100" cy="100" r="6" fill="#F4EFE6"/></svg>'+
+  '<svg width="200" height="112" viewBox="0 0 200 112" aria-hidden="true" overflow="visible">'+mk+'<path d="M20 100 A80 80 0 0 1 60 30.72" fill="none" stroke="#FF7A45" stroke-width="14"/><path d="M60 30.72 A80 80 0 0 1 140 30.72" fill="none" stroke="#3A475F" stroke-width="14"/><path d="M140 30.72 A80 80 0 0 1 180 100" fill="none" stroke="#5AA9FF" stroke-width="14"/>'+(g?'<line x1="100" y1="100" x2="'+g[0].toFixed(1)+'" y2="'+g[1].toFixed(1)+'" stroke="#F2C14E" stroke-width="2" stroke-dasharray="4 4"/>':'')+'<line x1="100" y1="100" x2="'+n[0].toFixed(1)+'" y2="'+n[1].toFixed(1)+'" stroke="#F4EFE6" stroke-width="3" stroke-linecap="round"/><circle cx="100" cy="100" r="6" fill="#F4EFE6"/></svg>'+
   '<div class="big dsp">'+r.toFixed(1)+'</div><div class="lab" style="color:'+col(r)+'">'+esc(lab(r))+'</div><div class="sm">'+sub+'</div></div>'}
  function stat(k,v,c){return '<div class="stat"><span class="k">'+esc(k)+'</span><span class="v"'+(c?' style="color:'+c+'"':'')+'>'+esc(v)+'</span></div>'}
  function chip(t,c){return '<span class="chip" style="color:'+c+'">'+esc(t)+'</span>'}
@@ -160,17 +161,19 @@ footer{display:flex;justify-content:space-between;font-size:12px;color:var(--dim
   $('pm-upd').textContent=fr?'Call frozen at the open · '+p.asof_label:'Every 15 min · 2:00–8:30 AM CT · Updated '+p.asof_label;
   $('pm-gauges').innerHTML=['SPY','QQQ'].map(function(s){var x=I[s];
    return gauge(s,x.rating,'Agreement '+x.agreement+' of 5','Exp. open '+pct(x.exp_gap_pct)+' · Gap fill '+(x.gap_fill==null?'—':Math.round(x.gap_fill*100)+'%')+
-    (x.driver?'<br><span style="color:'+(x.agreement<=2?'#F2C14E':'#C9D1DE')+'">'+esc(x.driver)+'</span>':'')+(x.pulled?'<br><span style="color:var(--dim)">Pulled toward neutral from '+x.raw_rating.toFixed(1)+'</span>':''))}).join('');
+    (x.mood!=null?'<br><span style="color:'+(x.split?'#F2C14E':'#C9D1DE')+'">▼ Mood '+x.mood.toFixed(1)+' · '+esc(lab(x.mood))+(x.split?' (split with the call)':'')+'</span>':'')+
+    (x.driver?'<br><span style="color:'+(x.agreement<=2?'#F2C14E':'#C9D1DE')+'">'+esc(x.driver)+'</span>':'')+(x.pulled?'<br><span style="color:var(--dim)">Pulled toward neutral from '+x.raw_rating.toFixed(1)+'</span>':''),null,x.mood)}).join('');
   var ne=p.next_event;
   $('pm-stats').innerHTML=stat('Expected range SPY',I.SPY.range_lo.toFixed(2)+'–'+I.SPY.range_hi.toFixed(2))+stat('Expected range QQQ',I.QQQ.range_lo.toFixed(2)+'–'+I.QQQ.range_hi.toFixed(2))+
-   stat('Confidence',p.confidence+(p.confidence_why?' · '+p.confidence_why:(p.event_risk==='HIGH'?' · data day':'')),p.confidence==='Low'?'#FF9A6E':null)+stat('Next event',ne?ne.title+' '+ne.time:'None today');
+   stat('Confidence',p.confidence+(p.confidence_why?' · '+p.confidence_why:''),p.confidence==='Low'?'#FF9A6E':p.confidence==='High'?'#5AA9FF':null)+stat('Next event',ne?ne.title+' '+ne.time:'None today');
   $('pm-tiles').innerHTML=p.tiles.filter(function(t){return t.key!=='calendar'}).map(function(t){
    var c;if(t.key==='calendar'){c=chip('Risk '+t.risk,t.risk==='HIGH'?'#FF9A6E':t.risk==='MEDIUM'?'#F2C14E':'#C9D1DE')}
    else{c=chip('SPY '+t.ratings.SPY.toFixed(1),col(t.ratings.SPY))+chip('QQQ '+t.ratings.QQQ.toFixed(1),col(t.ratings.QQQ))}
    var dot=fr&&t.dot==='live'?'open':t.dot;
    return tile(t.name,dot,c,t.detail+(t.in_score===false&&t.key==='news'?' · trial, not in the score':''))}).join('');
   var h=I.SPY.hit,q=I.QQQ.hit;
-  $('pm-note').textContent='The score forecasts where SPY and QQQ close today compared with yesterday\'s close, from the overnight moves (weights from a back-test). Walk-forward test over '+h.n+' sessions: direction right '+Math.round(h.all*100)+'% (SPY) and '+Math.round(q.all*100)+'% (QQQ), '+Math.round(h.strong*100)+'% and '+Math.round(q.strong*100)+'% on the strongest 30% of mornings. Tile ratings show each group\'s mood; the score weights them by what the test found, so futures count most. Expected range = high to low around the expected open. When 2 or fewer of the 5 groups agree with the score, confidence is Low and the score is pulled halfway back toward neutral. Headlines are on trial and not in the score.';
+  var hc=(h.conf||{}),qc=(q.conf||{});function hp(x){return x&&x[0]!=null?Math.round(x[0]*100)+'%':'—'}
+  $('pm-note').textContent='The score forecasts whether SPY and QQQ close today above yesterday\'s close. It is led by the futures: in a walk-forward test over '+h.n+' sessions the futures-led call was right '+Math.round(h.all*100)+'% (SPY) and '+Math.round(q.all*100)+'% (QQQ) of the time. The other four groups set the confidence: when 3 or more groups agree, the call was right '+hp(hc.agree3)+' / '+hp(qc.agree3)+'; with 1–2 agreeing '+hp(hc.agree12)+' / '+hp(qc.agree12)+' (score pulled halfway toward neutral); with none agreeing it was a coin flip, so it shows Neutral. ▼ Mood = simple average of the five tiles; a split between call and mood marks a fragile morning, such as a gap that can fail. Expected range = high to low around the expected open. Headlines are on trial and not in the score.';
 
  }
 
