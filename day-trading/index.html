@@ -154,6 +154,9 @@ footer{display:flex;justify-content:space-between;font-size:12px;color:var(--dim
   '<div class="big dsp">'+r.toFixed(1)+'</div><div class="lab" style="color:'+col(r)+'">'+esc(lab(r))+'</div><div class="sm">'+sub+'</div></div>'}
  function stat(k,v,c){return '<div class="stat"><span class="k">'+esc(k)+'</span><span class="v"'+(c?' style="color:'+c+'"':'')+'>'+esc(v)+'</span></div>'}
  function chip(t,c){return '<span class="chip" style="color:'+c+'">'+esc(t)+'</span>'}
+ var SHARED={asia:1,europe:1,cross:1,news:1,breadth:1,risk:1,fear:1,rates:1};
+ function pair(t){var a=t.ratings.SPY,b=t.ratings.QQQ;
+  return SHARED[t.key]?chip('Rating '+a.toFixed(1),col(a)):chip('SPY '+a.toFixed(1),col(a))+chip('QQQ '+b.toFixed(1),col(b))}
  function tile(name,dot,chips,detail){return '<div class="tile"><div class="th"><span class="tn"><i class="dot" style="background:'+dotc(dot)+'"></i>'+esc(name)+'</span><span class="chips">'+chips+'</span></div><div class="td">'+esc(detail)+'</div></div>'}
 
  function renderPM(p){
@@ -168,7 +171,7 @@ footer{display:flex;justify-content:space-between;font-size:12px;color:var(--dim
    stat('Confidence',p.confidence+(p.confidence_why?' · '+p.confidence_why:''),p.confidence==='Low'?'#FF9A6E':p.confidence==='High'?'#5AA9FF':null)+stat('Next event',ne?ne.title+' '+ne.time:'None today');
   $('pm-tiles').innerHTML=p.tiles.filter(function(t){return t.key!=='calendar'}).map(function(t){
    var c;if(t.key==='calendar'){c=chip('Risk '+t.risk,t.risk==='HIGH'?'#FF9A6E':t.risk==='MEDIUM'?'#F2C14E':'#C9D1DE')}
-   else{c=chip('SPY '+t.ratings.SPY.toFixed(1),col(t.ratings.SPY))+chip('QQQ '+t.ratings.QQQ.toFixed(1),col(t.ratings.QQQ))}
+   else{c=pair(t)}
    var dot=fr&&t.dot==='live'?'open':t.dot;
    return tile(t.name,dot,c,t.detail+(t.in_score===false&&t.key==='news'?' · trial, not in the score':''))}).join('');
   var h=I.SPY.hit,q=I.QQQ.hit;
@@ -188,7 +191,7 @@ footer{display:flex;justify-content:space-between;font-size:12px;color:var(--dim
   var f=I.SPY.follow;
   $('lv-stats').innerHTML=stat('Session SPY',pct(I.SPY.day_pct),I.SPY.day_pct>=0?'#5AA9FF':'#FF7A45')+stat('Session QQQ',pct(I.QQQ.day_pct),I.QQQ.day_pct>=0?'#5AA9FF':'#FF7A45')+
    stat('Morning lean',f==null?'No clear lean':f?'Holding':'Reversed')+stat('Next update',closed?'Tomorrow 8:30 AM':L.next_update);
-  $('lv-tiles').innerHTML=L.tiles.map(function(t){return tile(t.name,closed&&t.dot==='live'?'closed':t.dot,chip('SPY '+t.ratings.SPY.toFixed(1),col(t.ratings.SPY))+chip('QQQ '+t.ratings.QQQ.toFixed(1),col(t.ratings.QQQ)),t.detail)}).join('');
+  $('lv-tiles').innerHTML=L.tiles.map(function(t){return tile(t.name,closed&&t.dot==='live'?'closed':t.dot,pair(t),t.detail)}).join('');
   $('lv-note').textContent='Rule-based v1: the score weighs VWAP, the opening range, breadth and the morning check most; the dashed gold needle is the premarket call frozen at the open. Day type: trend day when price holds beyond the opening range and VWAP with broad participation; gap fading or extending when the session moves against or with the opening gap. Every reading is logged and the rules will be tuned after 4–6 weeks.';
  }
  function todayCT(){var n=new Date(new Date().toLocaleString('en-US',{timeZone:'America/Chicago'}));return n.getFullYear()+'-'+String(n.getMonth()+1).padStart(2,'0')+'-'+String(n.getDate()).padStart(2,'0')}
