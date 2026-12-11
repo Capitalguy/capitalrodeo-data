@@ -15,4 +15,4 @@ jobs:
       - run: pip install -q -r model/requirements-dt.txt
       - run: |
           mkdir -p /tmp/d && cp day-trading/premarket*.json /tmp/d/ 2>/dev/null || true
-          cd model && python dt_levels.py /tmp/d && cat /tmp/d/levels.json
+          cd model && python dt_compare.py
