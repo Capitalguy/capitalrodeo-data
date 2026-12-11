@@ -28,7 +28,7 @@ h1{margin:6px 0 4px;font-size:34px}
 .g2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
 .g4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
 .card{background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:14px;display:flex;flex-direction:column;gap:4px}
-.gauge{align-items:center}
+.gauge{align-items:center;text-align:center}
 .gtop{align-self:stretch;display:flex;justify-content:space-between;font-size:13px;color:var(--mut)}
 .gtop b{color:var(--fg)}
 .big{font-size:34px;line-height:1}
@@ -159,17 +159,18 @@ footer{display:flex;justify-content:space-between;font-size:12px;color:var(--dim
   var I=p.instruments, fr=p.frozen;
   $('pm-upd').textContent=fr?'Call frozen at the open · '+p.asof_label:'Every 15 min · 2:00–8:30 AM CT · Updated '+p.asof_label;
   $('pm-gauges').innerHTML=['SPY','QQQ'].map(function(s){var x=I[s];
-   return gauge(s,x.rating,'Agreement '+x.agreement+' of 5','Exp. open '+pct(x.exp_gap_pct)+' · Gap fill '+(x.gap_fill==null?'—':Math.round(x.gap_fill*100)+'%'))}).join('');
+   return gauge(s,x.rating,'Agreement '+x.agreement+' of 5','Exp. open '+pct(x.exp_gap_pct)+' · Gap fill '+(x.gap_fill==null?'—':Math.round(x.gap_fill*100)+'%')+
+    (x.driver?'<br><span style="color:'+(x.agreement<=2?'#F2C14E':'#C9D1DE')+'">'+esc(x.driver)+'</span>':'')+(x.pulled?'<br><span style="color:var(--dim)">Pulled toward neutral from '+x.raw_rating.toFixed(1)+'</span>':''))}).join('');
   var ne=p.next_event;
   $('pm-stats').innerHTML=stat('Expected range SPY',I.SPY.range_lo.toFixed(2)+'–'+I.SPY.range_hi.toFixed(2))+stat('Expected range QQQ',I.QQQ.range_lo.toFixed(2)+'–'+I.QQQ.range_hi.toFixed(2))+
-   stat('Confidence',p.confidence+(p.event_risk==='HIGH'?' · data day':''),p.confidence==='Low'?'#FF9A6E':null)+stat('Next event',ne?ne.title+' '+ne.time:'None today');
+   stat('Confidence',p.confidence+(p.confidence_why?' · '+p.confidence_why:(p.event_risk==='HIGH'?' · data day':'')),p.confidence==='Low'?'#FF9A6E':null)+stat('Next event',ne?ne.title+' '+ne.time:'None today');
   $('pm-tiles').innerHTML=p.tiles.filter(function(t){return t.key!=='calendar'}).map(function(t){
    var c;if(t.key==='calendar'){c=chip('Risk '+t.risk,t.risk==='HIGH'?'#FF9A6E':t.risk==='MEDIUM'?'#F2C14E':'#C9D1DE')}
    else{c=chip('SPY '+t.ratings.SPY.toFixed(1),col(t.ratings.SPY))+chip('QQQ '+t.ratings.QQQ.toFixed(1),col(t.ratings.QQQ))}
    var dot=fr&&t.dot==='live'?'open':t.dot;
    return tile(t.name,dot,c,t.detail+(t.in_score===false&&t.key==='news'?' · trial, not in the score':''))}).join('');
   var h=I.SPY.hit,q=I.QQQ.hit;
-  $('pm-note').textContent='The score forecasts where SPY and QQQ close today compared with yesterday\'s close, from the overnight moves (weights from a back-test). Walk-forward test over '+h.n+' sessions: direction right '+Math.round(h.all*100)+'% (SPY) and '+Math.round(q.all*100)+'% (QQQ), '+Math.round(h.strong*100)+'% and '+Math.round(q.strong*100)+'% on the strongest 30% of mornings. Tile ratings show each group\'s mood; the score weights them by what the test found, so futures count most. Expected range = high to low around the expected open. Headlines are on trial and not in the score.';
+  $('pm-note').textContent='The score forecasts where SPY and QQQ close today compared with yesterday\'s close, from the overnight moves (weights from a back-test). Walk-forward test over '+h.n+' sessions: direction right '+Math.round(h.all*100)+'% (SPY) and '+Math.round(q.all*100)+'% (QQQ), '+Math.round(h.strong*100)+'% and '+Math.round(q.strong*100)+'% on the strongest 30% of mornings. Tile ratings show each group\'s mood; the score weights them by what the test found, so futures count most. Expected range = high to low around the expected open. When 2 or fewer of the 5 groups agree with the score, confidence is Low and the score is pulled halfway back toward neutral. Headlines are on trial and not in the score.';
 
  }
 
