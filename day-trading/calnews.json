@@ -1,6 +1,6 @@
 {
- "asof": "2026-12-11T04:00-06:00",
- "asof_label": "4:00 AM CT",
+ "asof": "2026-12-11T04:15-06:00",
+ "asof_label": "4:15 AM CT",
  "calendar": {
   "days": [
    {
@@ -850,7 +850,7 @@
    "url": "https://www.reuters.com/markets/europe/european-shares-head-weekly-loss-hawkish-fed-outlook-ai-concerns-weigh-2026-12-11/",
    "source": "Reuters",
    "time": "2:30 AM",
-   "age_min": 90,
+   "age_min": 105,
    "topic": "Fed and rates",
    "tone": "bearish",
    "outlets": [
@@ -858,95 +858,108 @@
     "Reuters",
     "WSJ"
    ],
-   "score": 5.93
+   "score": 5.75
   },
   {
    "title": "Stock market today: Dow, S&P 500, Nasdaq futures fall as investors go risk-off amid AI, Fed worries",
    "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-11-dow-sp-500-nasdaq-091820304.html?.tsrc=rss",
    "source": "Yahoo Finance",
    "time": "3:18 AM",
-   "age_min": 41,
+   "age_min": 56,
    "topic": "Fed and rates",
    "tone": "bearish",
    "outlets": [
+    "Investorshub",
     "MarketWatch",
-    "Stocktwits",
     "Yahoo Finance"
    ],
-   "score": 5.36
+   "score": 5.19
   },
   {
    "title": "European Stocks Fall Most Since March on Mounting Fed, AI Fears",
    "url": "https://www.bloomberg.com/news/articles/2026-12-11/european-stocks-fall-most-in-three-weeks-on-mounting-ai-fears",
    "source": "Bloomberg",
    "time": "3:55 AM",
-   "age_min": 5,
+   "age_min": 20,
    "topic": "Fed and rates",
    "tone": "bearish",
    "outlets": [
     "Bloomberg"
    ],
-   "score": 4.42
+   "score": 4.29
   },
   {
    "title": "Bitcoin Below $47,000 as Fed Rate Hike Sends Risk Assets Tumbling",
    "url": "https://www.wsj.com/finance/currencies/bitcoin-below-47-000-as-fed-rate-hike-sends-risk-assets-tumbling-282c01e9?mod=rss_markets_main",
    "source": "WSJ",
    "time": "2:16 AM",
-   "age_min": 104,
+   "age_min": 119,
    "topic": "Fed and rates",
    "tone": "neutral",
    "outlets": [
     "Fox Business",
     "WSJ"
    ],
-   "score": 4.35
+   "score": 4.21
   },
   {
    "title": "Investors hiding out in Walmart, Apple and Costco could be walking into a recession trap, Bank of America warns",
    "url": "https://www.marketwatch.com/story/investors-hiding-out-in-walmart-apple-and-costco-could-be-walking-into-a-recession-trap-bank-of-america-warns-d6d80c98",
    "source": "MarketWatch",
    "time": "3:44 AM",
-   "age_min": 16,
+   "age_min": 31,
    "topic": "Growth",
    "tone": "bearish",
    "outlets": [
     "MarketWatch"
    ],
-   "score": 3.47
+   "score": 3.36
   },
   {
    "title": "President Donald Trump Just Threw the Federal Reserve Under the Bus Again, but He's Missing the Big Picture on Inflation",
    "url": "https://www.nasdaq.com/articles/president-donald-trump-just-threw-federal-reserve-under-bus-again-hes-missing-big-picture",
    "source": "Nasdaq",
    "time": "3:25 AM",
-   "age_min": 35,
+   "age_min": 50,
    "topic": "Fed and rates",
    "tone": "bearish",
    "outlets": [
     "Nasdaq"
    ],
-   "score": 3.08
+   "score": 2.99
   },
   {
    "title": "Treasury, Eurozone Bond Yields Fall to Multiweek Lows Amid Equity Selloff",
    "url": "https://www.wsj.com/economy/long-dated-u-s-treasury-yields-hit-two-week-low-225cc53a?mod=rss_markets_main",
    "source": "WSJ",
    "time": "3:39 AM",
-   "age_min": 21,
+   "age_min": 36,
    "topic": "Bonds and yields",
    "tone": "bearish",
    "outlets": [
     "WSJ"
    ],
-   "score": 2.88
+   "score": 2.79
+  },
+  {
+   "title": "Wall St Week Ahead Investors seek balm in tech earnings after rocky week",
+   "url": "https://www.reuters.com/business/wall-st-week-ahead-investors-seek-balm-tech-earnings-after-rocky-week-2026-12-11/",
+   "source": "Reuters",
+   "time": "4:10 AM",
+   "age_min": 5,
+   "topic": "Megacap earnings",
+   "tone": "neutral",
+   "outlets": [
+    "Reuters"
+   ],
+   "score": 2.57
   },
   {
    "title": "Dow tumbles almost 1,600 points as rate hike reality collides with AI worries",
    "url": "https://www.cnn.com/2026/12/10/investing/wall-street-faces-rate-hike-reality?.tsrc=rss",
    "source": "Cnn",
    "time": "9:55 PM",
-   "age_min": 364,
+   "age_min": 379,
    "topic": "Fed and rates",
    "tone": "bearish",
    "outlets": [
@@ -954,34 +967,22 @@
     "Fox Business",
     "MarketWatch"
    ],
-   "score": 2.57
+   "score": 2.49
   },
   {
-   "title": "Oil prices fall 5% as political shifts in the U.S. and Israel raise hopes of Iran war de-escalation",
-   "url": "https://www.cnbc.com/2026/12/11/oil-price-today-wti-brent.html",
+   "title": "IEA dims hopes for a 2027 oil supply rebound as tanker attacks threaten recovery",
+   "url": "https://www.cnbc.com/2026/12/11/iea-oil-supply-demand-iran-russia-prices.html",
    "source": "CNBC",
-   "time": "2:52 AM",
-   "age_min": 67,
-   "topic": "Geopolitics",
+   "time": "3:32 AM",
+   "age_min": 42,
+   "topic": "Oil and energy",
    "tone": "bearish",
    "outlets": [
+    "Bloomberg",
     "CNBC"
    ],
-   "score": 2.33
-  },
-  {
-   "title": "Taiwan, Korea Stocks Lead Tech Rout in Asia as AI Jitters Deepen",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-11/taiwan-korea-stocks-lead-tech-rout-in-asia-as-ai-jitters-deepen",
-   "source": "Bloomberg",
-   "time": "2:54 AM",
-   "age_min": 66,
-   "topic": "Geopolitics",
-   "tone": "neutral",
-   "outlets": [
-    "Bloomberg"
-   ],
-   "score": 2.26
+   "score": 2.45
   }
  ],
- "news_pool": 232
+ "news_pool": 233
 }
