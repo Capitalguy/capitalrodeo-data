@@ -208,7 +208,7 @@ footer{display:flex;justify-content:space-between;font-size:12px;color:var(--dim
     (im.model_range_pct!=null?'<span class="sm">Our range model: '+im.model_range_pct.toFixed(2)+'% high to low</span>':'')+'<span class="sm" style="color:var(--dim)">Straddle at '+im.strike+' · '+esc(im.quotes)+'</span>'});
   var m=v.megacaps;
   if(m){var mx=Math.max.apply(null,m.stocks.map(function(x){return Math.abs(x.chg_pct)}).concat([1]));
-   $('mega').innerHTML='<div style="display:flex;justify-content:space-between;font-size:13px;margin-bottom:4px"><span style="font-weight:600">Megacap movers</span><span class="sm">vs yesterday's close</span></div>'+
+   $('mega').innerHTML='<div style="display:flex;justify-content:space-between;font-size:13px;margin-bottom:4px"><span style="font-weight:600">Megacap movers</span><span class="sm">vs yesterday&#39;s close</span></div>'+
     m.stocks.map(function(x){var w=Math.abs(x.chg_pct)/mx*50;return '<div class="mv"><span>'+esc(x.name)+'</span><span class="bar0"><i style="'+(x.chg_pct>=0?'left:50%':'right:50%')+';width:'+w.toFixed(1)+'%;background:'+(x.chg_pct>=0?'#5AA9FF':'#FF7A45')+'"></i></span><span style="text-align:right;font-weight:600;color:'+(x.chg_pct>=0?'#5AA9FF':'#FF7A45')+'">'+pct(x.chg_pct)+'</span></div>'}).join('')+
     '<div class="sm" style="border-top:1px solid var(--chip);padding-top:6px;margin-top:4px">Together ('+m.w_spy+'% of SPY, '+m.w_qqq+'% of QQQ): SPY '+pct(m.spy_contrib)+', QQQ '+pct(m.qqq_contrib)+'</div>'}
   var t=v.vix_term;
