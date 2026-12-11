@@ -49,6 +49,15 @@ h1{margin:6px 0 4px;font-size:34px}
 .soon{display:flex;flex-direction:column;gap:8px;font-size:13px;color:var(--mut)}
 .soon ul{margin:0;padding-left:18px;columns:2;column-gap:24px}
 .err{background:#3a1f1a;color:#FFB59A;padding:10px 14px;border-radius:8px;font-size:13px}
+.lv3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;align-items:start}
+.lad div.r{display:flex;justify-content:space-between;align-items:center;font-size:12.5px;padding:5px 2px;border-top:1px solid var(--chip)}
+.lad div.r:first-of-type{border-top:0}
+.lad .now{background:#2a2410;border:1px solid #5c4a14;border-radius:7px;padding:6px 8px;font-weight:700;color:var(--gold)}
+.lad .key{font-weight:700}
+.mv{display:grid;grid-template-columns:78px 1fr 56px;align-items:center;gap:8px;font-size:12.5px;padding:4px 0}
+.bar0{position:relative;height:10px;background:var(--chip);border-radius:5px}
+.bar0 i{position:absolute;top:0;height:10px;border-radius:5px}
+.bar0:after{content:"";position:absolute;left:50%;top:-2px;width:1px;height:14px;background:var(--mut)}
 .cn{display:grid;grid-template-columns:minmax(0,1.45fr) minmax(0,1fr);gap:22px;align-items:start}
 .cal{max-height:560px;overflow-y:auto;padding:0}
 .cal table{width:100%;border-collapse:collapse;font-size:12.5px}
@@ -93,6 +102,20 @@ footer{display:flex;justify-content:space-between;font-size:12px;color:var(--dim
    <div class="note" id="lv-note"></div>
   </section>
  </div>
+ <section class="win">
+  <div class="wh"><h2 class="dsp">Key Levels &amp; Market Structure</h2><span id="lv2-upd">Every 5 min · 2:00 AM–3:30 PM CT</span></div>
+  <div class="lv3">
+   <div class="card lad" id="lad-SPY"></div>
+   <div class="card lad" id="lad-QQQ"></div>
+   <div class="card" id="mega"></div>
+  </div>
+  <div class="lv3">
+   <div class="card" id="im-SPY"></div>
+   <div class="card" id="im-QQQ"></div>
+   <div class="card" id="vixts"></div>
+  </div>
+  <div class="note">Levels: yesterday's regular session; overnight = after-hours plus premarket; today's open, opening range (first 30 minutes) and VWAP once trading starts. Nearest resistance above and support below the current price are in bold. Implied move = price of the at-the-money straddle on the nearest expiry (today's 0DTE when listed): what the options market expects as today's move either way; before the open it uses the prior session's option quotes. VIX term structure: VIX above its 3-month level (backwardation) signals stress; well below (contango) is calm. These panels are information only and do not change the scores.</div>
+ </section>
  <section class="win">
   <div class="wh"><h2 class="dsp">Economic Calendar &amp; News</h2><span id="cn-upd">Every 15 min</span></div>
   <div class="g4" id="cn-stats"></div>
@@ -165,6 +188,36 @@ footer{display:flex;justify-content:space-between;font-size:12px;color:var(--dim
   $('lv-note').textContent='Rule-based v1: the score weighs VWAP, the opening range, breadth and the morning check most; the dashed gold needle is the premarket call frozen at the open. Day type: trend day when price holds beyond the opening range and VWAP with broad participation; gap fading or extending when the session moves against or with the opening gap. Every reading is logged and the rules will be tuned after 4–6 weeks.';
  }
  function todayCT(){var n=new Date(new Date().toLocaleString('en-US',{timeZone:'America/Chicago'}));return n.getFullYear()+'-'+String(n.getMonth()+1).padStart(2,'0')+'-'+String(n.getDate()).padStart(2,'0')}
+
+ function renderLV(v){
+  if(!v)return;
+  $('lv2-upd').textContent='Every 5 min · Updated '+v.asof_label;
+  var gc={prior:'#A9B4C7',overnight:'#8FC3FF',premarket:'#F2C14E',today:'#6FD08C'};
+  ['SPY','QQQ'].forEach(function(s){var x=v[s];if(!x){$('lad-'+s).innerHTML='<span class="sm">'+s+' levels not available</span>';return}
+   var h='<div style="display:flex;justify-content:space-between;font-size:13px;margin-bottom:6px"><span style="font-weight:600">'+s+' key levels</span><span class="sm">'+pct(x.chg_pct)+' vs yesterday</span></div>',done=false;
+   x.levels.forEach(function(l){
+    if(!done&&l.price<=x.last){h+='<div class="r now"><span>'+s+' now</span><span>'+x.last.toFixed(2)+'</span></div>';done=true}
+    var k=(x.resistance&&l.key===x.resistance.key)||(x.support&&l.key===x.support.key);
+    h+='<div class="r'+(k?' key':'')+'"><span><i class="dot" style="background:'+gc[l.group]+'"></i>'+esc(l.key)+'</span><span>'+l.price.toFixed(2)+' <span class="sm" style="display:inline-block;width:54px;text-align:right">'+pct(l.dist_pct)+'</span></span></div>'});
+   if(!done)h+='<div class="r now"><span>'+s+' now</span><span>'+x.last.toFixed(2)+'</span></div>';
+   $('lad-'+s).innerHTML=h;
+   var im=x.implied,e=$('im-'+s);
+   if(!im){e.innerHTML='<span class="sm">'+s+' implied move not available</span>'}
+   else e.innerHTML='<span class="sm">'+s+' options-implied move · '+(im.dte===0?'today\'s expiry':esc(im.expiry))+'</span><span class="big dsp" style="font-size:26px">±'+im.move_pct.toFixed(2)+'%</span><span class="sm">±$'+im.straddle.toFixed(2)+' · range '+im.low.toFixed(2)+'–'+im.high.toFixed(2)+'</span>'+
+    (im.model_range_pct!=null?'<span class="sm">Our range model: '+im.model_range_pct.toFixed(2)+'% high to low</span>':'')+'<span class="sm" style="color:var(--dim)">Straddle at '+im.strike+' · '+esc(im.quotes)+'</span>'});
+  var m=v.megacaps;
+  if(m){var mx=Math.max.apply(null,m.stocks.map(function(x){return Math.abs(x.chg_pct)}).concat([1]));
+   $('mega').innerHTML='<div style="display:flex;justify-content:space-between;font-size:13px;margin-bottom:4px"><span style="font-weight:600">Megacap movers</span><span class="sm">vs yesterday's close</span></div>'+
+    m.stocks.map(function(x){var w=Math.abs(x.chg_pct)/mx*50;return '<div class="mv"><span>'+esc(x.name)+'</span><span class="bar0"><i style="'+(x.chg_pct>=0?'left:50%':'right:50%')+';width:'+w.toFixed(1)+'%;background:'+(x.chg_pct>=0?'#5AA9FF':'#FF7A45')+'"></i></span><span style="text-align:right;font-weight:600;color:'+(x.chg_pct>=0?'#5AA9FF':'#FF7A45')+'">'+pct(x.chg_pct)+'</span></div>'}).join('')+
+    '<div class="sm" style="border-top:1px solid var(--chip);padding-top:6px;margin-top:4px">Together ('+m.w_spy+'% of SPY, '+m.w_qqq+'% of QQQ): SPY '+pct(m.spy_contrib)+', QQQ '+pct(m.qqq_contrib)+'</div>'}
+  var t=v.vix_term;
+  if(t){var pts=[['9-day',t.vix9d],['VIX',t.vix],['3-month',t.vix3m],['6-month',t.vix6m]].filter(function(p){return p[1]!=null}),hi=Math.max.apply(null,pts.map(function(p){return p[1]})),lo=Math.min.apply(null,pts.map(function(p){return p[1]}));
+   var sc=function(x){return 90-(x-lo+1)/(hi-lo+2)*70},xs=function(i){return 30+i*80};
+   var svg='<svg width="100%" viewBox="0 0 300 110" aria-label="VIX term structure"><polyline points="'+pts.map(function(p,i){return xs(i)+','+sc(p[1]).toFixed(1)}).join(' ')+'" fill="none" stroke="#C9D1DE" stroke-width="2"/>'+
+    pts.map(function(p,i){return '<circle cx="'+xs(i)+'" cy="'+sc(p[1]).toFixed(1)+'" r="4" fill="'+(p[0]==='VIX'?'#F2C14E':'#C9D1DE')+'"/><text x="'+xs(i)+'" y="'+(sc(p[1])-9).toFixed(1)+'" text-anchor="middle" font-size="11" fill="#F4EFE6">'+p[1].toFixed(1)+'</text><text x="'+xs(i)+'" y="106" text-anchor="middle" font-size="10.5" fill="#A9B4C7">'+p[0]+'</text>'}).join('')+'</svg>';
+   $('vixts').innerHTML='<div style="display:flex;justify-content:space-between;align-items:center"><span class="sm">VIX term structure</span>'+(t.rating!=null?chip('Rating '+t.rating.toFixed(1),col(t.rating)):'')+'</div>'+svg+
+    '<span class="lab" style="color:'+(t.ratio_3m>=1?'#FF7A45':t.ratio_3m>=0.95?'#F2C14E':'#C9D1DE')+'">'+esc(t.state)+'</span><span class="sm">VIX / 3-month '+(t.ratio_3m||0).toFixed(2)+' · 9-day / VIX '+(t.ratio_9d||0).toFixed(2)+(t.ratio_9d>1?' (near-term stress)':'')+'</span>'}
+ }
 
  function renderCN(c){
   if(!c){return}
@@ -261,10 +314,10 @@ footer{display:flex;justify-content:space-between;font-size:12px;color:var(--dim
 
  function phaseOf(){var n=new Date(new Date().toLocaleString('en-US',{timeZone:'America/Chicago'})),m=n.getHours()*60+n.getMinutes(),d=n.getDay();
   if(d===0||d===6)return 'closed';return m<510?(m>=120?'pre':'closed'):m<900?'open':'closed'}
- function render(p,c,L,N){
+ function render(p,c,L,N,V){
   var ph=phaseOf(),pl=$('pill');pl.className='pill'+(ph==='pre'?' pre':ph==='open'?' open':'');pl.textContent=ph==='pre'?'Premarket':ph==='open'?'Market open':'Market closed';
   var d=new Date(p.session_date+'T12:00:00');$('sub').textContent='SPY and QQQ · '+d.toLocaleDateString('en-US',{weekday:'long',month:'short',day:'numeric'});
-  renderPM(p);renderLive(L,ph);renderCN(N);if(c)renderPC(c,ph);$('err').hidden=true;fit()}
+  renderPM(p);renderLive(L,ph);renderLV(V);renderCN(N);if(c)renderPC(c,ph);$('err').hidden=true;fit()}
  function fail(m){var e=$('err');e.hidden=false;e.textContent=m;$('pill').textContent='Offline';fit()}
  function fit(){var f=$('fit'),w=$('dt');var inFrame=window.self!==window.top;
   if(inFrame){document.documentElement.style.overflow='hidden';document.body.style.overflow='hidden'}
@@ -272,8 +325,8 @@ footer{display:flex;justify-content:space-between;font-size:12px;color:var(--dim
   var s=vw/W;if(inFrame&&vh>0)s=Math.min(s,vh/H);if(!(s>0))s=1;
   w.style.transformOrigin='top left';w.style.transform='scale('+s+')';f.style.width=(W*s)+'px';f.style.height=(H*s)+'px';f.style.margin='0 auto';f.style.overflow='hidden'}
  function load(){var t='?t='+Date.now();
-  Promise.all([fetch(BASE+'premarket.json'+t).then(function(r){return r.json()}),fetch(BASE+'putcall.json'+t).then(function(r){return r.json()}).catch(function(){return null}),fetch(BASE+'live.json'+t).then(function(r){return r.json()}).catch(function(){return null}),fetch(BASE+'calnews.json'+t).then(function(r){return r.json()}).catch(function(){return null})])
-  .then(function(x){try{render(x[0],x[1],x[2],x[3])}catch(e){fail('Display error: '+e.message)}})
+  Promise.all([fetch(BASE+'premarket.json'+t).then(function(r){return r.json()}),fetch(BASE+'putcall.json'+t).then(function(r){return r.json()}).catch(function(){return null}),fetch(BASE+'live.json'+t).then(function(r){return r.json()}).catch(function(){return null}),fetch(BASE+'calnews.json'+t).then(function(r){return r.json()}).catch(function(){return null}),fetch(BASE+'levels.json'+t).then(function(r){return r.json()}).catch(function(){return null})])
+  .then(function(x){try{render(x[0],x[1],x[2],x[3],x[4])}catch(e){fail('Display error: '+e.message)}})
   .catch(function(e){fail('Could not load the data ('+(e&&e.message||'network')+'). Please try again in a few minutes.')})}
  window.addEventListener('resize',fit);if(document.fonts&&document.fonts.ready)document.fonts.ready.then(fit);
  load();setInterval(load,5*60*1000);
