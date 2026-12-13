@@ -1,12 +1,12 @@
 {
  "session": "live",
  "session_label": "Market open",
- "asof": "2026-12-13T15:00-06:00",
- "asof_label": "3:00 PM CT",
+ "asof": "2026-12-13T17:31-06:00",
+ "asof_label": "5:31 PM CT",
  "session_date": "2026-12-13",
  "regime": {
-  "head": "Elevated \u00b7 premium cheap",
-  "text": "VIX at 23.2 sits in the middle third of its 1-year range, the curve is in contango and implied runs 7.1 points below realized. Options are cheap against recent movement, but IV is not low on a 1-year view: no clear edge, avoid selling premium."
+  "head": "Elevated \u00b7 options leaning rich",
+  "text": "VIX at 23.2 is high and the curve is in contango. The last month moved more than options now price (gauge 1), but the forecast expects 17.9 for next month, so options charge about 5 points more than expected movement (gauge 2). Sellers have the edge on average; size for the risk of another spike."
  },
  "market": {
   "vix": 23.25,
@@ -17,7 +17,20 @@
   "skew": 140.9,
   "vvix": 106.2,
   "spy_skew25": 7.7,
-  "rate": 4.24
+  "rate": 4.24,
+  "vix_band": "High",
+  "vix_rank_band": "High"
+ },
+ "gauges": {
+  "g1": -4.4,
+  "g1_band": "Low",
+  "hv20": 27.7,
+  "vix": 23.25,
+  "forecast": 17.9,
+  "g2": 5.3,
+  "g2_pctl": 79,
+  "g2_score": 8.1,
+  "g2_band": "Fair"
  },
  "term": [
   {
@@ -51,7 +64,7 @@
    "name": "S&P 500",
    "src": "VIX",
    "price": 705.29,
-   "iv": 20.5,
+   "iv": 20.6,
    "iv90": 20.2,
    "hv": 27.7,
    "tag": "live",
@@ -64,19 +77,19 @@
    "signal": "Neutral",
    "moves": {
     "d": [
-     9.11,
-     1.29
+     9.15,
+     1.3
     ],
     "w": [
-     20.37,
-     2.89
+     20.47,
+     2.9
     ],
     "m": [
-     41.74,
-     5.92
+     41.94,
+     5.95
     ]
    },
-   "week": 20.37
+   "week": 20.47
   },
   {
    "sym": "QQQ",
@@ -123,7 +136,7 @@
    "rank": null,
    "pctl": null,
    "rank_src": "building history 0/60",
-   "spread": -2.8,
+   "spread": -2.7,
    "signal": "Neutral",
    "moves": {
     "d": [
@@ -155,7 +168,7 @@
    "rank": 29,
    "pctl": 34,
    "rank_src": "VXTLT 1y",
-   "spread": -1.1,
+   "spread": -1.0,
    "signal": "Neutral",
    "moves": {
     "d": [
@@ -536,8 +549,8 @@
    "days": 45,
    "time": "after close",
    "avg_move": 5.42,
-   "move": 5.19,
-   "front_iv": 52.4,
+   "move": 5.18,
+   "front_iv": 52.5,
    "back_iv": 52.1,
    "exp": "2027-01-29",
    "method": "event"
@@ -550,7 +563,7 @@
    "avg_move": 7.78,
    "move": 5.7,
    "front_iv": 47.3,
-   "back_iv": 47.0,
+   "back_iv": 47.1,
    "exp": "2027-01-29",
    "method": "event"
   },
@@ -560,7 +573,7 @@
    "days": 45,
    "time": "after close",
    "avg_move": 6.28,
-   "move": 5.15,
+   "move": 5.14,
    "front_iv": 40.7,
    "back_iv": 40.0,
    "exp": "2027-01-29",
