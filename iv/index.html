@@ -43,6 +43,11 @@ h1{margin:6px 0;font-size:44px;line-height:1.1}
 .li:last-child{border-bottom:none;padding-bottom:0}
 .seg{border-radius:8px;padding:10px 12px;display:flex;flex-direction:column;gap:2px}
 .bar{height:4px;border-radius:2px;background:var(--line)}.bar i{display:block;height:4px;border-radius:2px;background:var(--gold)}
+.rt{background:var(--bg);border-radius:10px;padding:16px;display:flex;flex-direction:column;gap:8px}
+.rchip{padding:2px 8px;border-radius:999px;font-size:11px;font-weight:600}
+.ch-Low,.ch-Cheap{background:#0F2540;color:#7DB8FB}.ch-Neutral,.ch-Fair{background:#262D36;color:#C3CBD4}.ch-High,.ch-Rich{background:#3A2A0E;color:#F5B544}
+.seg3{display:flex;gap:3px;height:6px}.seg3 i{flex:1 1 0;border-radius:3px;background:#262D36}
+.ex{border-top:1px solid var(--line);padding-top:10px;display:flex;flex-direction:column;gap:6px;font-size:12px;line-height:1.45;color:var(--mut)}.ex b{color:var(--fg);font-weight:600}
 .err{background:#3a1f1a;color:#FFB59A;padding:10px 14px;border-radius:8px;font-size:13px}
 footer{border-top:1px solid var(--line);padding-top:20px;display:flex;flex-direction:column;gap:8px;font-size:13px;color:var(--mut);line-height:1.6}
 </style>
@@ -63,16 +68,18 @@ footer{border-top:1px solid var(--line);padding-top:20px;display:flex;flex-direc
 </header>
 <div id="err" class="err" hidden></div>
 
-<section class="panel" style="flex-direction:row;gap:24px;align-items:center">
- <div style="flex:1 1 0;display:flex;flex-direction:column;gap:8px">
+<section class="panel" style="gap:20px">
+ <div style="display:flex;flex-direction:column;gap:8px">
   <div class="k" style="font-size:13px;text-transform:uppercase;letter-spacing:.06em">Today's volatility regime</div>
   <div id="rhead" class="dsp" style="font-size:32px;font-weight:700">—</div>
-  <p id="rtext" class="txt" style="font-size:15px"></p>
+  <p id="rtext" class="txt" style="font-size:15px;max-width:1060px"></p>
  </div>
- <div class="g3" style="flex:1 1 0">
-  <div class="tile"><div id="vixk" class="k">VIX</div><div id="vix" class="num" style="font-size:28px;font-weight:600">—</div><div id="vixc" class="num k"></div></div>
-  <div class="tile"><div class="k">VIX IV Rank (1y)</div><div id="vrank" class="num" style="font-size:28px;font-weight:600">—</div><div id="vpct" class="k"></div></div>
-  <div class="tile"><div id="spk" class="k">IV − HV (SPY)</div><div id="spread" class="num" style="font-size:28px;font-weight:600">—</div><div class="k">vol points</div></div>
+ <div class="g4" id="rtiles"></div>
+ <div style="display:flex;gap:20px;flex-wrap:wrap;font-size:13px;color:var(--mut)">
+  <span style="display:flex;align-items:center;gap:6px"><span style="width:10px;height:10px;border-radius:50%;background:#60A5FA"></span>Low / Cheap = bottom of the 10-year range</span>
+  <span style="display:flex;align-items:center;gap:6px"><span style="width:10px;height:10px;border-radius:50%;background:#C3CBD4"></span>Neutral / Fair = normal</span>
+  <span style="display:flex;align-items:center;gap:6px"><span style="width:10px;height:10px;border-radius:50%;background:#F5A524"></span>High / Rich = top of the 10-year range</span>
+  <span>When the two gauges disagree, gauge 2 decides whether options are overpriced; gauge 1 explains why.</span>
  </div>
 </section>
 
@@ -170,13 +177,35 @@ footer{border-top:1px solid var(--line);padding-top:20px;display:flex;flex-direc
   else{pl.className='pill closed';pl.textContent=ph==='weekend'?'Market closed · weekend':(ph==='curb'||ph==='gap'||ph==='overnight'||o.session==='close')?'After hours · showing the close':lab}
   $('asof').textContent='Updated '+(o.asof_label||'')+' · '+new Date(o.session_date+'T12:00:00').toLocaleDateString('en-US',{weekday:'short',month:'short',day:'numeric'})+' · refreshes every 15 min';
  }
+ function bandIdx(b){return b==='Low'||b==='Cheap'?0:b==='High'||b==='Rich'?2:b?1:-1}
+ var SEGC=['#60A5FA','#C3CBD4','#F5A524'],LABC=['#7DB8FB','#E6EDF3','#F5B544'];
+ function seg(b,labs){var k=bandIdx(b);return '<div style="display:flex;flex-direction:column;gap:4px"><div class="seg3">'+[0,1,2].map(function(i){return '<i'+(i===k?' style="background:'+SEGC[i]+'"':'')+'></i>'}).join('')+'</div><div class="num" style="display:flex;justify-content:space-between;font-size:10px;color:#9AA4AF">'+labs.map(function(l,i){return '<span'+(i===k?' style="color:'+LABC[i]+'"':'')+'>'+l+'</span>'}).join('')+'</div></div>'}
+ function tile(o){return '<div class="rt"'+(o.hl?' style="box-shadow:inset 0 0 0 1px #3A2A0E"':'')+'><div style="display:flex;justify-content:space-between;align-items:center;gap:6px"><span class="k">'+o.label+'</span>'+(o.band?'<span class="rchip ch-'+o.band+'">'+o.band+'</span>':'')+'</div>'+
+  '<div style="display:flex;align-items:baseline;gap:6px"><span class="num" style="font-size:28px;font-weight:600;line-height:1;'+(o.vcol||'')+'">'+o.value+'</span>'+(o.unit?'<span class="k">'+o.unit+'</span>':'')+'</div>'+
+  '<div class="num k" style="'+(o.subcol||'')+'">'+o.sub+'</div>'+o.bar+'<div style="font-size:12px;color:#C3CBD4;line-height:1.4">'+o.mean+'</div>'+
+  '<div class="ex"><div><b>Shows:</b> '+o.shows+'</div><div><b>Measured:</b> '+o.how+'</div></div></div>'}
  function renderRegime(o){
-  var M=o.market||{},spy=(o.watch||[])[0]||{};
+  var M=o.market||{},G=o.gauges||{},pre=o.session==='pre';
   $('rhead').textContent=o.regime.head;$('rtext').textContent=o.regime.text;
-  var pre=o.session==='pre';$('vixk').textContent=pre?'VIX overnight · live':'VIX';$('vix').textContent=f(M.vix,2);
-  var ch=M.vix!=null&&M.vix_prev!=null?M.vix-M.vix_prev:null;var c=$('vixc');c.textContent=ch==null?'':sg(ch,2)+(pre?' vs close':' vs prior close');c.style.color=ch==null?'':ch>0?'#F59E0B':'#60A5FA';
-  $('vrank').textContent=M.vix_rank==null?'—':M.vix_rank;$('vpct').textContent=M.vix_pctl==null?'':'Percentile '+M.vix_pctl;
-  $('spk').textContent='IV − HV (SPY)'+(spy.tag==='est.'?' · est.':'');var s=$('spread');s.textContent=sg(spy.spread);s.style.cssText='font-size:28px;font-weight:600;'+spreadCol(spy.spread);
+  var ch=M.vix!=null&&M.vix_prev!=null?M.vix-M.vix_prev:null;
+  var vb=M.vix_band,rb=M.vix_rank_band;
+  var t1=tile({label:pre?'VIX overnight · live':'VIX',band:vb,value:f(M.vix,2),sub:ch==null?'':sg(ch,2)+(pre?' vs close':' vs prior close'),subcol:ch==null?'':ch>0?'color:#F59E0B':'color:#60A5FA',
+   bar:seg(vb,['&lt;15 low','15–20','&gt;20 high']),mean:(vb==='High'?'Bigger swings than usual priced in':vb==='Low'?'Calm: small swings priced in':'Normal swings priced in')+' · 10-yr average 18.8',
+   shows:'how much movement the options market expects for the S&amp;P 500 over the next 30 days.',how:'Cboe\'s VIX, from S&amp;P 500 option prices, as a yearly %. '+(M.vix!=null?f(M.vix,0)+' ≈ ±'+f(M.vix/Math.sqrt(252),1)+'% a day.':'')});
+  var t2=tile({label:'VIX Rank (1y)',band:rb,value:M.vix_rank==null?'—':M.vix_rank,sub:M.vix_pctl==null?'':'Percentile '+M.vix_pctl,
+   bar:seg(rb,['&lt;15 low','15–33','&gt;33 high']),mean:(rb==='High'?'Above its usual level':rb==='Low'?'Near the low end of its year':'Around its usual level')+' · 10-yr median rank 16',
+   shows:'where today\'s VIX sits within its own last 12 months.',how:'0 = lowest VIX of the year, 100 = highest. Percentile = share of days below today.'});
+  var g1=G.g1,b1=G.g1_band;
+  var t3=tile({label:'Gauge 1 · Price vs recent moves',band:b1,value:g1==null?'—':sg(g1),unit:'vol points',vcol:g1==null?'':g1<2.5?'color:#60A5FA':g1>5.5?'color:#F5B544':'',sub:G.vix==null?'':f(G.vix,1)+' priced vs '+f(G.hv20,1)+' last 20 days',
+   bar:seg(b1,['&lt;2.5 low','2.5–5.5','&gt;5.5 high']),mean:g1==null?'':g1<0?'The last month moved more than options now price · usual right after a spike':g1<2.5?'Options price little more than recent moves':g1<=5.5?'A normal cushion over recent moves':'Options price far more than recent moves',
+   shows:'option prices against what the market just did. Looks backward.',how:'VIX minus SPY\'s realized volatility over the last 20 trading days. Normal is about +4.'});
+  var b2=G.g2_band,pc=G.g2_pctl;
+  var lean=pc==null?'':pc<20?'Cheap':pc<40?'Leaning cheap':pc<=60?'Fairly priced':pc<=80?'Leaning rich':'Rich';
+  var bar2=pc==null?'':'<div style="display:flex;flex-direction:column;gap:4px"><div style="position:relative;height:6px;display:flex;gap:3px"><div style="flex:2 1 0;border-radius:3px;background:#1E3A5F"></div><div style="flex:6 1 0;border-radius:3px;background:#262D36"></div><div style="flex:2 1 0;border-radius:3px;background:#4A3510"></div><div style="position:absolute;left:'+Math.max(1,Math.min(99,pc))+'%;top:-4px;width:4px;height:14px;margin-left:-2px;border-radius:2px;background:#F5A524"></div></div><div class="num" style="display:flex;justify-content:space-between;font-size:10px;color:#9AA4AF"><span>1 cheap</span><span>fair</span><span>rich 10</span></div></div>';
+  var t4=tile({label:'Gauge 2 · Option price gauge',band:b2,hl:true,value:G.g2_score==null?'—':f(G.g2_score,1),unit:'/10',vcol:pc==null?'':pc>60?'color:#F5B544':pc<40?'color:#60A5FA':'',sub:G.vix==null?'':f(G.vix,1)+' priced vs '+f(G.forecast,1)+' expected',
+   bar:bar2,mean:pc==null?'':lean+' · above '+pc+'% of the last 10 years',
+   shows:'whether options are expensive for the movement expected next month. Looks forward: the answer to “overpriced?”.',how:'VIX minus a forecast of next-month realized volatility (built from the last day, week and month of moves plus VIX), ranked 1–10 against 10 years.'});
+  $('rtiles').innerHTML=t1+t2+t3+t4;
  }
  function renderWatch(o){
   var pre=o.session==='pre';
