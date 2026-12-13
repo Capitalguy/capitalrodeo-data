@@ -213,7 +213,7 @@ footer{border-top:1px solid var(--line);padding-top:20px;display:flex;flex-direc
   var s='<svg viewBox="0 0 600 210" style="width:100%;height:auto" role="img" aria-label="SPY implied versus realized volatility, 12 months">';
   [lo,(lo+hi)/2,hi].forEach(function(g){s+='<line x1="40" y1="'+Y(g).toFixed(1)+'" x2="595" y2="'+Y(g).toFixed(1)+'" stroke="#262D36" stroke-dasharray="3 4"/><text x="2" y="'+(Y(g)+4).toFixed(1)+'" font-family="JetBrains Mono,monospace" font-size="11" fill="#9AA4AF">'+Math.round(g)+'%</text>'});
   s+=line('iv','#F5A524')+line('hv','#60A5FA');
-  [0,Math.floor((P.length-1)/2),P.length-1].forEach(function(i){var d=new Date(P[i].d+'T12:00:00');s+='<text x="'+X(i)+'" y="207" font-family="Inter,sans-serif" font-size="11" fill="#9AA4AF" text-anchor="'+(i===0?'start':i===P.length-1?'end':'middle')+'">'+d.toLocaleDateString('en-US',{month:'short',year:'2-digit'})+'</text>'});
+  [0,Math.floor((P.length-1)/2),P.length-1].forEach(function(i){var d=new Date(P[i].d+'T12:00:00');s+='<text x="'+X(i)+'" y="207" font-family="Inter,sans-serif" font-size="11" fill="#9AA4AF" text-anchor="'+(i===0?'start':i===P.length-1?'end':'middle')+'">'+d.toLocaleDateString('en-US',{month:'short'})+" '"+String(d.getFullYear()).slice(2)+'</text>'});
   $('ivhv').innerHTML=s+'</svg>';
   var a=o.ivhv_above_pct;$('ivhvtxt').textContent=a==null?'':'Implied above realized on '+a+'% of weeks in the last year. The gap closes or flips in sell-offs, when premium sellers get paid less than the risk.';
  }
@@ -221,7 +221,7 @@ footer{border-top:1px solid var(--line);padding-top:20px;display:flex;flex-direc
   var spy=(o.watch||[])[0]||{},m=spy.moves;
   $('emcap').textContent='±1σ from '+(spy.tag==='est.'?'est. ':'')+'IV '+f(spy.iv)+'% · SPY '+f(spy.price,2);
   $('em').innerHTML=!m?'<p class="txt">No data.</p>':[['Day','d'],['Week','w'],['Month','m']].map(function(x){var v=m[x[1]];
-   return '<div class="tile" style="padding:14px"><div class="k">'+x[0]+'</div><div class="num" style="font-size:22px;font-weight:600">±$'+f(v[0],2)+'</div><div class="num k">±'+f(v[1],2)+'%</div></div>'}).join('');
+   return '<div class="tile" style="padding:14px"><div class="k">'+x[0]+'</div><div class="num" style="font-size:19px;font-weight:600;white-space:nowrap">±$'+f(v[0],2)+'</div><div class="num k">±'+f(v[1],2)+'%</div></div>'}).join('');
   var M=o.market||{};$('skew').textContent=f(M.skew,1);$('vvix').textContent=f(M.vvix,1);$('sk25').textContent=M.spy_skew25==null?'—':sg(M.spy_skew25);
  }
  function renderEvents(o){
