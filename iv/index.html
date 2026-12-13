@@ -115,13 +115,13 @@ footer{border-top:1px solid var(--line);padding-top:20px;display:flex;flex-direc
  </section>
  <section class="panel">
   <h2 class="h2">Event watch</h2>
-  <div class="cap">High-impact releases · SPY straddle to the next expiry</div>
+  <div id="evcap" class="cap">High-impact releases · SPY 1σ move priced for that day</div>
   <div id="events" style="display:flex;flex-direction:column;gap:12px"></div>
  </section>
 </div>
 
 <section style="display:flex;flex-direction:column;gap:12px">
- <div class="hrow"><h2 class="h2" style="font-size:24px">Earnings IV radar</h2><div class="cap">Implied move = ATM straddle on the first expiry after the report</div></div>
+ <div class="hrow"><h2 class="h2" style="font-size:24px">Earnings IV radar</h2><div class="cap">Implied move = expected size of the earnings-day move, from front IV minus pre-earnings IV · compare with the average past move</div></div>
  <div class="tw"><table class="t">
   <thead><tr><th style="width:14%">Ticker</th><th style="width:22%">Earnings</th><th class="r" style="width:14%">Front IV</th><th class="r" style="width:14%">Back IV</th><th class="r" style="width:16%">Implied move</th><th class="r" style="width:20%">Avg past move (8q)</th></tr></thead>
   <tbody id="earn"></tbody>
@@ -225,7 +225,8 @@ footer{border-top:1px solid var(--line);padding-top:20px;display:flex;flex-direc
   var M=o.market||{};$('skew').textContent=f(M.skew,1);$('vvix').textContent=f(M.vvix,1);$('sk25').textContent=M.spy_skew25==null?'—':sg(M.spy_skew25);
  }
  function renderEvents(o){
-  var E=o.events||[];
+  var E=o.events||[],spy=(o.watch||[])[0]||{},nd=spy.iv!=null?spy.iv/Math.sqrt(252):null;
+  $('evcap').textContent='High-impact releases · SPY 1σ move priced for that day'+(nd?' (normal day ±'+f(nd,2)+'%)':'');
   $('events').innerHTML=!E.length?'<p class="txt">No high-impact releases in the calendar this week.</p>':E.slice(0,4).map(function(e){
    return '<div class="li"><div style="display:flex;flex-direction:column;min-width:0"><span style="font-weight:600">'+esc(e.event)+'</span><span class="num k">'+esc(e.label)+' · '+esc(e.time)+' CT</span></div><span class="num" style="font-size:13px;color:#C3CBD4;white-space:nowrap">'+(e.move==null?'—':'±'+f(e.move,2)+'%')+'</span></div>'}).join('');
  }
