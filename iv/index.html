@@ -145,7 +145,7 @@ footer{border-top:1px solid var(--line);padding-top:20px;display:flex;flex-direc
 </section>
 
 <footer>
- <div><span style="color:var(--soft);font-weight:600">How to read it:</span> ATM IV = 30-day at-the-money implied volatility from each ETF's option chain. IV Rank and Percentile use the matching Cboe volatility index over 1 year (VIX, VXN, VXTLT, GVZ); IWM and XLF build their own history from daily closing snapshots. Signal: Sell premium = IV at least 2 points above realized with IV Rank 30+; Buy premium = IV at or below realized with a low rank; Caution = curve inverted.</div>
+ <div><span style="color:var(--soft);font-weight:600">How to read it:</span> ATM IV = 30-day at-the-money implied volatility from each ETF's option chain. IV Rank and Percentile use the matching Cboe volatility index over 1 year (VIX, VXN, VXTLT, GVZ); IWM and XLF build their own history from daily closing snapshots. Signal: Sell premium = IV at least 2 points above realized with IV Rank 30+; Buy premium = IV at or below realized with IV Rank 20 or lower; Caution = curve inverted (VIX above VIX3M, or the ticker's 30-day IV more than 5% above its 90-day). IWM and XLF show Neutral until 60 days of their own history are logged.</div>
  <div><span style="color:var(--soft);font-weight:600">Data:</span> Yahoo Finance (option chains and indexes, about 15 min delayed), Cboe volatility indexes. Updates every 15 minutes, 3:00 AM–4:00 PM CT on market days. Educational tool, not investment advice. Options involve risk and are not suitable for every investor.</div>
  <div class="num">live.capitalrodeo.com/iv/</div>
 </footer>
