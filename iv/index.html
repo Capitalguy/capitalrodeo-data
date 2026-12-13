@@ -36,7 +36,7 @@ h1{margin:6px 0;font-size:44px;line-height:1.1}
 .t thead th{color:var(--mut);font-weight:500;font-size:12px;text-transform:uppercase;letter-spacing:.04em;background:var(--deep)}
 .t tbody tr:last-child th,.t tbody tr:last-child td{border-bottom:none}
 .r{text-align:right!important}
-.tag{display:block;font-size:11px}
+.tag{display:block;font-size:11px;white-space:nowrap}
 .chip{padding:4px 10px;border-radius:999px;font-size:12px;font-weight:600;white-space:nowrap}
 .c-sell{background:#3A2A0E;color:#F5B544}.c-buy{background:#0F2540;color:#7DB8FB}.c-neu{background:#262D36;color:var(--soft)}.c-cau{background:#3a1f1a;color:#FFB59A}
 .li{display:flex;justify-content:space-between;align-items:center;gap:12px;padding-bottom:12px;border-bottom:1px solid var(--line)}
@@ -86,7 +86,7 @@ footer{border-top:1px solid var(--line);padding-top:20px;display:flex;flex-direc
 <section style="display:flex;flex-direction:column;gap:12px">
  <div class="hrow"><h2 class="h2" style="font-size:24px">Watchlist IV status</h2><div id="wcap" class="cap">30-day ATM IV vs 20-day realized · signal = IV Rank + IV−HV + curve</div></div>
  <div class="tw"><table class="t">
-  <thead><tr><th style="width:15%">Ticker</th><th class="r" style="width:9%">ATM IV</th><th class="r" style="width:9%">HV 20d</th><th class="r" style="width:9%">IV − HV</th><th class="r" style="width:10%">IV Rank</th><th class="r" style="width:9%">IV Pctl</th><th style="width:11%">Curve</th><th class="r" style="width:12%">1σ week move</th><th style="width:16%">Signal</th></tr></thead>
+  <thead><tr><th style="width:15%">Ticker</th><th class="r" style="width:9%">ATM IV</th><th class="r" style="width:9%">HV 20d</th><th class="r" style="width:9%">Gauge 1</th><th class="r" style="width:10%">IV Rank</th><th class="r" style="width:9%">Gauge 2</th><th style="width:11%">Curve</th><th class="r" style="width:12%">1σ week move</th><th style="width:16%">Signal</th></tr></thead>
   <tbody id="watch"></tbody>
  </table></div>
 </section>
@@ -152,7 +152,7 @@ footer{border-top:1px solid var(--line);padding-top:20px;display:flex;flex-direc
 </section>
 
 <footer>
- <div><span style="color:var(--soft);font-weight:600">How to read it:</span> ATM IV = 30-day at-the-money implied volatility from each ETF's option chain. IV Rank and Percentile use the matching Cboe volatility index over 1 year (VIX, VXN, VXTLT, GVZ); IWM and XLF build their own history from daily closing snapshots. Signal: Sell premium = IV at least 2 points above realized with IV Rank 30+; Buy premium = IV at or below realized with IV Rank 20 or lower; Caution = curve inverted (VIX above VIX3M, or the ticker's 30-day IV more than 5% above its 90-day). IWM and XLF show Neutral until 60 days of their own history are logged.</div>
+ <div><span style="color:var(--soft);font-weight:600">How to read it:</span> ATM IV = 30-day at-the-money implied volatility from each ETF's option chain. Gauge 1 = the ETF's volatility index (VIX, VXN, VXTLT, GVZ) minus its 20-day realized volatility, banded by its own 10-year thirds; IWM and XLF use ATM IV. Gauge 2 = the volatility index minus a forecast of next-month realized volatility, ranked 1–10 against 10 years (not available for IWM and XLF). IV Rank bands: below 15 low, above 33 high. Signal follows gauge 2: Rich (top 20%) = Sell premium, Cheap (bottom 20%) = Buy premium, otherwise Neutral; Caution = curve inverted (VIX above VIX3M, or the ticker's 30-day IV more than 5% above its 90-day).</div>
  <div>Updates every 15 minutes, 3:00 AM–4:00 PM CT on market days. Educational only, not investment advice. Options and trading involve risk. Market data: Yahoo Finance and Cboe, may be delayed up to 15 minutes.</div>
 </footer>
 
@@ -168,6 +168,7 @@ footer{border-top:1px solid var(--line);padding-top:20px;display:flex;flex-direc
   if(m>=180&&m<510)return 'pre';if(m>=510&&m<915)return 'open';if(m>=915&&m<960)return 'curb';if(m>=960&&m<1155)return 'gap';return 'overnight'}
  function chipCls(s){return s==='Sell premium'?'c-sell':s==='Buy premium'?'c-buy':s==='Caution'?'c-cau':'c-neu'}
  function tagHtml(t){if(!t||t==='live')return '';var c=t==='est.'?'#F5C66B':'#C3CBD4';return '<span class="tag" style="color:'+c+'">'+esc(t)+'</span>'}
+ function bandCol(b){return b==='Low'||b==='Cheap'?'color:#60A5FA':b==='High'||b==='Rich'?'color:#F5B544':''}
  function spreadCol(x){return x==null?'':x>=2?'color:#F59E0B':x<=0?'color:#60A5FA':''}
 
  function renderHead(o){
@@ -195,26 +196,29 @@ footer{border-top:1px solid var(--line);padding-top:20px;display:flex;flex-direc
   var t2=tile({label:'VIX Rank (1y)',band:rb,value:M.vix_rank==null?'—':M.vix_rank,sub:M.vix_pctl==null?'':'Percentile '+M.vix_pctl,
    bar:seg(rb,['&lt;15 low','15–33','&gt;33 high']),mean:(rb==='High'?'Above its usual level':rb==='Low'?'Near the low end of its year':'Around its usual level')+' · 10-yr median rank 16',
    shows:'where today\'s VIX sits within its own last 12 months.',how:'0 = lowest VIX of the year, 100 = highest. Percentile = share of days below today.'});
-  var g1=G.g1,b1=G.g1_band;
-  var t3=tile({label:'Gauge 1 · Price vs recent moves',band:b1,value:g1==null?'—':sg(g1),unit:'vol points',vcol:g1==null?'':g1<2.5?'color:#60A5FA':g1>5.5?'color:#F5B544':'',sub:G.vix==null?'':f(G.vix,1)+' priced vs '+f(G.hv20,1)+' last 20 days',
-   bar:seg(b1,['&lt;2.5 low','2.5–5.5','&gt;5.5 high']),mean:g1==null?'':g1<0?'The last month moved more than options now price · usual right after a spike':g1<2.5?'Options price little more than recent moves':g1<=5.5?'A normal cushion over recent moves':'Options price far more than recent moves',
+  var g1=G.g1,b1=G.g1_band,c1=G.g1_cuts||[2.5,5.5];
+  var t3=tile({label:'Gauge 1 · Price vs recent moves',band:b1,value:g1==null?'—':sg(g1),unit:'vol points',vcol:bandCol(b1),sub:G.vix==null?'':f(G.vix,1)+' priced vs '+f(G.hv20,1)+' last 20 days',
+   bar:seg(b1,['&lt;'+f(c1[0],1)+' low',f(c1[0],1)+'–'+f(c1[1],1),'&gt;'+f(c1[1],1)+' high']),mean:g1==null?'':g1<0?'The last month moved more than options now price · usual right after a spike':g1<c1[0]?'Options price little more than recent moves':g1<=c1[1]?'A normal cushion over recent moves':'Options price far more than recent moves',
    shows:'option prices against what the market just did. Looks backward.',how:'VIX minus SPY\'s realized volatility over the last 20 trading days. Normal is about +4.'});
   var b2=G.g2_band,pc=G.g2_pctl;
   var lean=pc==null?'':pc<20?'Cheap':pc<40?'Leaning cheap':pc<=60?'Fairly priced':pc<=80?'Leaning rich':'Rich';
   var bar2=pc==null?'':'<div style="display:flex;flex-direction:column;gap:4px"><div style="position:relative;height:6px;display:flex;gap:3px"><div style="flex:2 1 0;border-radius:3px;background:#1E3A5F"></div><div style="flex:6 1 0;border-radius:3px;background:#262D36"></div><div style="flex:2 1 0;border-radius:3px;background:#4A3510"></div><div style="position:absolute;left:'+Math.max(1,Math.min(99,pc))+'%;top:-4px;width:4px;height:14px;margin-left:-2px;border-radius:2px;background:#F5A524"></div></div><div class="num" style="display:flex;justify-content:space-between;font-size:10px;color:#9AA4AF"><span>1 cheap</span><span>fair</span><span>rich 10</span></div></div>';
-  var t4=tile({label:'Gauge 2 · Option price gauge',band:b2,hl:true,value:G.g2_score==null?'—':f(G.g2_score,1),unit:'/10',vcol:pc==null?'':pc>60?'color:#F5B544':pc<40?'color:#60A5FA':'',sub:G.vix==null?'':f(G.vix,1)+' priced vs '+f(G.forecast,1)+' expected',
+  var t4=tile({label:'Gauge 2 · Option price gauge',band:b2,hl:true,value:G.g2_score==null?'—':f(G.g2_score,1),unit:'/10',vcol:bandCol(b2),sub:G.vix==null?'':f(G.vix,1)+' priced vs '+f(G.forecast,1)+' expected',
    bar:bar2,mean:pc==null?'':lean+' · above '+pc+'% of the last 10 years',
    shows:'whether options are expensive for the movement expected next month. Looks forward: the answer to “overpriced?”.',how:'VIX minus a forecast of next-month realized volatility (built from the last day, week and month of moves plus VIX), ranked 1–10 against 10 years.'});
   $('rtiles').innerHTML=t1+t2+t3+t4;
  }
  function renderWatch(o){
   var pre=o.session==='pre';
-  $('wcap').innerHTML=pre?'Premarket: <span style="color:#F5C66B">est.</span> = prior-close IV scaled by overnight VIX · <span style="color:#C3CBD4">close</span> = prior close, not scaled':'30-day ATM IV vs 20-day realized · signal = IV Rank + IV−HV + curve';
+  $('wcap').innerHTML=(pre?'Premarket: <span style="color:#F5C66B">est.</span> = prior-close IV scaled by overnight VIX · <span style="color:#C3CBD4">close</span> = prior close · ':'')+'Gauge 1 = price vs recent moves · Gauge 2 = option price gauge (1–10) · signal follows gauge 2';
   $('watch').innerHTML=(o.watch||[]).map(function(t){
-   var rs=t.rank_src||'';var rk=t.rank==null?'<span class="k">'+esc(rs.indexOf('building')===0?rs.replace('building history','building'):'—')+'</span>':esc(t.rank)+'<span class="tag k">'+esc(rs)+'</span>';
+   var g=t.g||{},rs=t.rank_src||'';
+   var rk=t.rank==null?'<span class="k">'+esc(rs.indexOf('building')===0?rs.replace('building history','building'):'—')+'</span>':'<span style="'+bandCol(t.rank_band)+'">'+esc(t.rank)+'</span><span class="tag k">'+(t.pctl!=null?'pctl '+esc(t.pctl):'')+'</span>';
+   var g1=g.g1==null?'—':'<span style="'+bandCol(g.g1_band)+'">'+sg(g.g1)+'</span><span class="tag k">'+esc(g.g1_band||'')+(g.basis==='ATM IV'?' · ATM IV':'')+'</span>';
+   var g2=g.g2_score==null?'<span class="k">n/a</span><span class="tag k">no IV index</span>':'<span style="'+bandCol(g.g2_band)+'">'+f(g.g2_score,1)+'</span><span class="tag k">'+esc(g.g2_band)+' · '+esc(g.g2_pctl)+'%</span>';
    return '<tr><th scope="row"><div style="display:flex;flex-direction:column"><span style="font-weight:600">'+esc(t.sym)+'</span><span class="k" style="font-weight:400">'+esc(t.name)+' · '+esc(t.src)+'</span></div></th>'+
    '<td class="num r">'+(t.iv==null?'—':f(t.iv)+'%')+tagHtml(t.tag)+'</td><td class="num r">'+(t.hv==null?'—':f(t.hv)+'%')+'</td>'+
-   '<td class="num r" style="'+spreadCol(t.spread)+'">'+sg(t.spread)+'</td><td class="num r">'+rk+'</td><td class="num r">'+(t.pctl==null?'—':esc(t.pctl))+'</td>'+
+   '<td class="num r">'+g1+'</td><td class="num r">'+rk+'</td><td class="num r">'+g2+'</td>'+
    '<td>'+esc(t.curve||'—')+'</td><td class="num r">'+(t.week==null?'—':'±$'+f(t.week,2))+'</td>'+
    '<td><span class="chip '+chipCls(t.signal)+'">'+esc(t.signal)+'</span></td></tr>'}).join('');
  }
@@ -243,7 +247,7 @@ footer{border-top:1px solid var(--line);padding-top:20px;display:flex;flex-direc
   s+=line('iv','#F5A524')+line('hv','#60A5FA');
   [0,Math.floor((P.length-1)/2),P.length-1].forEach(function(i){var d=new Date(P[i].d+'T12:00:00');s+='<text x="'+X(i)+'" y="207" font-family="Inter,sans-serif" font-size="11" fill="#9AA4AF" text-anchor="'+(i===0?'start':i===P.length-1?'end':'middle')+'">'+d.toLocaleDateString('en-US',{month:'short'})+" '"+String(d.getFullYear()).slice(2)+'</text>'});
   $('ivhv').innerHTML=s+'</svg>';
-  var a=o.ivhv_above_pct;$('ivhvtxt').textContent=a==null?'':'Implied above realized on '+a+'% of weeks in the last year. The gap closes or flips in sell-offs, when premium sellers get paid less than the risk.';
+  var a=o.ivhv_above_pct;$('ivhvtxt').textContent=a==null?'':'The gap between the two lines is gauge 1. Implied was above realized on '+a+'% of weeks in the last year; the gap closes or flips in sell-offs.';
  }
  function renderEM(o){
   var spy=(o.watch||[])[0]||{},m=spy.moves;
