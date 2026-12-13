@@ -1,0 +1,276 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Implied Volatility Barometer · CapitalRodeo</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<style>
+html,body{margin:0;background:#0E1116}
+.iv{--bg:#0E1116;--panel:#161B22;--deep:#11161C;--line:#262D36;--fg:#E6EDF3;--soft:#C3CBD4;--mut:#9AA4AF;--gold:#F5A524;--warm:#F59E0B;--cool:#60A5FA;
+ width:1280px;background:var(--bg);color:var(--fg);font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;padding:32px;box-sizing:border-box;display:flex;flex-direction:column;gap:28px;line-height:1.35}
+.iv *{box-sizing:border-box}
+.dsp{font-family:"Space Grotesk",Inter,sans-serif}
+.num{font-family:"JetBrains Mono",ui-monospace,monospace}
+.top{display:flex;justify-content:space-between;align-items:flex-end;gap:16px}
+.brand{font-size:13px;color:var(--gold);font-weight:600;letter-spacing:.08em;text-transform:uppercase}
+h1{margin:6px 0;font-size:44px;line-height:1.1}
+.sub{margin:0;color:var(--mut);font-size:16px;max-width:720px}
+.pill{padding:6px 12px;border-radius:999px;font-size:13px;font-weight:600;background:#262D36;color:var(--soft)}
+.pill.open{background:#1F2A1E;color:#9BE29B}.pill.pre{background:#0F2540;color:#7DB8FB}.pill.closed{background:#262D36;color:var(--soft)}
+.panel{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:24px;display:flex;flex-direction:column;gap:14px}
+.h2{margin:0;font-family:"Space Grotesk",Inter,sans-serif;font-size:22px}
+.hrow{display:flex;justify-content:space-between;align-items:baseline;gap:8px;flex-wrap:wrap}
+.cap{font-size:13px;color:var(--mut)}
+.txt{margin:0;color:var(--soft);font-size:14px;line-height:1.5}
+.tile{background:var(--bg);border-radius:10px;padding:16px;display:flex;flex-direction:column;gap:4px}
+.k{font-size:12px;color:var(--mut)}
+.g3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.g4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.three{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.tw{background:var(--panel);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.t{width:100%;border-collapse:separate;border-spacing:0;font-size:14px}
+.t th,.t td{border-bottom:1px solid var(--line);padding:12px 14px;text-align:left;vertical-align:middle}
+.t thead th{color:var(--mut);font-weight:500;font-size:12px;text-transform:uppercase;letter-spacing:.04em;background:var(--deep)}
+.t tbody tr:last-child th,.t tbody tr:last-child td{border-bottom:none}
+.r{text-align:right!important}
+.tag{display:block;font-size:11px}
+.chip{padding:4px 10px;border-radius:999px;font-size:12px;font-weight:600;white-space:nowrap}
+.c-sell{background:#3A2A0E;color:#F5B544}.c-buy{background:#0F2540;color:#7DB8FB}.c-neu{background:#262D36;color:var(--soft)}.c-cau{background:#3a1f1a;color:#FFB59A}
+.li{display:flex;justify-content:space-between;align-items:center;gap:12px;padding-bottom:12px;border-bottom:1px solid var(--line)}
+.li:last-child{border-bottom:none;padding-bottom:0}
+.seg{border-radius:8px;padding:10px 12px;display:flex;flex-direction:column;gap:2px}
+.bar{height:4px;border-radius:2px;background:var(--line)}.bar i{display:block;height:4px;border-radius:2px;background:var(--gold)}
+.err{background:#3a1f1a;color:#FFB59A;padding:10px 14px;border-radius:8px;font-size:13px}
+footer{border-top:1px solid var(--line);padding-top:20px;display:flex;flex-direction:column;gap:8px;font-size:13px;color:var(--mut);line-height:1.6}
+</style>
+</head>
+<body>
+<div id="fit"><div id="iv" class="iv">
+
+<header class="top">
+ <div style="display:flex;flex-direction:column;gap:6px">
+  <div class="brand">CapitalRodeo · Barometers</div>
+  <h1 class="dsp">Implied Volatility Barometer</h1>
+  <p class="sub">Is option premium cheap or expensive right now? IV status, the volatility premium, term structure and expected moves for the core watchlist.</p>
+ </div>
+ <div style="display:flex;flex-direction:column;align-items:flex-end;gap:8px">
+  <span id="pill" class="pill">Loading…</span>
+  <div id="asof" class="num cap"></div>
+ </div>
+</header>
+<div id="err" class="err" hidden></div>
+
+<section class="panel" style="flex-direction:row;gap:24px;align-items:center">
+ <div style="flex:1 1 0;display:flex;flex-direction:column;gap:8px">
+  <div class="k" style="font-size:13px;text-transform:uppercase;letter-spacing:.06em">Today's volatility regime</div>
+  <div id="rhead" class="dsp" style="font-size:32px;font-weight:700">—</div>
+  <p id="rtext" class="txt" style="font-size:15px"></p>
+ </div>
+ <div class="g3" style="flex:1 1 0">
+  <div class="tile"><div id="vixk" class="k">VIX</div><div id="vix" class="num" style="font-size:28px;font-weight:600">—</div><div id="vixc" class="num k"></div></div>
+  <div class="tile"><div class="k">VIX IV Rank (1y)</div><div id="vrank" class="num" style="font-size:28px;font-weight:600">—</div><div id="vpct" class="k"></div></div>
+  <div class="tile"><div id="spk" class="k">IV − HV (SPY)</div><div id="spread" class="num" style="font-size:28px;font-weight:600">—</div><div class="k">vol points</div></div>
+ </div>
+</section>
+
+<section style="display:flex;flex-direction:column;gap:12px">
+ <div class="hrow"><h2 class="h2" style="font-size:24px">Watchlist IV status</h2><div id="wcap" class="cap">30-day ATM IV vs 20-day realized · signal = IV Rank + IV−HV + curve</div></div>
+ <div class="tw"><table class="t">
+  <thead><tr><th style="width:15%">Ticker</th><th class="r" style="width:9%">ATM IV</th><th class="r" style="width:9%">HV 20d</th><th class="r" style="width:9%">IV − HV</th><th class="r" style="width:10%">IV Rank</th><th class="r" style="width:9%">IV Pctl</th><th style="width:11%">Curve</th><th class="r" style="width:12%">1σ week move</th><th style="width:16%">Signal</th></tr></thead>
+  <tbody id="watch"></tbody>
+ </table></div>
+</section>
+
+<div class="two">
+ <section class="panel">
+  <div class="hrow"><h2 class="h2">S&amp;P 500 term structure</h2><span id="curvechip" class="chip c-neu">—</span></div>
+  <div id="term"></div>
+  <p id="termtxt" class="txt"></p>
+ </section>
+ <section class="panel">
+  <div class="hrow"><h2 class="h2">SPY: implied vs realized, 12 months</h2>
+   <div style="display:flex;gap:14px;font-size:13px;color:var(--soft)"><span style="display:flex;align-items:center;gap:6px"><span style="width:14px;height:3px;background:#F5A524"></span>Implied (VIX)</span><span style="display:flex;align-items:center;gap:6px"><span style="width:14px;height:3px;background:#60A5FA"></span>Realized 20d</span></div></div>
+  <div id="ivhv"></div>
+  <p id="ivhvtxt" class="txt"></p>
+ </section>
+</div>
+
+<div class="three">
+ <section class="panel">
+  <h2 class="h2">SPY expected move</h2>
+  <div id="emcap" class="cap"></div>
+  <div class="g3" id="em" style="gap:10px"></div>
+  <p class="txt">Roughly 2 in 3 closes land inside this band. Stops set inside the daily band mostly catch noise.</p>
+ </section>
+ <section class="panel">
+  <h2 class="h2">Skew &amp; tail risk</h2>
+  <div style="display:flex;flex-direction:column;gap:12px">
+   <div class="li"><div style="display:flex;flex-direction:column"><span style="font-weight:600">SKEW index</span><span class="k">Above 145 = crash hedging bid</span></div><span id="skew" class="num" style="font-size:20px;font-weight:600">—</span></div>
+   <div class="li"><div style="display:flex;flex-direction:column"><span style="font-weight:600">SPY 25Δ put − call IV</span><span class="k">Price of downside protection</span></div><span id="sk25" class="num" style="font-size:20px;font-weight:600">—</span></div>
+   <div class="li"><div style="display:flex;flex-direction:column"><span style="font-weight:600">VVIX</span><span class="k">Volatility of the VIX</span></div><span id="vvix" class="num" style="font-size:20px;font-weight:600">—</span></div>
+  </div>
+ </section>
+ <section class="panel">
+  <h2 class="h2">Event watch</h2>
+  <div class="cap">High-impact releases · SPY straddle to the next expiry</div>
+  <div id="events" style="display:flex;flex-direction:column;gap:12px"></div>
+ </section>
+</div>
+
+<section style="display:flex;flex-direction:column;gap:12px">
+ <div class="hrow"><h2 class="h2" style="font-size:24px">Earnings IV radar</h2><div class="cap">Implied move = ATM straddle on the first expiry after the report</div></div>
+ <div class="tw"><table class="t">
+  <thead><tr><th style="width:14%">Ticker</th><th style="width:22%">Earnings</th><th class="r" style="width:14%">Front IV</th><th class="r" style="width:14%">Back IV</th><th class="r" style="width:16%">Implied move</th><th class="r" style="width:20%">Avg past move (8q)</th></tr></thead>
+  <tbody id="earn"></tbody>
+ </table></div>
+</section>
+
+<section class="panel" style="gap:18px">
+ <div class="hrow"><h2 class="h2" style="font-size:24px">Premarket &amp; after-hours monitor</h2><div class="cap">What is live right now · Central Time (Austria/Switzerland +7 h)</div></div>
+ <div id="tl" style="display:flex;gap:6px"></div>
+ <div class="g4" id="pm"></div>
+ <p class="txt">Before the open, SPY, QQQ and IWM IVs are scaled by the overnight VIX move and marked <span style="color:#F5C66B">est.</span> TLT, GLD and XLF move less with the S&amp;P 500, so they stay at the prior close. After 4:00 PM CT nothing trades until the overnight session; the page holds the closing snapshot.</p>
+</section>
+
+<section style="display:flex;flex-direction:column;gap:12px">
+ <div class="hrow"><h2 class="h2" style="font-size:24px">Expected moves</h2><div class="cap">±1σ = price × IV × √(trading days/252) · about 2 in 3 closes land inside</div></div>
+ <div class="tw"><table class="t">
+  <thead><tr><th style="width:14%">Ticker</th><th class="r" style="width:11%">Price</th><th class="r" style="width:11%">IV used</th><th class="r" style="width:10%">Day $</th><th class="r" style="width:9%">Day %</th><th class="r" style="width:11%">Week $</th><th class="r" style="width:9%">Week %</th><th class="r" style="width:11%">Month $</th><th style="width:14%">Month %</th></tr></thead>
+  <tbody id="moves"></tbody>
+ </table></div>
+ <p class="txt" style="color:var(--mut);font-size:13px">Use the % columns to compare risk across assets; use the $ columns for stops, targets and strike selection. Week = 5 trading days, month = 21.</p>
+</section>
+
+<footer>
+ <div><span style="color:var(--soft);font-weight:600">How to read it:</span> ATM IV = 30-day at-the-money implied volatility from each ETF's option chain. IV Rank and Percentile use the matching Cboe volatility index over 1 year (VIX, VXN, VXTLT, GVZ); IWM and XLF build their own history from daily closing snapshots. Signal: Sell premium = IV at least 2 points above realized with IV Rank 30+; Buy premium = IV at or below realized with a low rank; Caution = curve inverted.</div>
+ <div><span style="color:var(--soft);font-weight:600">Data:</span> Yahoo Finance (option chains and indexes, about 15 min delayed), Cboe volatility indexes. Updates every 15 minutes, 3:00 AM–4:00 PM CT on market days. Educational tool, not investment advice. Options involve risk and are not suitable for every investor.</div>
+ <div class="num">live.capitalrodeo.com/iv/</div>
+</footer>
+
+</div></div>
+<script>
+(function(){
+ function $(i){return document.getElementById(i)}
+ function esc(s){return String(s==null?'':s).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})}
+ function f(x,n){return x==null||isNaN(x)?'—':Number(x).toFixed(n==null?1:n)}
+ function sg(x,n){return x==null||isNaN(x)?'—':(x>=0?'+':'−')+Math.abs(x).toFixed(n==null?1:n)}
+ function ctNow(){var n=new Date(new Date().toLocaleString('en-US',{timeZone:'America/Chicago'}));return {m:n.getHours()*60+n.getMinutes(),d:n.getDay()}}
+ function phase(){var c=ctNow();if(c.d===0||c.d===6)return 'weekend';var m=c.m;
+  if(m>=180&&m<510)return 'pre';if(m>=510&&m<915)return 'open';if(m>=915&&m<960)return 'curb';if(m>=960&&m<1155)return 'gap';return 'overnight'}
+ function chipCls(s){return s==='Sell premium'?'c-sell':s==='Buy premium'?'c-buy':s==='Caution'?'c-cau':'c-neu'}
+ function tagHtml(t){if(!t||t==='live')return '';var c=t==='est.'?'#F5C66B':'#C3CBD4';return '<span class="tag" style="color:'+c+'">'+esc(t)+'</span>'}
+ function spreadCol(x){return x==null?'':x>=2?'color:#F59E0B':x<=0?'color:#60A5FA':''}
+
+ function renderHead(o){
+  var ph=phase(),pl=$('pill'),lab=o.session_label||'';
+  if(o.session==='pre'&&ph==='pre'){pl.className='pill pre';pl.textContent='● '+lab}
+  else if(o.session==='live'&&ph==='open'){pl.className='pill open';pl.textContent='● Market open'}
+  else{pl.className='pill closed';pl.textContent=ph==='weekend'?'Market closed · weekend':(ph==='curb'||ph==='gap'||ph==='overnight'||o.session==='close')?'After hours · showing the close':lab}
+  $('asof').textContent='Updated '+(o.asof_label||'')+' · '+new Date(o.session_date+'T12:00:00').toLocaleDateString('en-US',{weekday:'short',month:'short',day:'numeric'})+' · refreshes every 15 min';
+ }
+ function renderRegime(o){
+  var M=o.market||{},spy=(o.watch||[])[0]||{};
+  $('rhead').textContent=o.regime.head;$('rtext').textContent=o.regime.text;
+  var pre=o.session==='pre';$('vixk').textContent=pre?'VIX overnight · live':'VIX';$('vix').textContent=f(M.vix,2);
+  var ch=M.vix!=null&&M.vix_prev!=null?M.vix-M.vix_prev:null;var c=$('vixc');c.textContent=ch==null?'':sg(ch,2)+(pre?' vs close':' vs prior close');c.style.color=ch==null?'':ch>0?'#F59E0B':'#60A5FA';
+  $('vrank').textContent=M.vix_rank==null?'—':M.vix_rank;$('vpct').textContent=M.vix_pctl==null?'':'Percentile '+M.vix_pctl;
+  $('spk').textContent='IV − HV (SPY)'+(spy.tag==='est.'?' · est.':'');var s=$('spread');s.textContent=sg(spy.spread);s.style.cssText='font-size:28px;font-weight:600;'+spreadCol(spy.spread);
+ }
+ function renderWatch(o){
+  var pre=o.session==='pre';
+  $('wcap').innerHTML=pre?'Premarket: <span style="color:#F5C66B">est.</span> = prior-close IV scaled by overnight VIX · <span style="color:#C3CBD4">close</span> = prior close, not scaled':'30-day ATM IV vs 20-day realized · signal = IV Rank + IV−HV + curve';
+  $('watch').innerHTML=(o.watch||[]).map(function(t){
+   var rs=t.rank_src||'';var rk=t.rank==null?'<span class="k">'+esc(rs.indexOf('building')===0?rs.replace('building history','building'):'—')+'</span>':esc(t.rank)+'<span class="tag k">'+esc(rs)+'</span>';
+   return '<tr><th scope="row"><div style="display:flex;flex-direction:column"><span style="font-weight:600">'+esc(t.sym)+'</span><span class="k" style="font-weight:400">'+esc(t.name)+' · '+esc(t.src)+'</span></div></th>'+
+   '<td class="num r">'+(t.iv==null?'—':f(t.iv)+'%')+tagHtml(t.tag)+'</td><td class="num r">'+(t.hv==null?'—':f(t.hv)+'%')+'</td>'+
+   '<td class="num r" style="'+spreadCol(t.spread)+'">'+sg(t.spread)+'</td><td class="num r">'+rk+'</td><td class="num r">'+(t.pctl==null?'—':esc(t.pctl))+'</td>'+
+   '<td>'+esc(t.curve||'—')+'</td><td class="num r">'+(t.week==null?'—':'±$'+f(t.week,2))+'</td>'+
+   '<td><span class="chip '+chipCls(t.signal)+'">'+esc(t.signal)+'</span></td></tr>'}).join('');
+ }
+ function renderTerm(o){
+  var T=(o.term||[]).filter(function(x){return x.value!=null});var r=(o.market||{}).ratio;
+  var cc=$('curvechip');if(r==null){cc.className='chip c-neu';cc.textContent='—'}else if(r>=1){cc.className='chip c-cau';cc.textContent='Backwardation · stress'}else if(r<0.98){cc.className='chip c-neu';cc.style.cssText='background:#1F2A1E;color:#9BE29B';cc.textContent='Contango · normal'}else{cc.className='chip c-neu';cc.textContent='Flat'}
+  if(!T.length){$('term').innerHTML='<p class="txt">No data.</p>';return}
+  var vals=[];T.forEach(function(x){vals.push(x.value);if(x.prev!=null)vals.push(x.prev)});var lo=Math.min.apply(null,vals)-1,hi=Math.max.apply(null,vals)+1;
+  var X=function(i){return 40+i*(320/Math.max(1,T.length-1))},Y=function(v){return 170-(v-lo)/(hi-lo)*140};
+  var prev=T.filter(function(x){return x.prev!=null}).map(function(x,i){return X(i)+','+Y(x.prev).toFixed(1)}).join(' ');
+  var cur=T.map(function(x,i){return X(i)+','+Y(x.value).toFixed(1)}).join(' ');
+  var s='<svg viewBox="0 0 400 210" style="width:100%;height:auto" role="img" aria-label="VIX term structure"><line x1="20" y1="180" x2="390" y2="180" stroke="#262D36"/>';
+  if(prev)s+='<polyline points="'+prev+'" fill="none" stroke="#4B5563" stroke-width="2" stroke-dasharray="4 4"/>';
+  s+='<polyline points="'+cur+'" fill="none" stroke="#F5A524" stroke-width="3"/>';
+  T.forEach(function(x,i){s+='<circle cx="'+X(i)+'" cy="'+Y(x.value).toFixed(1)+'" r="5" fill="#F5A524"/><text x="'+X(i)+'" y="'+(Y(x.value)-12).toFixed(1)+'" font-family="JetBrains Mono,monospace" font-size="13" fill="#E6EDF3" text-anchor="middle">'+f(x.value,2)+'</text><text x="'+X(i)+'" y="200" font-family="Inter,sans-serif" font-size="12" fill="#9AA4AF" text-anchor="middle">'+esc(x.name)+'</text>'});
+  $('term').innerHTML=s+'</svg>';
+  $('termtxt').innerHTML='VIX / VIX3M = <span class="num">'+f(r,2)+'</span>. Dashed line: prior close. A ratio above 1.0 flips the curve into backwardation: stress, cut size, no naked short premium.';
+ }
+ function renderIvhv(o){
+  var P=o.ivhv||[];if(!P.length){$('ivhv').innerHTML='<p class="txt">No data.</p>';return}
+  var v=[];P.forEach(function(p){if(p.iv!=null)v.push(p.iv);if(p.hv!=null)v.push(p.hv)});var lo=Math.floor(Math.min.apply(null,v)/5)*5,hi=Math.ceil(Math.max.apply(null,v)/5)*5;if(hi===lo)hi=lo+5;
+  var X=function(i){return 40+i*(550/Math.max(1,P.length-1))},Y=function(x){return 190-(x-lo)/(hi-lo)*170};
+  function line(k,c){return '<polyline points="'+P.filter(function(p){return p[k]!=null}).map(function(p,i){return X(P.indexOf(p))+','+Y(p[k]).toFixed(1)}).join(' ')+'" fill="none" stroke="'+c+'" stroke-width="2.5"/>'}
+  var s='<svg viewBox="0 0 600 210" style="width:100%;height:auto" role="img" aria-label="SPY implied versus realized volatility, 12 months">';
+  [lo,(lo+hi)/2,hi].forEach(function(g){s+='<line x1="40" y1="'+Y(g).toFixed(1)+'" x2="595" y2="'+Y(g).toFixed(1)+'" stroke="#262D36" stroke-dasharray="3 4"/><text x="2" y="'+(Y(g)+4).toFixed(1)+'" font-family="JetBrains Mono,monospace" font-size="11" fill="#9AA4AF">'+Math.round(g)+'%</text>'});
+  s+=line('iv','#F5A524')+line('hv','#60A5FA');
+  [0,Math.floor((P.length-1)/2),P.length-1].forEach(function(i){var d=new Date(P[i].d+'T12:00:00');s+='<text x="'+X(i)+'" y="207" font-family="Inter,sans-serif" font-size="11" fill="#9AA4AF" text-anchor="'+(i===0?'start':i===P.length-1?'end':'middle')+'">'+d.toLocaleDateString('en-US',{month:'short',year:'2-digit'})+'</text>'});
+  $('ivhv').innerHTML=s+'</svg>';
+  var a=o.ivhv_above_pct;$('ivhvtxt').textContent=a==null?'':'Implied above realized on '+a+'% of weeks in the last year. The gap closes or flips in sell-offs, when premium sellers get paid less than the risk.';
+ }
+ function renderEM(o){
+  var spy=(o.watch||[])[0]||{},m=spy.moves;
+  $('emcap').textContent='±1σ from '+(spy.tag==='est.'?'est. ':'')+'IV '+f(spy.iv)+'% · SPY '+f(spy.price,2);
+  $('em').innerHTML=!m?'<p class="txt">No data.</p>':[['Day','d'],['Week','w'],['Month','m']].map(function(x){var v=m[x[1]];
+   return '<div class="tile" style="padding:14px"><div class="k">'+x[0]+'</div><div class="num" style="font-size:22px;font-weight:600">±$'+f(v[0],2)+'</div><div class="num k">±'+f(v[1],2)+'%</div></div>'}).join('');
+  var M=o.market||{};$('skew').textContent=f(M.skew,1);$('vvix').textContent=f(M.vvix,1);$('sk25').textContent=M.spy_skew25==null?'—':sg(M.spy_skew25);
+ }
+ function renderEvents(o){
+  var E=o.events||[];
+  $('events').innerHTML=!E.length?'<p class="txt">No high-impact releases in the calendar this week.</p>':E.slice(0,4).map(function(e){
+   return '<div class="li"><div style="display:flex;flex-direction:column;min-width:0"><span style="font-weight:600">'+esc(e.event)+'</span><span class="num k">'+esc(e.label)+' · '+esc(e.time)+' CT</span></div><span class="num" style="font-size:13px;color:#C3CBD4;white-space:nowrap">'+(e.move==null?'—':'±'+f(e.move,2)+'%')+'</span></div>'}).join('');
+ }
+ function renderEarn(o){
+  var E=o.earnings||[];
+  $('earn').innerHTML=!E.length?'<tr><td colspan="6" class="k">No earnings data.</td></tr>':E.map(function(e){
+   var d=new Date(e.date+'T12:00:00');var inw=e.days>=0&&e.days<=45;
+   var rich=e.move!=null&&e.avg_move!=null?(e.move>e.avg_move*1.15?'color:#F59E0B':e.move<e.avg_move*0.85?'color:#60A5FA':''):'';
+   return '<tr><th scope="row" style="font-weight:600">'+esc(e.sym)+'</th><td class="num">'+d.toLocaleDateString('en-US',{weekday:'short',month:'short',day:'numeric'})+'<span class="tag k">'+esc(e.time)+(inw?'':' · beyond 45 days')+'</span></td>'+
+   '<td class="num r">'+(e.front_iv==null?'—':f(e.front_iv)+'%')+'</td><td class="num r">'+(e.back_iv==null?'—':f(e.back_iv)+'%')+'</td>'+
+   '<td class="num r" style="'+rich+'">'+(e.move==null?'—':'±'+f(e.move,2)+'%')+'</td><td class="num r">'+(e.avg_move==null?'—':'±'+f(e.avg_move,2)+'%')+'</td></tr>'}).join('');
+ }
+ function renderPM(o){
+  var ph=phase(),segs=[['overnight','Overnight','7:15 PM – 3:00 AM','VIX live','#0F2540','#7DB8FB',7],['pre','Premarket','3:00 – 8:30 AM','VIX live · ETF IV est.','#0F2540','#7DB8FB',5],['open','Regular','8:30 AM – 3:15 PM','All IV live','#1F2A1E','#9BE29B',7],['curb','Curb','3:15 – 4:00 PM','VIX only','#2A2312','#F5C66B',2],['gap','Gap','4:00 – 7:15 PM','Frozen at close','#1C2128','#C3CBD4',3]];
+  $('tl').innerHTML=segs.map(function(s){var now=s[0]===ph;return '<div class="seg" style="flex:'+s[6]+' 1 0;background:'+s[4]+(now?';box-shadow:inset 0 0 0 2px '+s[5]:'')+'"><span style="font-size:13px;font-weight:600;color:'+s[5]+'">'+s[1]+(now?' · now':'')+'</span><span class="num" style="font-size:12px;color:#C3CBD4">'+s[2]+'</span><span class="k">'+s[3]+'</span></div>'}).join('');
+  var P=o.pre,M=o.market||{},spy=(o.watch||[])[0]||{};
+  var vn=P?P.vix_now:M.vix,vc=P?P.vix_close:M.vix_prev,ch=vn!=null&&vc!=null?vn-vc:null;
+  var day=spy.moves?spy.moves.d[0]:null;
+  var tiles=[[P?'VIX · overnight session':'VIX · latest',f(vn,2),ch==null?'':sg(ch,2)+' · '+sg(ch/vc*100,1)+'% vs close '+f(vc,2)],
+   [P?'SPY premarket':'SPY',f(spy.price,2),day==null?'':'vs day band ±$'+f(day,2)+(spy.tag==='est.'?' (est.)':'')],
+   ['ETF IV scaling factor',P?'×'+f(P.factor,3):'—',P?'Applied to SPY, QQQ, IWM':'Used only before the open'],
+   ['Live option IV resumes','8:45 AM CT','After open noise and ~15 min data delay']];
+  $('pm').innerHTML=tiles.map(function(t){return '<div class="tile"><div class="k">'+esc(t[0])+'</div><div class="num" style="font-size:24px;font-weight:600">'+esc(t[1])+'</div><div class="k">'+esc(t[2])+'</div></div>'}).join('');
+ }
+ function renderMoves(o){
+  var W=o.watch||[],mx=0;W.forEach(function(t){if(t.moves)mx=Math.max(mx,t.moves.m[1])});
+  $('moves').innerHTML=W.map(function(t){var m=t.moves;
+   if(!m)return '<tr><th scope="row" style="font-weight:600">'+esc(t.sym)+'</th><td class="num r">'+f(t.price,2)+'</td><td class="num r">—</td><td class="r">—</td><td class="r">—</td><td class="r">—</td><td class="r">—</td><td class="r">—</td><td>—</td></tr>';
+   return '<tr><th scope="row" style="font-weight:600">'+esc(t.sym)+'</th><td class="num r">'+f(t.price,2)+'</td><td class="num r">'+f(t.iv)+'%'+tagHtml(t.tag)+'</td>'+
+   '<td class="num r">±'+f(m.d[0],2)+'</td><td class="num r">±'+f(m.d[1],2)+'%</td><td class="num r">±'+f(m.w[0],2)+'</td><td class="num r">±'+f(m.w[1],2)+'%</td><td class="num r">±'+f(m.m[0],2)+'</td>'+
+   '<td class="num"><div style="display:flex;flex-direction:column;gap:4px"><span>±'+f(m.m[1],2)+'%</span><div class="bar"><i style="width:'+(mx?Math.round(m.m[1]/mx*100):0)+'%"></i></div></div></td></tr>'}).join('');
+ }
+ function render(o){renderHead(o);renderRegime(o);renderWatch(o);renderTerm(o);renderIvhv(o);renderEM(o);renderEvents(o);renderEarn(o);renderPM(o);renderMoves(o);$('err').hidden=true;fit()}
+ function fail(m){var e=$('err');e.hidden=false;e.textContent=m;$('pill').textContent='Offline';fit()}
+ function fit(){var f=$('fit'),w=$('iv');var inFrame=window.self!==window.top;
+  if(inFrame){document.documentElement.style.overflow='hidden';document.body.style.overflow='hidden'}
+  w.style.transform='none';var W=1280,H=w.offsetHeight,vw=document.documentElement.clientWidth||window.innerWidth,vh=window.innerHeight;
+  var s=Math.min(1,vw/W);if(inFrame&&vh>0)s=Math.min(vw/W,vh/H);if(!(s>0))s=1;
+  w.style.transformOrigin='top left';w.style.transform='scale('+s+')';f.style.width=(W*s)+'px';f.style.height=(H*s)+'px';f.style.margin='0 auto';f.style.overflow='hidden'}
+ function load(){fetch('iv.json?t='+Date.now()).then(function(r){if(!r.ok)throw new Error('HTTP '+r.status);return r.json()})
+  .then(function(o){try{render(o)}catch(e){fail('Display error: '+e.message)}})
+  .catch(function(e){fail('Could not load the data ('+(e&&e.message||'network')+'). Please try again in a few minutes.')})}
+ window.addEventListener('resize',fit);if(document.fonts&&document.fonts.ready)document.fonts.ready.then(fit);
+ load();setInterval(load,5*60*1000);
+})();
+</script>
+</body>
+</html>
