@@ -1,12 +1,12 @@
 {
  "session": "live",
  "session_label": "Market open",
- "asof": "2026-12-13T14:58-06:00",
- "asof_label": "2:58 PM CT",
+ "asof": "2026-12-13T14:59-06:00",
+ "asof_label": "2:59 PM CT",
  "session_date": "2026-12-13",
  "regime": {
   "head": "Elevated \u00b7 premium cheap",
-  "text": "VIX at 23.2 sits in the middle third of its 1-year range, the curve is in contango and implied runs 7.1 points below realized. Options are cheap against recent movement: buying premium is favoured over selling it."
+  "text": "VIX at 23.2 sits in the middle third of its 1-year range, the curve is in contango and implied runs 7.1 points below realized. Options are cheap against recent movement, but IV is not low on a 1-year view: no clear edge, avoid selling premium."
  },
  "market": {
   "vix": 23.25,
@@ -87,13 +87,13 @@
    "iv90": 28.1,
    "hv": 41.8,
    "tag": "live",
-   "curve": "Backwardation",
+   "curve": "Flat",
    "idx": 31.02,
    "rank": 49,
    "pctl": 93,
    "rank_src": "VXN 1y",
    "spread": -12.8,
-   "signal": "Caution",
+   "signal": "Neutral",
    "moves": {
     "d": [
      11.7,
@@ -182,13 +182,13 @@
    "iv90": 26.8,
    "hv": 32.6,
    "tag": "live",
-   "curve": "Backwardation",
+   "curve": "Flat",
    "idx": 29.47,
    "rank": 36,
    "pctl": 73,
    "rank_src": "GVZ 1y",
    "spread": -4.9,
-   "signal": "Caution",
+   "signal": "Neutral",
    "moves": {
     "d": [
      5.95,
@@ -501,7 +501,7 @@
    "label": "Tue Dec 15",
    "time": "7:30 AM",
    "event": "Core PPI \u00b7 PPI",
-   "move": 1.64,
+   "move": 1.38,
    "exp": "2026-12-15"
   },
   {
@@ -509,7 +509,7 @@
    "label": "Wed Dec 16",
    "time": "7:30 AM",
    "event": "Core Retail Sales \u00b7 Retail Sales",
-   "move": 1.96,
+   "move": 1.34,
    "exp": "2026-12-16"
   },
   {
@@ -517,7 +517,7 @@
    "label": "Thu Dec 17",
    "time": "7:30 AM",
    "event": "Continuing Jobless Claims \u00b7 Initial Jobless Claims",
-   "move": 2.22,
+   "move": 1.31,
    "exp": "2026-12-17"
   },
   {
@@ -525,7 +525,7 @@
    "label": "Fri Dec 18",
    "time": "9:00 AM",
    "event": "Michigan 1-Year Inflation Expectations \u00b7 Michigan 5-Year Inflation Expectations",
-   "move": 2.51,
+   "move": 1.46,
    "exp": "2026-12-18"
   }
  ],
@@ -536,10 +536,11 @@
    "days": 45,
    "time": "after close",
    "avg_move": 5.42,
-   "move": 14.93,
+   "move": 5.19,
    "front_iv": 52.4,
    "back_iv": 52.1,
-   "exp": "2027-01-29"
+   "exp": "2027-01-29",
+   "method": "event"
   },
   {
    "sym": "META",
@@ -547,10 +548,11 @@
    "days": 45,
    "time": "after close",
    "avg_move": 7.78,
-   "move": 14.01,
+   "move": 5.7,
    "front_iv": 47.3,
    "back_iv": 47.0,
-   "exp": "2027-01-29"
+   "exp": "2027-01-29",
+   "method": "event"
   },
   {
    "sym": "MSFT",
@@ -558,10 +560,11 @@
    "days": 45,
    "time": "after close",
    "avg_move": 6.28,
-   "move": 11.62,
+   "move": 5.15,
    "front_iv": 40.7,
    "back_iv": 40.0,
-   "exp": "2027-01-29"
+   "exp": "2027-01-29",
+   "method": "event"
   }
  ]
 }
