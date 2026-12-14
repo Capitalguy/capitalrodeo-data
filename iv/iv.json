@@ -1,19 +1,19 @@
 {
  "session": "closed",
  "session_label": "Market closed \u00b7 prior close",
- "asof": "2026-12-14T05:45-06:00",
- "asof_label": "5:45 AM CT",
+ "asof": "2026-12-14T06:00-06:00",
+ "asof_label": "6:00 AM CT",
  "session_date": "2026-12-14",
  "regime": {
   "head": "Elevated \u00b7 options leaning rich",
-  "text": "VIX at 23.4 is high and the curve is in contango. The last month moved more than options now price (gauge 1), but the forecast expects 18.1 for next month, so options charge about 5 points more than expected movement (gauge 2). Leaning rich: a modest edge for sellers on average; size for the risk of another spike."
+  "text": "VIX at 23.2 is high and the curve is in contango. The last month moved more than options now price (gauge 1), but the forecast expects 17.9 for next month, so options charge about 5 points more than expected movement (gauge 2). Leaning rich: a modest edge for sellers on average; size for the risk of another spike."
  },
  "market": {
-  "vix": 23.45,
+  "vix": 23.25,
   "vix_prev": 23.25,
-  "vix_rank": 45,
-  "vix_pctl": 86,
-  "ratio": 0.968,
+  "vix_rank": 44,
+  "vix_pctl": 85,
+  "ratio": 0.96,
   "skew": 140.9,
   "vvix": 106.2,
   "spy_skew25": 7.8,
@@ -22,16 +22,16 @@
   "vix_rank_band": "High"
  },
  "gauges": {
-  "g1": -4.2,
+  "g1": -4.4,
   "g1_band": "Low",
   "g1_cuts": [
    2.6,
    5.6
   ],
   "hv20": 27.7,
-  "vix": 23.45,
-  "forecast": 18.1,
-  "g2": 5.4,
+  "vix": 23.25,
+  "forecast": 17.9,
+  "g2": 5.3,
   "g2_pctl": 79,
   "g2_score": 8.1,
   "g2_band": "Fair",
@@ -47,7 +47,7 @@
   {
    "name": "VIX",
    "days": 30,
-   "value": 23.45,
+   "value": 23.25,
    "prev": 23.25
   },
   {
@@ -69,27 +69,27 @@
    "name": "S&P 500",
    "src": "VIX",
    "price": 705.29,
-   "iv": 20.7,
+   "iv": 20.8,
    "iv90": 20.3,
    "hv": 27.7,
    "tag": "close",
    "curve": "Flat",
-   "idx": 23.45,
-   "rank": 45,
-   "pctl": 86,
+   "idx": 23.25,
+   "rank": 44,
+   "pctl": 85,
    "rank_src": "VIX 1y",
    "spread": -6.9,
    "g": {
-    "g1": -4.2,
+    "g1": -4.4,
     "g1_band": "Low",
     "g1_cuts": [
      2.6,
      5.6
     ],
     "hv20": 27.7,
-    "vix": 23.45,
-    "forecast": 18.1,
-    "g2": 5.4,
+    "vix": 23.25,
+    "forecast": 17.9,
+    "g2": 5.3,
     "g2_pctl": 79,
     "g2_score": 8.1,
     "g2_band": "Fair",
@@ -99,19 +99,19 @@
    "signal": "Neutral",
    "moves": {
     "d": [
-     9.2,
-     1.3
+     9.24,
+     1.31
     ],
     "w": [
-     20.56,
-     2.92
+     20.66,
+     2.93
     ],
     "m": [
-     42.15,
-     5.98
+     42.35,
+     6.0
     ]
    },
-   "week": 20.56
+   "week": 20.66
   },
   {
    "sym": "QQQ",
