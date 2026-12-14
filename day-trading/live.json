@@ -1,8 +1,8 @@
 {
- "asof": "2026-12-14T14:40-06:00",
- "asof_label": "2:40 PM CT",
+ "asof": "2026-12-14T14:45-06:00",
+ "asof_label": "2:45 PM CT",
  "session_date": "2026-12-14",
- "minutes": 375,
+ "minutes": 380,
  "instruments": {
   "SPY": {
    "rating": 1.0,
@@ -12,22 +12,22 @@
    "follow": false,
    "last": 700.27,
    "open": 707.55,
-   "vwap": 703.36,
+   "vwap": 703.34,
    "or_high": 711.64,
    "or_low": 706.75,
    "day_pct": -0.72,
    "since_open_pct": -1.03,
    "gap_pct": 0.31,
-   "pace": 2.71,
+   "pace": 2.68,
    "signals": {
-    "vwap": -0.725,
+    "vwap": -0.729,
     "or": -1.0,
-    "breadth": -0.459,
-    "lead": 0.237,
-    "risk": -0.768,
-    "fear": -0.61,
+    "breadth": -0.434,
+    "lead": 0.126,
+    "risk": -0.745,
+    "fear": -0.551,
     "volume": -1.0,
-    "rates": -0.221,
+    "rates": -0.226,
     "morning": -1.0
    }
   },
@@ -37,7 +37,7 @@
    "day_type": "Trend day down",
    "call": 7.5,
    "follow": false,
-   "last": 635.74,
+   "last": 635.75,
    "open": 641.58,
    "vwap": 642.69,
    "or_high": 650.15,
@@ -45,16 +45,16 @@
    "day_pct": -0.73,
    "since_open_pct": -0.91,
    "gap_pct": 0.18,
-   "pace": 5.43,
+   "pace": 5.36,
    "signals": {
     "vwap": -0.716,
     "or": -1.0,
-    "breadth": -0.459,
-    "lead": -0.515,
-    "risk": -0.768,
-    "fear": -0.61,
+    "breadth": -0.434,
+    "lead": -0.51,
+    "risk": -0.745,
+    "fear": -0.551,
     "volume": -1.0,
-    "rates": -0.221,
+    "rates": -0.226,
     "morning": -1.0
    }
   }
@@ -68,7 +68,7 @@
     "SPY": 2.2,
     "QQQ": 2.3
    },
-   "detail": "SPY: Below VWAP 703.36 (-0.44%), VWAP falling \u00b7 QQQ below"
+   "detail": "SPY: Below VWAP 703.34 (-0.44%), VWAP falling \u00b7 QQQ below"
   },
   {
    "key": "or",
@@ -85,40 +85,40 @@
    "name": "Breadth",
    "dot": "live",
    "ratings": {
-    "SPY": 3.4,
-    "QQQ": 3.4
+    "SPY": 3.5,
+    "QQQ": 3.5
    },
-   "detail": "3 of 11 sectors and 18 of the top 50 holdings green"
+   "detail": "3 of 11 sectors and 19 of the top 50 holdings green"
   },
   {
    "key": "lead",
    "name": "Leadership",
    "dot": "live",
    "ratings": {
-    "SPY": 6.6,
+    "SPY": 6.1,
     "QQQ": 3.2
    },
-   "detail": "RSP +0.29% vs SPY, IWM +0.30% vs SPY \u00b7 QQQ -0.01% vs SPY"
+   "detail": "RSP +0.23% vs SPY, IWM +0.27% vs SPY \u00b7 QQQ -0.00% vs SPY"
   },
   {
    "key": "risk",
    "name": "Risk appetite",
    "dot": "live",
    "ratings": {
-    "SPY": 2.0,
-    "QQQ": 2.0
+    "SPY": 2.1,
+    "QQQ": 2.1
    },
-   "detail": "Tech, financials, discretionary -1.01% vs utilities, staples, health care -0.09% since open"
+   "detail": "Tech, financials, discretionary -1.03% vs utilities, staples, health care -0.14% since open"
   },
   {
    "key": "fear",
    "name": "Fear",
    "dot": "live",
    "ratings": {
-    "SPY": 2.8,
-    "QQQ": 2.8
+    "SPY": 3.0,
+    "QQQ": 3.0
    },
-   "detail": "VIX 24.20, +7.3% since open"
+   "detail": "VIX 24.04, +6.6% since open"
   },
   {
    "key": "volume",
@@ -128,7 +128,7 @@
     "SPY": 1.0,
     "QQQ": 1.0
    },
-   "detail": "SPY 271% of normal for this time \u00b7 QQQ 543% of normal for this time"
+   "detail": "SPY 268% of normal for this time \u00b7 QQQ 536% of normal for this time"
   },
   {
    "key": "rates",
@@ -151,5 +151,5 @@
    "detail": "SPY: Premarket call 6.3 \u00b7 no clear morning lean \u00b7 -1.03% since open \u00b7 QQQ -0.91%"
   }
  ],
- "next_update": "2:45 PM CT"
+ "next_update": "2:50 PM CT"
 }
