@@ -1,19 +1,19 @@
 {
  "session": "closed",
  "session_label": "Market closed \u00b7 prior close",
- "asof": "2026-12-14T05:30-06:00",
- "asof_label": "5:30 AM CT",
+ "asof": "2026-12-14T05:45-06:00",
+ "asof_label": "5:45 AM CT",
  "session_date": "2026-12-14",
  "regime": {
   "head": "Elevated \u00b7 options leaning rich",
-  "text": "VIX at 23.6 is high and the curve is in contango. The last month moved more than options now price (gauge 1), but the forecast expects 18.2 for next month, so options charge about 5 points more than expected movement (gauge 2). Leaning rich: a modest edge for sellers on average; size for the risk of another spike."
+  "text": "VIX at 23.4 is high and the curve is in contango. The last month moved more than options now price (gauge 1), but the forecast expects 18.1 for next month, so options charge about 5 points more than expected movement (gauge 2). Leaning rich: a modest edge for sellers on average; size for the risk of another spike."
  },
  "market": {
-  "vix": 23.59,
+  "vix": 23.45,
   "vix_prev": 23.25,
   "vix_rank": 45,
-  "vix_pctl": 87,
-  "ratio": 0.974,
+  "vix_pctl": 86,
+  "ratio": 0.968,
   "skew": 140.9,
   "vvix": 106.2,
   "spy_skew25": 7.8,
@@ -22,18 +22,18 @@
   "vix_rank_band": "High"
  },
  "gauges": {
-  "g1": -4.1,
+  "g1": -4.2,
   "g1_band": "Low",
   "g1_cuts": [
    2.6,
    5.6
   ],
   "hv20": 27.7,
-  "vix": 23.59,
-  "forecast": 18.2,
+  "vix": 23.45,
+  "forecast": 18.1,
   "g2": 5.4,
-  "g2_pctl": 80,
-  "g2_score": 8.2,
+  "g2_pctl": 79,
+  "g2_score": 8.1,
   "g2_band": "Fair",
   "basis": "VIX"
  },
@@ -47,7 +47,7 @@
   {
    "name": "VIX",
    "days": 30,
-   "value": 23.59,
+   "value": 23.45,
    "prev": 23.25
   },
   {
@@ -74,24 +74,24 @@
    "hv": 27.7,
    "tag": "close",
    "curve": "Flat",
-   "idx": 23.59,
+   "idx": 23.45,
    "rank": 45,
-   "pctl": 87,
+   "pctl": 86,
    "rank_src": "VIX 1y",
    "spread": -6.9,
    "g": {
-    "g1": -4.1,
+    "g1": -4.2,
     "g1_band": "Low",
     "g1_cuts": [
      2.6,
      5.6
     ],
     "hv20": 27.7,
-    "vix": 23.59,
-    "forecast": 18.2,
+    "vix": 23.45,
+    "forecast": 18.1,
     "g2": 5.4,
-    "g2_pctl": 80,
-    "g2_score": 8.2,
+    "g2_pctl": 79,
+    "g2_score": 8.1,
     "g2_band": "Fair",
     "basis": "VIX"
    },
