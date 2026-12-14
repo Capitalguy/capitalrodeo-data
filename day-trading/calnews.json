@@ -1,125 +1,8 @@
 {
- "asof": "2026-12-11T13:00-06:00",
- "asof_label": "1:00 PM CT",
+ "asof": "2026-12-14T02:15-06:00",
+ "asof_label": "2:15 AM CT",
  "calendar": {
   "days": [
-   {
-    "date": "2026-12-09",
-    "label": "Wed Dec 9",
-    "today": false,
-    "past": true,
-    "ok": true,
-    "events": [
-     {
-      "time": "9:00 AM",
-      "ts": "2026-12-09T09:00:00-06:00",
-      "event": "Existing Home Sales",
-      "impact": "Medium",
-      "actual": "3.49M",
-      "consensus": "3.65M",
-      "previous": "3.72M",
-      "tone": "bearish",
-      "surprise": -160000.0,
-      "released": true
-     },
-     {
-      "time": "9:00 AM",
-      "ts": "2026-12-09T09:00:00-06:00",
-      "event": "Existing Home Sales",
-      "impact": "Medium",
-      "actual": "-6.2%",
-      "consensus": "-2.7%",
-      "previous": "-6.3%",
-      "tone": "bearish",
-      "surprise": -3.5,
-      "released": true
-     },
-     {
-      "time": "9:00 AM",
-      "ts": "2026-12-09T09:00:00-06:00",
-      "event": "Wholesale Inventories",
-      "impact": "Medium",
-      "actual": "1.0%",
-      "consensus": "0.9%",
-      "previous": "0.7%",
-      "tone": "bearish",
-      "surprise": 0.1,
-      "released": true
-     },
-     {
-      "time": "9:00 AM",
-      "ts": "2026-12-09T09:00:00-06:00",
-      "event": "Wholesale Trade Sales",
-      "impact": "Medium",
-      "actual": "1.1%",
-      "consensus": "0.8%",
-      "previous": "2.8%",
-      "tone": "bullish",
-      "surprise": 0.3,
-      "released": true
-     },
-     {
-      "time": "9:30 AM",
-      "ts": "2026-12-09T09:30:00-06:00",
-      "event": "Crude Oil Inventories",
-      "impact": "Medium",
-      "actual": "2.360M",
-      "consensus": "1.500M",
-      "previous": "3.288M",
-      "tone": "bearish",
-      "surprise": 860000.0,
-      "released": true
-     },
-     {
-      "time": "1:00 PM",
-      "ts": "2026-12-09T13:00:00-06:00",
-      "event": "FOMC Economic Projections",
-      "impact": "High",
-      "actual": "",
-      "consensus": "",
-      "previous": "",
-      "tone": null,
-      "surprise": null,
-      "released": false
-     },
-     {
-      "time": "1:00 PM",
-      "ts": "2026-12-09T13:00:00-06:00",
-      "event": "FOMC Statement",
-      "impact": "High",
-      "actual": "",
-      "consensus": "",
-      "previous": "",
-      "tone": null,
-      "surprise": null,
-      "released": false
-     },
-     {
-      "time": "1:00 PM",
-      "ts": "2026-12-09T13:00:00-06:00",
-      "event": "Fed Interest Rate Decision",
-      "impact": "High",
-      "actual": "4.25%",
-      "consensus": "4.25%",
-      "previous": "4.00%",
-      "tone": "in line",
-      "surprise": 0.0,
-      "released": true
-     },
-     {
-      "time": "1:30 PM",
-      "ts": "2026-12-09T13:30:00-06:00",
-      "event": "FOMC Press Conference",
-      "impact": "High",
-      "actual": "",
-      "consensus": "",
-      "previous": "",
-      "tone": null,
-      "surprise": null,
-      "released": false
-     }
-    ]
-   },
    {
     "date": "2026-12-10",
     "label": "Thu Dec 10",
@@ -216,8 +99,8 @@
    {
     "date": "2026-12-11",
     "label": "Fri Dec 11",
-    "today": true,
-    "past": false,
+    "today": false,
+    "past": true,
     "ok": true,
     "events": [
      {
@@ -273,7 +156,7 @@
    {
     "date": "2026-12-14",
     "label": "Mon Dec 14",
-    "today": false,
+    "today": true,
     "past": false,
     "ok": true,
     "events": []
@@ -303,7 +186,7 @@
       "event": "Core PPI m/m",
       "impact": "High",
       "actual": "",
-      "consensus": "",
+      "consensus": "0.2%",
       "previous": "0.3%",
       "tone": null,
       "surprise": null,
@@ -327,7 +210,7 @@
       "event": "NY Empire State Manufacturing Index",
       "impact": "Medium",
       "actual": "",
-      "consensus": "",
+      "consensus": "10.30",
       "previous": "7.80",
       "tone": null,
       "surprise": null,
@@ -351,7 +234,7 @@
       "event": "PPI m/m",
       "impact": "High",
       "actual": "",
-      "consensus": "",
+      "consensus": "-0.2%",
       "previous": "0.3%",
       "tone": null,
       "surprise": null,
@@ -420,20 +303,8 @@
       "event": "Core Retail Sales",
       "impact": "High",
       "actual": "",
-      "consensus": "",
+      "consensus": "-0.1%",
       "previous": "0.6%",
-      "tone": null,
-      "surprise": null,
-      "released": false
-     },
-     {
-      "time": "7:30 AM",
-      "ts": "2026-12-16T07:30:00-06:00",
-      "event": "Retail Sales m/m",
-      "impact": "High",
-      "actual": "",
-      "consensus": "",
-      "previous": "0.2%",
       "tone": null,
       "surprise": null,
       "released": false
@@ -446,6 +317,18 @@
       "actual": "",
       "consensus": "",
       "previous": "6.82%",
+      "tone": null,
+      "surprise": null,
+      "released": false
+     },
+     {
+      "time": "7:30 AM",
+      "ts": "2026-12-16T07:30:00-06:00",
+      "event": "Retail Sales m/m",
+      "impact": "High",
+      "actual": "",
+      "consensus": "0.0%",
+      "previous": "0.2%",
       "tone": null,
       "surprise": null,
       "released": false
@@ -480,7 +363,7 @@
       "event": "Industrial Production m/m",
       "impact": "Medium",
       "actual": "",
-      "consensus": "",
+      "consensus": "0.1%",
       "previous": "-0.4%",
       "tone": null,
       "surprise": null,
@@ -504,7 +387,7 @@
       "event": "S&P Global Manufacturing PMI",
       "impact": "Medium",
       "actual": "",
-      "consensus": "",
+      "consensus": "54.0",
       "previous": "53.8",
       "tone": null,
       "surprise": null,
@@ -528,7 +411,7 @@
       "event": "S&P Global Services PMI",
       "impact": "Medium",
       "actual": "",
-      "consensus": "",
+      "consensus": "54.4",
       "previous": "53.8",
       "tone": null,
       "surprise": null,
@@ -573,7 +456,7 @@
       "event": "Building Permits",
       "impact": "Medium",
       "actual": "",
-      "consensus": "",
+      "consensus": "1.310M",
       "previous": "1.297M",
       "tone": null,
       "surprise": null,
@@ -633,7 +516,7 @@
       "event": "Housing Starts",
       "impact": "Medium",
       "actual": "",
-      "consensus": "",
+      "consensus": "1.260M",
       "previous": "1.309M",
       "tone": null,
       "surprise": null,
@@ -645,7 +528,7 @@
       "event": "Import Price Index",
       "impact": "Medium",
       "actual": "",
-      "consensus": "",
+      "consensus": "-0.4%",
       "previous": "1.1%",
       "tone": null,
       "surprise": null,
@@ -657,7 +540,7 @@
       "event": "Initial Jobless Claims",
       "impact": "High",
       "actual": "",
-      "consensus": "",
+      "consensus": "195K",
       "previous": "193K",
       "tone": null,
       "surprise": null,
@@ -669,7 +552,7 @@
       "event": "Philadelphia Fed Manufacturing Index",
       "impact": "Medium",
       "actual": "",
-      "consensus": "",
+      "consensus": "11.8",
       "previous": "6.3",
       "tone": null,
       "surprise": null,
@@ -741,7 +624,7 @@
       "event": "Pending Home Sales",
       "impact": "Medium",
       "actual": "",
-      "consensus": "",
+      "consensus": "1.0%",
       "previous": "-4.7%",
       "tone": null,
       "surprise": null,
@@ -775,7 +658,7 @@
       "impact": "High",
       "actual": "",
       "consensus": "3.5%",
-      "previous": "3.7%",
+      "previous": "3.5%",
       "tone": null,
       "surprise": null,
       "released": false
@@ -811,7 +694,7 @@
       "impact": "High",
       "actual": "",
       "consensus": "55.7",
-      "previous": "51.5",
+      "previous": "55.7",
       "tone": null,
       "surprise": null,
       "released": false
@@ -829,6 +712,14 @@
       "released": false
      }
     ]
+   },
+   {
+    "date": "2026-12-21",
+    "label": "Mon Dec 21",
+    "today": false,
+    "past": false,
+    "ok": true,
+    "events": []
    }
   ],
   "next_high": {
@@ -837,7 +728,7 @@
    "event": "Core PPI m/m",
    "impact": "High",
    "actual": "",
-   "consensus": "",
+   "consensus": "0.2%",
    "previous": "0.3%",
    "tone": null,
    "surprise": null,
@@ -846,140 +737,136 @@
  },
  "news": [
   {
-   "title": "Gadi Eisenkot\u2019s rise to power in Israel sends oil prices tumbling as traders bet on end to Iran war",
-   "url": "https://www.marketwatch.com/story/gadi-eisenkots-rise-to-power-in-israel-is-sending-oil-prices-tumbling-as-traders-hedge-bets-on-end-to-iran-war-2581a839?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "time": "12:15 PM",
-   "age_min": 45,
-   "topic": "Geopolitics",
-   "tone": "bearish",
+   "title": "Gold Slips on Rate-Hike Bets, With Focus on PPI Data",
+   "url": "https://www.wsj.com/finance/commodities-futures/gold-ticks-up-as-markets-weigh-rate-headwinds-against-haven-flows-87fb8df1?mod=rss_markets_main",
+   "source": "WSJ",
+   "time": "1:55 AM",
+   "age_min": 20,
+   "topic": "Inflation",
+   "tone": "neutral",
    "outlets": [
-    "Bbc",
-    "CNBC",
-    "MarketWatch",
-    "Yahoo Finance"
+    "WSJ"
    ],
-   "score": 4.97
+   "score": 3.74
   },
   {
-   "title": "Why the Fed changed its tune on inflation and started talking tough on rates",
-   "url": "https://www.marketwatch.com/bulletins/redirect/go?g=7a3ebab1-e530-4aa2-ae90-fd96edd14aac&mod=mw_rss_bulletins",
-   "source": "MarketWatch",
-   "time": "12:10 PM",
-   "age_min": 50,
+   "title": "U.S. Two- to 10-Year Yield Spread Narrows to Two-Year Low on Prospect of More Fed Hikes",
+   "url": "https://www.wsj.com/economy/u-s-two-to-10-year-yield-spread-narrows-to-two-year-low-on-prospect-of-more-fed-hikes-3e4b113f?mod=rss_markets_main",
+   "source": "WSJ",
+   "time": "1:07 AM",
+   "age_min": 68,
    "topic": "Fed and rates",
    "tone": "neutral",
    "outlets": [
-    "MarketWatch"
+    "WSJ"
    ],
-   "score": 3.35
+   "score": 3.4
   },
   {
-   "title": "Federal Reserve Board issues enforcement actions with former employee of BancFirst, former employee of Bank of Hawaii, and former employee of Frost Bank",
-   "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261211a.htm",
-   "source": "Federal Reserve",
-   "time": "10:00 AM",
-   "age_min": 180,
-   "topic": "Fed and rates",
-   "tone": "neutral",
-   "outlets": [
-    "Federal Reserve"
-   ],
-   "score": 3.3
-  },
-  {
-   "title": "Lawyers for Fed Governor Targeted by Trump Raise Fears That Justice Dept. Plans \u2018Ambush\u2019",
-   "url": "https://www.nytimes.com/2026/12/11/business/justice-department-lisa-cook-hearing.html",
-   "source": "NYT",
-   "time": "12:14 PM",
-   "age_min": 46,
-   "topic": "Fed and rates",
-   "tone": "neutral",
-   "outlets": [
-    "NYT"
-   ],
-   "score": 3.25
-  },
-  {
-   "title": "Trump says Putin agreed to \u2018Holiday Ceasefire\u2019 in war on Ukraine",
-   "url": "https://www.cnbc.com/2026/12/11/trump-putin-russia-ceasefire-ukraine.html",
-   "source": "CNBC",
-   "time": "12:05 PM",
-   "age_min": 54,
-   "topic": "Geopolitics",
-   "tone": "bearish",
-   "outlets": [
-    "CNBC",
-    "ZeroHedge"
-   ],
-   "score": 3.19
-  },
-  {
-   "title": "Chicago Fed President Goolsbee worries that inflation is 'getting worse'",
-   "url": "https://www.cnbc.com/2026/12/11/chicago-fed-president-goolsbee-worries-that-inflation-is-getting-worse.html",
-   "source": "CNBC",
-   "time": "10:23 AM",
-   "age_min": 157,
+   "title": "Morning Bid: Fistful of central banks shoot it out with Nvidia",
+   "url": "https://www.reuters.com/world/china/global-markets-view-europe-2026-12-14/",
+   "source": "Reuters",
+   "time": "11:37 PM",
+   "age_min": 158,
    "topic": "Fed and rates",
    "tone": "bearish",
    "outlets": [
-    "CNBC"
+    "Reuters"
    ],
-   "score": 3.05
+   "score": 3.04
   },
   {
-   "title": "Netflix outbids Amazon, Fox-Univision for U.S. rights to 2030, 2034 World Cups",
-   "url": "https://www.cnbc.com/2026/12/11/netflix-outbids-amazon-fox-univision-for-us-rights-to-2030-2034-world-cups.html",
+   "title": "Kevin Warsh Just Said the Fed \"Will Deliver Price Stability\" -- That Could Be Bad News for Wall Street",
+   "url": "https://www.nasdaq.com/articles/kevin-warsh-just-said-fed-will-deliver-price-stability-could-be-bad-news-wall-street",
+   "source": "Nasdaq",
+   "time": "1:20 AM",
+   "age_min": 55,
+   "topic": "Fed and rates",
+   "tone": "bearish",
+   "outlets": [
+    "Nasdaq"
+   ],
+   "score": 3.03
+  },
+  {
+   "title": "Meta outage disrupts Instagram, Facebook and WhatsApp",
+   "url": "https://www.cnbc.com/2026/12/14/facebook-instagram-down-meta-outage.html",
    "source": "CNBC",
-   "time": "11:59 AM",
-   "age_min": 60,
+   "time": "12:41 AM",
+   "age_min": 94,
    "topic": "Megacap earnings",
    "tone": "neutral",
    "outlets": [
     "CNBC",
-    "NYT"
+    "Nasdaq"
    ],
-   "score": 2.98
+   "score": 2.66
   },
   {
-   "title": "Dow plunges over 1,500 points as investors reassess AI spending, Fed rate outlook",
-   "url": "https://foxbusiness.com/markets/stocks-12-10-2026",
+   "title": "Bitcoin tumbles below $50K as Fed crushes crypto rally",
+   "url": "https://www.foxbusiness.com/video/6409570999112",
    "source": "Fox Business",
-   "time": "12:22 PM",
-   "age_min": 38,
+   "time": "1:13 AM",
+   "age_min": 62,
    "topic": "Fed and rates",
    "tone": "bearish",
    "outlets": [
     "Fox Business"
    ],
-   "score": 2.82
+   "score": 2.65
   },
   {
-   "title": "Trump blames the Federal Reserve for stocks slumping. Is he right?",
-   "url": "https://www.cbsnews.com/news/trump-stock-market-selloff-federal-reserve-warsh/?.tsrc=rss",
-   "source": "Cbsnews",
-   "time": "12:17 PM",
-   "age_min": 42,
-   "topic": "Fed and rates",
-   "tone": "bearish",
+   "title": "Microsoft president warns lack of public trust could hold back AI innovation",
+   "url": "https://www.cnbc.com/2026/12/14/microsoft-ai-safety-public-trust.html",
+   "source": "CNBC",
+   "time": "1:36 AM",
+   "age_min": 39,
+   "topic": "Megacap earnings",
+   "tone": "bullish",
    "outlets": [
-    "Cbsnews"
+    "CNBC"
    ],
-   "score": 2.72
+   "score": 2.48
   },
   {
-   "title": "The Federal Reserve Just Crushed the Stock Market. Here's Why I'm Not Worried About 2027",
-   "url": "https://www.fool.com/investing/2026/12/11/the-federal-reserve-just-crushed-the-stock-market-here-s-why-i-m-not-worried-abotu-2027/?.tsrc=rss",
-   "source": "Motley Fool",
-   "time": "12:20 PM",
-   "age_min": 40,
-   "topic": "Fed and rates",
+   "title": "India's largest airline cancels hundreds of flights amid global Microsoft outage",
+   "url": "https://www.cnbc.com/2026/12/14/india-indigo-flights-cancelled-microsoft-outage.html",
+   "source": "CNBC",
+   "time": "12:45 AM",
+   "age_min": 90,
+   "topic": "Megacap earnings",
    "tone": "bearish",
    "outlets": [
-    "Motley Fool"
+    "CNBC"
    ],
-   "score": 2.62
+   "score": 2.1
+  },
+  {
+   "title": "Nvidia should do the chip sector a favor and cut its guidance, analyst says as peers slash earnings estimates",
+   "url": "https://www.cnbc.com/2026/12/14/an-nvidia-guidance-cut-could-help-chip-stocks-find-a-floor-klay-group.html",
+   "source": "CNBC",
+   "time": "12:49 AM",
+   "age_min": 86,
+   "topic": "Megacap earnings",
+   "tone": "neutral",
+   "outlets": [
+    "CNBC"
+   ],
+   "score": 2.07
+  },
+  {
+   "title": "Asian Equities Rise as Tech Stocks Rebound",
+   "url": "https://www.wsj.com/finance/stocks/asian-equities-rise-as-tech-stocks-rebound-0c7d73bd?mod=rss_markets_main",
+   "source": "WSJ",
+   "time": "12:56 AM",
+   "age_min": 79,
+   "topic": "Market moves",
+   "tone": "bullish",
+   "outlets": [
+    "WSJ"
+   ],
+   "score": 1.75
   }
  ],
- "news_pool": 222
+ "news_pool": 158
 }
