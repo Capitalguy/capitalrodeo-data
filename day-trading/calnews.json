@@ -1,6 +1,6 @@
 {
- "asof": "2026-12-15T05:15-06:00",
- "asof_label": "5:15 AM CT",
+ "asof": "2026-12-15T05:30-06:00",
+ "asof_label": "5:30 AM CT",
  "calendar": {
   "days": [
    {
@@ -76,61 +76,13 @@
     "ok": true,
     "events": [
      {
-      "time": "6:00 AM",
-      "ts": "2026-12-15T06:00:00-06:00",
-      "event": "FOMC Member Bowman Speaks",
-      "impact": "Medium",
-      "actual": "",
-      "consensus": "",
-      "previous": "",
-      "tone": null,
-      "surprise": null,
-      "released": false
-     },
-     {
       "time": "7:30 AM",
       "ts": "2026-12-15T07:30:00-06:00",
-      "event": "Core PPI m/m",
-      "impact": "High",
-      "actual": "",
-      "consensus": "0.2%",
-      "previous": "0.3%",
-      "tone": null,
-      "surprise": null,
-      "released": false
-     },
-     {
-      "time": "7:30 AM",
-      "ts": "2026-12-15T07:30:00-06:00",
-      "event": "Core PPI y/y",
-      "impact": "High",
-      "actual": "",
-      "consensus": "5.1%",
-      "previous": "5.0%",
-      "tone": null,
-      "surprise": null,
-      "released": false
-     },
-     {
-      "time": "7:30 AM",
-      "ts": "2026-12-15T07:30:00-06:00",
-      "event": "NY Empire State Manufacturing Index",
-      "impact": "Medium",
-      "actual": "",
-      "consensus": "10.40",
-      "previous": "7.80",
-      "tone": null,
-      "surprise": null,
-      "released": false
-     },
-     {
-      "time": "7:30 AM",
-      "ts": "2026-12-15T07:30:00-06:00",
-      "event": "PPI m/m",
+      "event": "Core Retail Sales",
       "impact": "High",
       "actual": "",
       "consensus": "-0.1%",
-      "previous": "0.3%",
+      "previous": "0.6%",
       "tone": null,
       "surprise": null,
       "released": false
@@ -138,23 +90,11 @@
      {
       "time": "7:30 AM",
       "ts": "2026-12-15T07:30:00-06:00",
-      "event": "PPI y/y",
-      "impact": "High",
-      "actual": "",
-      "consensus": "5.9%",
-      "previous": "6.5%",
-      "tone": null,
-      "surprise": null,
-      "released": false
-     },
-     {
-      "time": "7:30 AM",
-      "ts": "2026-12-15T07:30:00-06:00",
-      "event": "PPI ex. Food/Energy/Transport y/y",
+      "event": "Retail Sales y/y",
       "impact": "High",
       "actual": "",
       "consensus": "",
-      "previous": "4.9%",
+      "previous": "6.82%",
       "tone": null,
       "surprise": null,
       "released": false
@@ -162,7 +102,19 @@
      {
       "time": "7:30 AM",
       "ts": "2026-12-15T07:30:00-06:00",
-      "event": "PPI ex. Food/Energy/Transport m/m",
+      "event": "Retail Sales m/m",
+      "impact": "High",
+      "actual": "",
+      "consensus": "0.0%",
+      "previous": "0.2%",
+      "tone": null,
+      "surprise": null,
+      "released": false
+     },
+     {
+      "time": "7:30 AM",
+      "ts": "2026-12-15T07:30:00-06:00",
+      "event": "Retail Sales Ex Gas/Autos",
       "impact": "High",
       "actual": "",
       "consensus": "",
@@ -172,8 +124,8 @@
       "released": false
      },
      {
-      "time": "9:00 AM",
-      "ts": "2026-12-15T09:00:00-06:00",
+      "time": "8:00 AM",
+      "ts": "2026-12-15T08:00:00-06:00",
       "event": "FOMC Member Bowman Speaks",
       "impact": "Medium",
       "actual": "",
@@ -184,13 +136,85 @@
       "released": false
      },
      {
-      "time": "12:15 PM",
-      "ts": "2026-12-15T12:15:00-06:00",
-      "event": "FOMC Member Williams Speaks",
+      "time": "8:15 AM",
+      "ts": "2026-12-15T08:15:00-06:00",
+      "event": "Industrial Production m/m",
+      "impact": "Medium",
+      "actual": "",
+      "consensus": "0.1%",
+      "previous": "-0.4%",
+      "tone": null,
+      "surprise": null,
+      "released": false
+     },
+     {
+      "time": "8:15 AM",
+      "ts": "2026-12-15T08:15:00-06:00",
+      "event": "Industrial Production y/y",
       "impact": "Medium",
       "actual": "",
       "consensus": "",
-      "previous": "",
+      "previous": "1.70%",
+      "tone": null,
+      "surprise": null,
+      "released": false
+     },
+     {
+      "time": "8:45 AM",
+      "ts": "2026-12-15T08:45:00-06:00",
+      "event": "S&P Global Manufacturing PMI",
+      "impact": "Medium",
+      "actual": "",
+      "consensus": "54.0",
+      "previous": "53.8",
+      "tone": null,
+      "surprise": null,
+      "released": false
+     },
+     {
+      "time": "8:45 AM",
+      "ts": "2026-12-15T08:45:00-06:00",
+      "event": "S&P Global Composite PMI",
+      "impact": "Medium",
+      "actual": "",
+      "consensus": "",
+      "previous": "53.7",
+      "tone": null,
+      "surprise": null,
+      "released": false
+     },
+     {
+      "time": "8:45 AM",
+      "ts": "2026-12-15T08:45:00-06:00",
+      "event": "S&P Global Services PMI",
+      "impact": "Medium",
+      "actual": "",
+      "consensus": "54.4",
+      "previous": "53.8",
+      "tone": null,
+      "surprise": null,
+      "released": false
+     },
+     {
+      "time": "9:00 AM",
+      "ts": "2026-12-15T09:00:00-06:00",
+      "event": "Business Inventories",
+      "impact": "Medium",
+      "actual": "",
+      "consensus": "0.7%",
+      "previous": "0.5%",
+      "tone": null,
+      "surprise": null,
+      "released": false
+     },
+     {
+      "time": "9:30 AM",
+      "ts": "2026-12-15T09:30:00-06:00",
+      "event": "Crude Oil Inventories",
+      "impact": "Medium",
+      "actual": "",
+      "consensus": "-0.700M",
+      "previous": "2.360M",
       "tone": null,
       "surprise": null,
       "released": false
@@ -207,11 +231,11 @@
      {
       "time": "7:30 AM",
       "ts": "2026-12-16T07:30:00-06:00",
-      "event": "Core Retail Sales",
-      "impact": "High",
+      "event": "Building Permits",
+      "impact": "Medium",
       "actual": "",
-      "consensus": "-0.1%",
-      "previous": "0.6%",
+      "consensus": "",
+      "previous": "-7.2%",
       "tone": null,
       "surprise": null,
       "released": false
@@ -219,11 +243,11 @@
      {
       "time": "7:30 AM",
       "ts": "2026-12-16T07:30:00-06:00",
-      "event": "Retail Sales y/y",
-      "impact": "High",
+      "event": "Building Permits",
+      "impact": "Medium",
       "actual": "",
-      "consensus": "",
-      "previous": "6.82%",
+      "consensus": "1.310M",
+      "previous": "1.297M",
       "tone": null,
       "surprise": null,
       "released": false
@@ -231,11 +255,11 @@
      {
       "time": "7:30 AM",
       "ts": "2026-12-16T07:30:00-06:00",
-      "event": "Retail Sales m/m",
+      "event": "Continuing Jobless Claims",
       "impact": "High",
       "actual": "",
-      "consensus": "0.0%",
-      "previous": "0.2%",
+      "consensus": "",
+      "previous": "1,661K",
       "tone": null,
       "surprise": null,
       "released": false
@@ -243,83 +267,143 @@
      {
       "time": "7:30 AM",
       "ts": "2026-12-16T07:30:00-06:00",
-      "event": "Retail Sales Ex Gas/Autos",
+      "event": "Export Price Index",
+      "impact": "Medium",
+      "actual": "",
+      "consensus": "",
+      "previous": "1.1%",
+      "tone": null,
+      "surprise": null,
+      "released": false
+     },
+     {
+      "time": "7:30 AM",
+      "ts": "2026-12-16T07:30:00-06:00",
+      "event": "Housing Starts",
+      "impact": "Medium",
+      "actual": "",
+      "consensus": "1.260M",
+      "previous": "1.309M",
+      "tone": null,
+      "surprise": null,
+      "released": false
+     },
+     {
+      "time": "7:30 AM",
+      "ts": "2026-12-16T07:30:00-06:00",
+      "event": "Housing Starts",
+      "impact": "Medium",
+      "actual": "",
+      "consensus": "",
+      "previous": "9.9%",
+      "tone": null,
+      "surprise": null,
+      "released": false
+     },
+     {
+      "time": "7:30 AM",
+      "ts": "2026-12-16T07:30:00-06:00",
+      "event": "Import Price Index y/y",
+      "impact": "Medium",
+      "actual": "",
+      "consensus": "",
+      "previous": "8.1%",
+      "tone": null,
+      "surprise": null,
+      "released": false
+     },
+     {
+      "time": "7:30 AM",
+      "ts": "2026-12-16T07:30:00-06:00",
+      "event": "Import Price Index m/m",
+      "impact": "Medium",
+      "actual": "",
+      "consensus": "-0.4%",
+      "previous": "1.1%",
+      "tone": null,
+      "surprise": null,
+      "released": false
+     },
+     {
+      "time": "7:30 AM",
+      "ts": "2026-12-16T07:30:00-06:00",
+      "event": "Initial Jobless Claims",
       "impact": "High",
       "actual": "",
-      "consensus": "",
-      "previous": "0.5%",
+      "consensus": "195K",
+      "previous": "193K",
       "tone": null,
       "surprise": null,
       "released": false
      },
      {
-      "time": "8:00 AM",
-      "ts": "2026-12-16T08:00:00-06:00",
-      "event": "FOMC Member Bowman Speaks",
+      "time": "7:30 AM",
+      "ts": "2026-12-16T07:30:00-06:00",
+      "event": "Philadelphia Fed Manufacturing Index",
+      "impact": "Medium",
+      "actual": "",
+      "consensus": "11.8",
+      "previous": "6.3",
+      "tone": null,
+      "surprise": null,
+      "released": false
+     },
+     {
+      "time": "7:30 AM",
+      "ts": "2026-12-16T07:30:00-06:00",
+      "event": "Philly Fed Business Conditions",
       "impact": "Medium",
       "actual": "",
       "consensus": "",
-      "previous": "",
+      "previous": "33.6",
       "tone": null,
       "surprise": null,
       "released": false
      },
      {
-      "time": "8:15 AM",
-      "ts": "2026-12-16T08:15:00-06:00",
-      "event": "Industrial Production m/m",
-      "impact": "Medium",
-      "actual": "",
-      "consensus": "0.1%",
-      "previous": "-0.4%",
-      "tone": null,
-      "surprise": null,
-      "released": false
-     },
-     {
-      "time": "8:15 AM",
-      "ts": "2026-12-16T08:15:00-06:00",
-      "event": "Industrial Production y/y",
+      "time": "7:30 AM",
+      "ts": "2026-12-16T07:30:00-06:00",
+      "event": "Philly Fed CAPEX Index",
       "impact": "Medium",
       "actual": "",
       "consensus": "",
-      "previous": "1.70%",
+      "previous": "18.90",
       "tone": null,
       "surprise": null,
       "released": false
      },
      {
-      "time": "8:45 AM",
-      "ts": "2026-12-16T08:45:00-06:00",
-      "event": "S&P Global Manufacturing PMI",
-      "impact": "Medium",
-      "actual": "",
-      "consensus": "54.0",
-      "previous": "53.8",
-      "tone": null,
-      "surprise": null,
-      "released": false
-     },
-     {
-      "time": "8:45 AM",
-      "ts": "2026-12-16T08:45:00-06:00",
-      "event": "S&P Global Composite PMI",
+      "time": "7:30 AM",
+      "ts": "2026-12-16T07:30:00-06:00",
+      "event": "Philly Fed Employment",
       "impact": "Medium",
       "actual": "",
       "consensus": "",
-      "previous": "53.7",
+      "previous": "11.6",
       "tone": null,
       "surprise": null,
       "released": false
      },
      {
-      "time": "8:45 AM",
-      "ts": "2026-12-16T08:45:00-06:00",
-      "event": "S&P Global Services PMI",
+      "time": "7:30 AM",
+      "ts": "2026-12-16T07:30:00-06:00",
+      "event": "Philly Fed New Orders",
       "impact": "Medium",
       "actual": "",
-      "consensus": "54.4",
-      "previous": "53.8",
+      "consensus": "",
+      "previous": "-0.4",
+      "tone": null,
+      "surprise": null,
+      "released": false
+     },
+     {
+      "time": "7:30 AM",
+      "ts": "2026-12-16T07:30:00-06:00",
+      "event": "Philly Fed Prices Paid",
+      "impact": "Medium",
+      "actual": "",
+      "consensus": "",
+      "previous": "58.20",
       "tone": null,
       "surprise": null,
       "released": false
@@ -327,23 +411,23 @@
      {
       "time": "9:00 AM",
       "ts": "2026-12-16T09:00:00-06:00",
-      "event": "Business Inventories",
+      "event": "Pending Home Sales",
       "impact": "Medium",
       "actual": "",
-      "consensus": "0.7%",
-      "previous": "0.5%",
+      "consensus": "1.0%",
+      "previous": "-4.7%",
       "tone": null,
       "surprise": null,
       "released": false
      },
      {
-      "time": "9:30 AM",
-      "ts": "2026-12-16T09:30:00-06:00",
-      "event": "Crude Oil Inventories",
+      "time": "9:00 AM",
+      "ts": "2026-12-16T09:00:00-06:00",
+      "event": "Pending Home Sales Index",
       "impact": "Medium",
       "actual": "",
-      "consensus": "-0.700M",
-      "previous": "2.360M",
+      "consensus": "",
+      "previous": "63.0",
       "tone": null,
       "surprise": null,
       "released": false
@@ -356,212 +440,7 @@
     "today": false,
     "past": false,
     "ok": true,
-    "events": [
-     {
-      "time": "7:30 AM",
-      "ts": "2026-12-17T07:30:00-06:00",
-      "event": "Building Permits",
-      "impact": "Medium",
-      "actual": "",
-      "consensus": "",
-      "previous": "-7.2%",
-      "tone": null,
-      "surprise": null,
-      "released": false
-     },
-     {
-      "time": "7:30 AM",
-      "ts": "2026-12-17T07:30:00-06:00",
-      "event": "Building Permits",
-      "impact": "Medium",
-      "actual": "",
-      "consensus": "1.310M",
-      "previous": "1.297M",
-      "tone": null,
-      "surprise": null,
-      "released": false
-     },
-     {
-      "time": "7:30 AM",
-      "ts": "2026-12-17T07:30:00-06:00",
-      "event": "Continuing Jobless Claims",
-      "impact": "High",
-      "actual": "",
-      "consensus": "",
-      "previous": "1,661K",
-      "tone": null,
-      "surprise": null,
-      "released": false
-     },
-     {
-      "time": "7:30 AM",
-      "ts": "2026-12-17T07:30:00-06:00",
-      "event": "Export Price Index",
-      "impact": "Medium",
-      "actual": "",
-      "consensus": "",
-      "previous": "1.1%",
-      "tone": null,
-      "surprise": null,
-      "released": false
-     },
-     {
-      "time": "7:30 AM",
-      "ts": "2026-12-17T07:30:00-06:00",
-      "event": "Housing Starts",
-      "impact": "Medium",
-      "actual": "",
-      "consensus": "1.260M",
-      "previous": "1.309M",
-      "tone": null,
-      "surprise": null,
-      "released": false
-     },
-     {
-      "time": "7:30 AM",
-      "ts": "2026-12-17T07:30:00-06:00",
-      "event": "Housing Starts",
-      "impact": "Medium",
-      "actual": "",
-      "consensus": "",
-      "previous": "9.9%",
-      "tone": null,
-      "surprise": null,
-      "released": false
-     },
-     {
-      "time": "7:30 AM",
-      "ts": "2026-12-17T07:30:00-06:00",
-      "event": "Import Price Index y/y",
-      "impact": "Medium",
-      "actual": "",
-      "consensus": "",
-      "previous": "8.1%",
-      "tone": null,
-      "surprise": null,
-      "released": false
-     },
-     {
-      "time": "7:30 AM",
-      "ts": "2026-12-17T07:30:00-06:00",
-      "event": "Import Price Index m/m",
-      "impact": "Medium",
-      "actual": "",
-      "consensus": "-0.4%",
-      "previous": "1.1%",
-      "tone": null,
-      "surprise": null,
-      "released": false
-     },
-     {
-      "time": "7:30 AM",
-      "ts": "2026-12-17T07:30:00-06:00",
-      "event": "Initial Jobless Claims",
-      "impact": "High",
-      "actual": "",
-      "consensus": "195K",
-      "previous": "193K",
-      "tone": null,
-      "surprise": null,
-      "released": false
-     },
-     {
-      "time": "7:30 AM",
-      "ts": "2026-12-17T07:30:00-06:00",
-      "event": "Philadelphia Fed Manufacturing Index",
-      "impact": "Medium",
-      "actual": "",
-      "consensus": "11.8",
-      "previous": "6.3",
-      "tone": null,
-      "surprise": null,
-      "released": false
-     },
-     {
-      "time": "7:30 AM",
-      "ts": "2026-12-17T07:30:00-06:00",
-      "event": "Philly Fed Business Conditions",
-      "impact": "Medium",
-      "actual": "",
-      "consensus": "",
-      "previous": "33.6",
-      "tone": null,
-      "surprise": null,
-      "released": false
-     },
-     {
-      "time": "7:30 AM",
-      "ts": "2026-12-17T07:30:00-06:00",
-      "event": "Philly Fed CAPEX Index",
-      "impact": "Medium",
-      "actual": "",
-      "consensus": "",
-      "previous": "18.90",
-      "tone": null,
-      "surprise": null,
-      "released": false
-     },
-     {
-      "time": "7:30 AM",
-      "ts": "2026-12-17T07:30:00-06:00",
-      "event": "Philly Fed Employment",
-      "impact": "Medium",
-      "actual": "",
-      "consensus": "",
-      "previous": "11.6",
-      "tone": null,
-      "surprise": null,
-      "released": false
-     },
-     {
-      "time": "7:30 AM",
-      "ts": "2026-12-17T07:30:00-06:00",
-      "event": "Philly Fed New Orders",
-      "impact": "Medium",
-      "actual": "",
-      "consensus": "",
-      "previous": "-0.4",
-      "tone": null,
-      "surprise": null,
-      "released": false
-     },
-     {
-      "time": "7:30 AM",
-      "ts": "2026-12-17T07:30:00-06:00",
-      "event": "Philly Fed Prices Paid",
-      "impact": "Medium",
-      "actual": "",
-      "consensus": "",
-      "previous": "58.20",
-      "tone": null,
-      "surprise": null,
-      "released": false
-     },
-     {
-      "time": "9:00 AM",
-      "ts": "2026-12-17T09:00:00-06:00",
-      "event": "Pending Home Sales",
-      "impact": "Medium",
-      "actual": "",
-      "consensus": "1.0%",
-      "previous": "-4.7%",
-      "tone": null,
-      "surprise": null,
-      "released": false
-     },
-     {
-      "time": "9:00 AM",
-      "ts": "2026-12-17T09:00:00-06:00",
-      "event": "Pending Home Sales Index",
-      "impact": "Medium",
-      "actual": "",
-      "consensus": "",
-      "previous": "63.0",
-      "tone": null,
-      "surprise": null,
-      "released": false
-     }
-    ]
+    "events": []
    },
    {
     "date": "2026-12-18",
@@ -665,11 +544,11 @@
   "next_high": {
    "time": "7:30 AM",
    "ts": "2026-12-15T07:30:00-06:00",
-   "event": "Core PPI m/m",
+   "event": "Core Retail Sales",
    "impact": "High",
    "actual": "",
-   "consensus": "0.2%",
-   "previous": "0.3%",
+   "consensus": "-0.1%",
+   "previous": "0.6%",
    "tone": null,
    "surprise": null,
    "released": false
@@ -681,7 +560,7 @@
    "url": "https://www.wsj.com/finance/stocks/u-s-futures-rise-ahead-of-inflation-data-fc906bb6?mod=rss_markets_main",
    "source": "WSJ",
    "time": "3:48 AM",
-   "age_min": 87,
+   "age_min": 102,
    "topic": "Inflation",
    "tone": "bullish",
    "outlets": [
@@ -689,131 +568,131 @@
     "Stocktwits",
     "WSJ"
    ],
-   "score": 5.87
+   "score": 5.69
+  },
+  {
+   "title": "Buy Bitcoin After a Fed Rate Hike? History Says Look Beyond the Fed.",
+   "url": "https://www.nasdaq.com/articles/buy-bitcoin-after-fed-rate-hike-history-says-look-beyond-fed",
+   "source": "Nasdaq",
+   "time": "4:50 AM",
+   "age_min": 40,
+   "topic": "Fed and rates",
+   "tone": "neutral",
+   "outlets": [
+    "Fox Business",
+    "Nasdaq",
+    "WSJ"
+   ],
+   "score": 4.69
   },
   {
    "title": "JPMorgan and Jefferies slash 2027 S&P 500 targets as Warsh\u2019s Fed clouds the outlook",
    "url": "https://www.marketwatch.com/story/jpmorgan-and-jefferies-slash-2027-s-p-500-targets-as-kevin-warshs-fed-clouds-the-outlook-1c541160",
    "source": "MarketWatch",
    "time": "4:23 AM",
-   "age_min": 52,
+   "age_min": 67,
    "topic": "Fed and rates",
    "tone": "bearish",
    "outlets": [
     "MarketWatch",
     "Reuters"
    ],
-   "score": 4.66
+   "score": 4.51
   },
   {
-   "title": "Fed Chair Kevin Warsh Just Gave Wall Street an Unmistakable 6-Word Clue on the Future of Interest Rates",
-   "url": "https://www.nasdaq.com/articles/fed-chair-kevin-warsh-just-gave-wall-street-unmistakable-6-word-clue-future-interest-rates",
-   "source": "Nasdaq",
-   "time": "3:26 AM",
-   "age_min": 109,
-   "topic": "Fed and rates",
+   "title": "Tesla shares rise as Musk's EV maker gets EU approval for assisted driving system",
+   "url": "https://www.cnbc.com/2026/12/15/tesla-eu-assisted-driving.html",
+   "source": "CNBC",
+   "time": "5:20 AM",
+   "age_min": 9,
+   "topic": "Megacap earnings",
    "tone": "bullish",
    "outlets": [
-    "Fox Business",
-    "Nasdaq"
+    "CNBC",
+    "MarketWatch"
    ],
-   "score": 3.6
+   "score": 3.76
   },
   {
    "title": "Global Bond Yields Fall as Investors Await Europe\u2019s Central-Bank Meetings",
    "url": "https://www.wsj.com/finance/investing/u-s-treasury-yields-trade-mixed-investors-wary-of-recession-signals-e878b3e4?mod=rss_markets_main",
    "source": "WSJ",
    "time": "4:53 AM",
-   "age_min": 22,
+   "age_min": 37,
    "topic": "Bonds and yields",
    "tone": "neutral",
    "outlets": [
     "Bloomberg",
     "WSJ"
    ],
-   "score": 3.48
+   "score": 3.37
   },
   {
    "title": "Western leaders confront Putin over Ukraine war at Trump\u2019s G20 summit",
    "url": "https://www.cnbc.com/2026/12/15/g20-summit-putin-trump-russia-ukraine-war.html",
    "source": "CNBC",
    "time": "4:15 AM",
-   "age_min": 59,
+   "age_min": 74,
    "topic": "Geopolitics",
    "tone": "bearish",
    "outlets": [
     "CNBC",
     "Mishtalk"
    ],
-   "score": 3.35
+   "score": 3.25
   },
   {
    "title": "Energy Shock, Fed\u2019s Hawkish Policy Shift Fuel Dollar Strength",
    "url": "https://www.wsj.com/finance/currencies/asian-currencies-consolidate-but-may-be-weighed-by-fed-rate-hike-expectations-7276e2d8?mod=rss_markets_main",
    "source": "WSJ",
    "time": "3:32 AM",
-   "age_min": 103,
+   "age_min": 118,
    "topic": "Fed and rates",
    "tone": "neutral",
    "outlets": [
     "WSJ"
    ],
-   "score": 3.25
+   "score": 3.15
   },
   {
-   "title": "Stock Market Today: Oracle Earnings Give Stock Futures a Lift",
-   "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-15-2026",
-   "source": "WSJ",
-   "time": "4:00 AM",
-   "age_min": 75,
-   "topic": "Megacap earnings",
-   "tone": "neutral",
-   "outlets": [
-    "WSJ",
-    "Yahoo Finance"
-   ],
-   "score": 3.0
-  },
-  {
-   "title": "Asian Stocks Fall as Fed Rate-Hike Concerns, AI Jitters Weigh",
-   "url": "https://www.wsj.com/finance/stocks/asian-stocks-fall-as-fed-rate-hike-concerns-ai-jitters-weigh-5725dd92?mod=rss_markets_main",
-   "source": "WSJ",
-   "time": "11:53 PM",
-   "age_min": 322,
+   "title": "DAX Slides On Central Bank Tightening Concerns, AI Trade Jitters",
+   "url": "https://www.nasdaq.com/articles/dax-slides-central-bank-tightening-concerns-ai-trade-jitters",
+   "source": "Nasdaq",
+   "time": "5:11 AM",
+   "age_min": 18,
    "topic": "Fed and rates",
    "tone": "bearish",
    "outlets": [
-    "Bloomberg",
-    "WSJ"
+    "Nasdaq"
    ],
-   "score": 2.86
+   "score": 3.13
   },
   {
-   "title": "Tesla stock rises as automaker says Europe okays assisted driving: markets live",
-   "url": "https://www.marketwatch.com/bulletins/redirect/go?g=41a7c149-e4c9-4fae-b551-0382a46d83db&mod=mw_rss_bulletins",
-   "source": "MarketWatch",
-   "time": "4:45 AM",
-   "age_min": 30,
-   "topic": "Megacap earnings",
-   "tone": "bullish",
-   "outlets": [
-    "MarketWatch"
-   ],
-   "score": 2.61
-  },
-  {
-   "title": "The Federal Reserve Just Raised Rates For the Second Time in 2026, and It Expects 2 More Hikes in 2027. Here\u2019s What History Says Happens Next.",
-   "url": "https://www.nasdaq.com/articles/federal-reserve-just-raised-rates-second-time-2026-and-it-expects-2-more-hikes-2027-heres",
-   "source": "Nasdaq",
-   "time": "3:55 AM",
-   "age_min": 80,
+   "title": "The Fed's Money Printer Is Back In Business",
+   "url": "https://seekingalpha.com/article/4977886-the-feds-money-printer-is-back-in-business?source=feed_tag_editors_picks",
+   "source": "Seeking Alpha",
+   "time": "5:15 AM",
+   "age_min": 15,
    "topic": "Fed and rates",
    "tone": "neutral",
    "outlets": [
-    "Nasdaq"
+    "Seeking Alpha"
    ],
-   "score": 2.54
+   "score": 2.62
+  },
+  {
+   "title": "If You Can't Beat The NIMBYs, Go Around Them: Trump Offers 47,000 Federal Acres For Data Centers; OpenAI Rents A Fracking Billionaire's Ranch",
+   "url": "https://www.zerohedge.com/markets/if-you-cant-beat-nimbys-go-around-them-trump-offers-47000-federal-acres-data-centers-openai",
+   "source": "ZeroHedge",
+   "time": "4:00 AM",
+   "age_min": 90,
+   "topic": "Fed and rates",
+   "tone": "bearish",
+   "outlets": [
+    "ZeroHedge"
+   ],
+   "score": 2.4
   }
  ],
- "news_pool": 229
+ "news_pool": 232
 }
