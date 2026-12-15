@@ -1,6 +1,6 @@
 {
- "asof": "2026-12-15T08:00-06:00",
- "asof_label": "8:00 AM CT",
+ "asof": "2026-12-15T08:15-06:00",
+ "asof_label": "8:15 AM CT",
  "calendar": {
   "days": [
    {
@@ -66,95 +66,55 @@
     "today": false,
     "past": true,
     "ok": true,
+    "events": []
+   },
+   {
+    "date": "2026-12-15",
+    "label": "Tue Dec 15",
+    "today": true,
+    "past": false,
+    "ok": true,
     "events": [
      {
-      "time": "6:00 AM",
-      "ts": "2026-12-14T06:00:00-06:00",
-      "event": "FOMC Member Bowman Speaks",
-      "impact": "Medium",
-      "actual": "",
-      "consensus": "",
-      "previous": "",
-      "tone": null,
-      "surprise": null,
-      "released": false
-     },
-     {
       "time": "7:30 AM",
-      "ts": "2026-12-14T07:30:00-06:00",
-      "event": "Core PPI m/m",
-      "impact": "High",
-      "actual": "",
-      "consensus": "0.2%",
-      "previous": "0.3%",
-      "tone": null,
-      "surprise": null,
-      "released": false
-     },
-     {
-      "time": "7:30 AM",
-      "ts": "2026-12-14T07:30:00-06:00",
-      "event": "Core PPI y/y",
-      "impact": "High",
-      "actual": "",
-      "consensus": "5.1%",
-      "previous": "5.0%",
-      "tone": null,
-      "surprise": null,
-      "released": false
-     },
-     {
-      "time": "7:30 AM",
-      "ts": "2026-12-14T07:30:00-06:00",
-      "event": "NY Empire State Manufacturing Index",
-      "impact": "Medium",
-      "actual": "",
-      "consensus": "10.40",
-      "previous": "7.80",
-      "tone": null,
-      "surprise": null,
-      "released": false
-     },
-     {
-      "time": "7:30 AM",
-      "ts": "2026-12-14T07:30:00-06:00",
-      "event": "PPI y/y",
-      "impact": "High",
-      "actual": "",
-      "consensus": "5.9%",
-      "previous": "6.5%",
-      "tone": null,
-      "surprise": null,
-      "released": false
-     },
-     {
-      "time": "7:30 AM",
-      "ts": "2026-12-14T07:30:00-06:00",
-      "event": "PPI m/m",
+      "ts": "2026-12-15T07:30:00-06:00",
+      "event": "Core Retail Sales",
       "impact": "High",
       "actual": "",
       "consensus": "-0.1%",
-      "previous": "0.3%",
+      "previous": "0.6%",
       "tone": null,
       "surprise": null,
       "released": false
      },
      {
       "time": "7:30 AM",
-      "ts": "2026-12-14T07:30:00-06:00",
-      "event": "PPI ex. Food/Energy/Transport y/y",
+      "ts": "2026-12-15T07:30:00-06:00",
+      "event": "Retail Sales y/y",
       "impact": "High",
       "actual": "",
       "consensus": "",
-      "previous": "4.9%",
+      "previous": "6.82%",
       "tone": null,
       "surprise": null,
       "released": false
      },
      {
       "time": "7:30 AM",
-      "ts": "2026-12-14T07:30:00-06:00",
-      "event": "PPI ex. Food/Energy/Transport m/m",
+      "ts": "2026-12-15T07:30:00-06:00",
+      "event": "Retail Sales m/m",
+      "impact": "High",
+      "actual": "",
+      "consensus": "0.0%",
+      "previous": "0.2%",
+      "tone": null,
+      "surprise": null,
+      "released": false
+     },
+     {
+      "time": "7:30 AM",
+      "ts": "2026-12-15T07:30:00-06:00",
+      "event": "Retail Sales Ex Gas/Autos",
       "impact": "High",
       "actual": "",
       "consensus": "",
@@ -164,8 +124,8 @@
       "released": false
      },
      {
-      "time": "9:00 AM",
-      "ts": "2026-12-14T09:00:00-06:00",
+      "time": "8:00 AM",
+      "ts": "2026-12-15T08:00:00-06:00",
       "event": "FOMC Member Bowman Speaks",
       "impact": "Medium",
       "actual": "",
@@ -176,26 +136,90 @@
       "released": false
      },
      {
-      "time": "12:15 PM",
-      "ts": "2026-12-14T12:15:00-06:00",
-      "event": "FOMC Member Williams Speaks",
+      "time": "8:15 AM",
+      "ts": "2026-12-15T08:15:00-06:00",
+      "event": "Industrial Production m/m",
+      "impact": "Medium",
+      "actual": "",
+      "consensus": "0.1%",
+      "previous": "-0.4%",
+      "tone": null,
+      "surprise": null,
+      "released": false
+     },
+     {
+      "time": "8:15 AM",
+      "ts": "2026-12-15T08:15:00-06:00",
+      "event": "Industrial Production y/y",
       "impact": "Medium",
       "actual": "",
       "consensus": "",
-      "previous": "",
+      "previous": "1.70%",
+      "tone": null,
+      "surprise": null,
+      "released": false
+     },
+     {
+      "time": "8:45 AM",
+      "ts": "2026-12-15T08:45:00-06:00",
+      "event": "S&P Global Manufacturing PMI",
+      "impact": "Medium",
+      "actual": "",
+      "consensus": "54.0",
+      "previous": "53.8",
+      "tone": null,
+      "surprise": null,
+      "released": false
+     },
+     {
+      "time": "8:45 AM",
+      "ts": "2026-12-15T08:45:00-06:00",
+      "event": "S&P Global Composite PMI",
+      "impact": "Medium",
+      "actual": "",
+      "consensus": "",
+      "previous": "53.7",
+      "tone": null,
+      "surprise": null,
+      "released": false
+     },
+     {
+      "time": "8:45 AM",
+      "ts": "2026-12-15T08:45:00-06:00",
+      "event": "S&P Global Services PMI",
+      "impact": "Medium",
+      "actual": "",
+      "consensus": "54.4",
+      "previous": "53.8",
+      "tone": null,
+      "surprise": null,
+      "released": false
+     },
+     {
+      "time": "9:00 AM",
+      "ts": "2026-12-15T09:00:00-06:00",
+      "event": "Business Inventories",
+      "impact": "Medium",
+      "actual": "",
+      "consensus": "0.7%",
+      "previous": "0.5%",
+      "tone": null,
+      "surprise": null,
+      "released": false
+     },
+     {
+      "time": "9:30 AM",
+      "ts": "2026-12-15T09:30:00-06:00",
+      "event": "Crude Oil Inventories",
+      "impact": "Medium",
+      "actual": "",
+      "consensus": "-0.700M",
+      "previous": "2.360M",
       "tone": null,
       "surprise": null,
       "released": false
      }
     ]
-   },
-   {
-    "date": "2026-12-15",
-    "label": "Tue Dec 15",
-    "today": true,
-    "past": false,
-    "ok": true,
-    "events": []
    },
    {
     "date": "2026-12-16",
@@ -569,68 +593,7 @@
     "today": false,
     "past": false,
     "ok": true,
-    "events": [
-     {
-      "time": "9:00 AM",
-      "ts": "2026-12-18T09:00:00-06:00",
-      "event": "Michigan 1-Year Inflation Expectations",
-      "impact": "High",
-      "actual": "",
-      "consensus": "3.5%",
-      "previous": "3.5%",
-      "tone": null,
-      "surprise": null,
-      "released": false
-     },
-     {
-      "time": "9:00 AM",
-      "ts": "2026-12-18T09:00:00-06:00",
-      "event": "Michigan 5-Year Inflation Expectations",
-      "impact": "High",
-      "actual": "",
-      "consensus": "3.2%",
-      "previous": "3.2%",
-      "tone": null,
-      "surprise": null,
-      "released": false
-     },
-     {
-      "time": "9:00 AM",
-      "ts": "2026-12-18T09:00:00-06:00",
-      "event": "Michigan Consumer Expectations",
-      "impact": "High",
-      "actual": "",
-      "consensus": "58.8",
-      "previous": "58.8",
-      "tone": null,
-      "surprise": null,
-      "released": false
-     },
-     {
-      "time": "9:00 AM",
-      "ts": "2026-12-18T09:00:00-06:00",
-      "event": "Michigan Consumer Sentiment",
-      "impact": "High",
-      "actual": "",
-      "consensus": "55.7",
-      "previous": "55.7",
-      "tone": null,
-      "surprise": null,
-      "released": false
-     },
-     {
-      "time": "9:00 AM",
-      "ts": "2026-12-18T09:00:00-06:00",
-      "event": "Michigan Current Conditions",
-      "impact": "High",
-      "actual": "",
-      "consensus": "50.8",
-      "previous": "50.8",
-      "tone": null,
-      "surprise": null,
-      "released": false
-     }
-    ]
+    "events": []
    },
    {
     "date": "2026-12-21",
@@ -677,68 +640,11 @@
  },
  "news": [
   {
-   "title": "US Stock Futures Rise as Oracle Boosts AI Trade Optimism",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-15/us-stock-futures-rise-as-oracle-boosts-ai-trade-optimism",
-   "source": "Bloomberg",
-   "time": "6:57 AM",
-   "age_min": 63,
-   "topic": "Growth",
-   "tone": "bullish",
-   "outlets": [
-    "Bloomberg",
-    "CNBC",
-    "ZeroHedge"
-   ],
-   "score": 5.78
-  },
-  {
-   "title": "US Futures Hold Gains as Traders Assess PPI Data: Markets Wrap",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-14/stock-market-today-dow-s-p-live-updates",
-   "source": "Bloomberg",
-   "time": "7:52 AM",
-   "age_min": 8,
-   "topic": "Inflation",
-   "tone": "bullish",
-   "outlets": [
-    "Bloomberg",
-    "Yahoo Finance"
-   ],
-   "score": 5.56
-  },
-  {
-   "title": "U.S. Futures Rise Ahead of Inflation Data",
-   "url": "https://www.wsj.com/finance/stocks/u-s-futures-rise-ahead-of-inflation-data-fc906bb6?mod=rss_markets_main",
-   "source": "WSJ",
-   "time": "7:45 AM",
-   "age_min": 15,
-   "topic": "Inflation",
-   "tone": "bullish",
-   "outlets": [
-    "WSJ",
-    "Yahoo Finance"
-   ],
-   "score": 5.42
-  },
-  {
-   "title": "Wholesale prices fell in November, but inflation isn\u2019t getting any better",
-   "url": "https://www.marketwatch.com/bulletins/redirect/go?g=1607abd5-1758-4099-b3ef-d8a0eff0a4c9&mod=mw_rss_bulletins",
-   "source": "MarketWatch",
-   "time": "7:40 AM",
-   "age_min": 20,
-   "topic": "Inflation",
-   "tone": "bullish",
-   "outlets": [
-    "CNBC",
-    "MarketWatch"
-   ],
-   "score": 5.35
-  },
-  {
-   "title": "Stock Market Today: Dow Rises Ahead Of Critical Inflation Report; Oracle Jumps On Earnings News (Live Coverage)",
+   "title": "Stock Market Today: Dow Rises After Surprise Inflation Report; Oracle Jumps On Earnings News (Live Coverage)",
    "url": "https://finance.yahoo.com/m/01175a71-c07d-3d2c-a49f-db8f8b48aa0d/stock-market-today%3A-dow-rises.html?.tsrc=rss",
    "source": "Yahoo Finance",
-   "time": "7:00 AM",
-   "age_min": 60,
+   "time": "7:51 AM",
+   "age_min": 24,
    "topic": "Inflation",
    "tone": "bullish",
    "outlets": [
@@ -746,75 +652,132 @@
     "MarketWatch",
     "Yahoo Finance"
    ],
-   "score": 4.81
+   "score": 5.66
   },
   {
-   "title": "The Contrarian Case for Investing in Bitcoin, Regardless of Further Fed Rate Hikes",
-   "url": "https://www.nasdaq.com/articles/contrarian-case-investing-bitcoin-regardless-further-fed-rate-hikes",
-   "source": "Nasdaq",
-   "time": "7:04 AM",
-   "age_min": 56,
-   "topic": "Fed and rates",
-   "tone": "neutral",
+   "title": "US Stock Futures Rise as Oracle Boosts AI Trade Optimism",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-15/us-stock-futures-rise-as-oracle-boosts-ai-trade-optimism",
+   "source": "Bloomberg",
+   "time": "6:57 AM",
+   "age_min": 78,
+   "topic": "Growth",
+   "tone": "bullish",
+   "outlets": [
+    "Bloomberg",
+    "CNBC",
+    "ZeroHedge"
+   ],
+   "score": 5.61
+  },
+  {
+   "title": "US Futures Hold Gains as Traders Assess PPI Data: Markets Wrap",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-14/stock-market-today-dow-s-p-live-updates",
+   "source": "Bloomberg",
+   "time": "7:52 AM",
+   "age_min": 23,
+   "topic": "Inflation",
+   "tone": "bullish",
+   "outlets": [
+    "Bloomberg",
+    "Yahoo Finance"
+   ],
+   "score": 5.39
+  },
+  {
+   "title": "U.S. Futures Rise Ahead of Inflation Data",
+   "url": "https://www.wsj.com/finance/stocks/u-s-futures-rise-ahead-of-inflation-data-fc906bb6?mod=rss_markets_main",
+   "source": "WSJ",
+   "time": "7:45 AM",
+   "age_min": 30,
+   "topic": "Inflation",
+   "tone": "bullish",
+   "outlets": [
+    "WSJ",
+    "Yahoo Finance"
+   ],
+   "score": 5.25
+  },
+  {
+   "title": "Wholesale prices fell in November, but inflation isn\u2019t getting any better",
+   "url": "https://www.marketwatch.com/bulletins/redirect/go?g=1607abd5-1758-4099-b3ef-d8a0eff0a4c9&mod=mw_rss_bulletins",
+   "source": "MarketWatch",
+   "time": "7:40 AM",
+   "age_min": 35,
+   "topic": "Inflation",
+   "tone": "bullish",
    "outlets": [
     "CNBC",
-    "Nasdaq"
+    "MarketWatch"
    ],
-   "score": 3.6
+   "score": 5.18
+  },
+  {
+   "title": "Canada inflation cools to 2.4%, boosting odds of a rate hike pause \u2014 for now",
+   "url": "https://www.cnbc.com/2026/12/15/canada-inflation-bank-of-canada-interest-rates.html",
+   "source": "CNBC",
+   "time": "7:43 AM",
+   "age_min": 31,
+   "topic": "Fed and rates",
+   "tone": "bullish",
+   "outlets": [
+    "CNBC",
+    "ZeroHedge"
+   ],
+   "score": 5.11
   },
   {
    "title": "Tesla shares rise as Musk's EV maker gets EU approval for assisted driving system",
    "url": "https://www.cnbc.com/2026/12/15/tesla-eu-assisted-driving.html",
    "source": "CNBC",
    "time": "7:20 AM",
-   "age_min": 39,
+   "age_min": 54,
    "topic": "Megacap earnings",
    "tone": "bullish",
    "outlets": [
     "CNBC",
     "MarketWatch"
    ],
-   "score": 3.54
+   "score": 3.43
   },
   {
    "title": "Australian central bank sells almost half its gold reserves as U.S. dollar strength weighs",
    "url": "https://www.cnbc.com/2026/12/15/australia-central-bank-gold-sale.html",
    "source": "CNBC",
    "time": "6:45 AM",
-   "age_min": 75,
+   "age_min": 90,
    "topic": "Fed and rates",
    "tone": "bullish",
    "outlets": [
     "CNBC"
    ],
-   "score": 3.46
+   "score": 3.35
+  },
+  {
+   "title": "The economy isn't doing Main Street many favors",
+   "url": "https://www.cnbc.com/2026/12/15/us-economic-growth-wages-small-business.html",
+   "source": "CNBC",
+   "time": "8:11 AM",
+   "age_min": 4,
+   "topic": "Growth",
+   "tone": "bullish",
+   "outlets": [
+    "CNBC"
+   ],
+   "score": 3.16
   },
   {
    "title": "Apple starts shipping first U.S.-made Mac minis from Houston",
    "url": "https://www.cnbc.com/2026/12/15/apple-starts-shipping-first-us-made-mac-minis-from-houston.html",
    "source": "CNBC",
    "time": "7:40 AM",
-   "age_min": 19,
+   "age_min": 34,
    "topic": "Megacap earnings",
    "tone": "neutral",
    "outlets": [
     "CNBC",
     "Nasdaq"
    ],
-   "score": 3.11
-  },
-  {
-   "title": "Rate-Hike Odds Jump As Core PPI Prints Hot - Soaring AI Costs Offset Energy Deflation",
-   "url": "https://www.zerohedge.com/markets/rate-hike-odds-jump-core-ppi-prints-hot-soaring-ai-costs-offset-energy-deflation",
-   "source": "ZeroHedge",
-   "time": "7:45 AM",
-   "age_min": 15,
-   "topic": "Inflation",
-   "tone": "bullish",
-   "outlets": [
-    "ZeroHedge"
-   ],
-   "score": 2.88
+   "score": 3.01
   }
  ],
  "news_pool": 238
