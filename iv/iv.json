@@ -1,36 +1,36 @@
 {
  "session": "closed",
  "session_label": "Market closed \u00b7 prior close",
- "asof": "2026-12-15T08:00-06:00",
- "asof_label": "8:00 AM CT",
+ "asof": "2026-12-15T08:15-06:00",
+ "asof_label": "8:15 AM CT",
  "session_date": "2026-12-15",
  "regime": {
   "head": "Elevated \u00b7 options leaning rich",
-  "text": "VIX at 23.5 is high and the curve is in contango. The last month moved more than options now price (gauge 1), but the forecast expects 18.2 for next month, so options charge about 5 points more than expected movement (gauge 2). Leaning rich: a modest edge for sellers on average; size for the risk of another spike."
+  "text": "VIX at 23.5 is high and the curve is in contango. The last month moved more than options now price (gauge 1), but the forecast expects 18.1 for next month, so options charge about 5 points more than expected movement (gauge 2). Leaning rich: a modest edge for sellers on average; size for the risk of another spike."
  },
  "market": {
-  "vix": 23.54,
+  "vix": 23.48,
   "vix_prev": 24.61,
   "vix_rank": 45,
   "vix_pctl": 86,
-  "ratio": 0.939,
+  "ratio": 0.937,
   "skew": 143.6,
   "vvix": 105.1,
-  "spy_skew25": 5.5,
+  "spy_skew25": 5.1,
   "rate": 4.28,
   "vix_band": "High",
   "vix_rank_band": "High"
  },
  "gauges": {
-  "g1": -4.2,
+  "g1": -4.3,
   "g1_band": "Low",
   "g1_cuts": [
    2.6,
    5.6
   ],
   "hv20": 27.8,
-  "vix": 23.54,
-  "forecast": 18.2,
+  "vix": 23.48,
+  "forecast": 18.1,
   "g2": 5.4,
   "g2_pctl": 79,
   "g2_score": 8.1,
@@ -47,7 +47,7 @@
   {
    "name": "VIX",
    "days": 30,
-   "value": 23.54,
+   "value": 23.48,
    "prev": 24.61
   },
   {
@@ -74,21 +74,21 @@
    "hv": 27.8,
    "tag": "close",
    "curve": "Flat",
-   "idx": 23.54,
+   "idx": 23.48,
    "rank": 45,
    "pctl": 86,
    "rank_src": "VIX 1y",
    "spread": -7.2,
    "g": {
-    "g1": -4.2,
+    "g1": -4.3,
     "g1_band": "Low",
     "g1_cuts": [
      2.6,
      5.6
     ],
     "hv20": 27.8,
-    "vix": 23.54,
-    "forecast": 18.2,
+    "vix": 23.48,
+    "forecast": 18.1,
     "g2": 5.4,
     "g2_pctl": 79,
     "g2_score": 8.1,
@@ -118,7 +118,7 @@
    "name": "Nasdaq-100",
    "src": "VXN",
    "price": 631.8,
-   "iv": 28.5,
+   "iv": 28.2,
    "iv90": 27.8,
    "hv": 41.9,
    "tag": "close",
@@ -127,7 +127,7 @@
    "rank": 52,
    "pctl": 93,
    "rank_src": "VXN 1y",
-   "spread": -13.3,
+   "spread": -13.6,
    "g": {
     "g1": -10.1,
     "g1_band": "Low",
@@ -148,36 +148,36 @@
    "signal": "Sell premium",
    "moves": {
     "d": [
-     11.34,
-     1.8
+     11.22,
+     1.78
     ],
     "w": [
-     25.36,
-     4.01
+     25.1,
+     3.97
     ],
     "m": [
-     51.98,
-     8.23
+     51.43,
+     8.14
     ]
    },
-   "week": 25.36
+   "week": 25.1
   },
   {
    "sym": "IWM",
    "name": "Russell 2000",
    "src": "option chain",
    "price": 260.92,
-   "iv": 21.9,
-   "iv90": 22.0,
+   "iv": 21.8,
+   "iv90": 22.1,
    "hv": 25.0,
    "tag": "close",
    "curve": "Flat",
    "rank": null,
    "pctl": null,
    "rank_src": "building history 0/60",
-   "spread": -3.1,
+   "spread": -3.2,
    "g": {
-    "g1": -3.1,
+    "g1": -3.2,
     "g1_band": "Low",
     "g1_cuts": [
      2.5,
@@ -190,19 +190,19 @@
    "signal": "Neutral",
    "moves": {
     "d": [
-     3.6,
-     1.38
+     3.58,
+     1.37
     ],
     "w": [
-     8.05,
-     3.08
+     8.01,
+     3.07
     ],
     "m": [
-     16.5,
-     6.32
+     16.42,
+     6.29
     ]
    },
-   "week": 8.05
+   "week": 8.01
   },
   {
    "sym": "TLT",
@@ -258,7 +258,7 @@
    "name": "Gold",
    "src": "GVZ",
    "price": 335.36,
-   "iv": 27.4,
+   "iv": 27.0,
    "iv90": 26.7,
    "hv": 32.9,
    "tag": "close",
@@ -267,7 +267,7 @@
    "rank": 40,
    "pctl": 78,
    "rank_src": "GVZ 1y",
-   "spread": -5.5,
+   "spread": -5.9,
    "g": {
     "g1": -2.4,
     "g1_band": "Low",
@@ -288,19 +288,19 @@
    "signal": "Sell premium",
    "moves": {
     "d": [
-     5.79,
-     1.73
+     5.7,
+     1.7
     ],
     "w": [
-     12.94,
-     3.86
+     12.75,
+     3.8
     ],
     "m": [
-     26.53,
-     7.91
+     26.14,
+     7.79
     ]
    },
-   "week": 12.94
+   "week": 12.75
   },
   {
    "sym": "XLF",
@@ -609,7 +609,7 @@
    "label": "Wed Dec 16",
    "time": "7:30 AM",
    "event": "Core Retail Sales \u00b7 Retail Sales",
-   "move": 1.85,
+   "move": 1.88,
    "exp": "2026-12-16"
   },
   {
@@ -617,7 +617,7 @@
    "label": "Thu Dec 17",
    "time": "7:30 AM",
    "event": "Continuing Jobless Claims \u00b7 Initial Jobless Claims",
-   "move": 1.31,
+   "move": 1.3,
    "exp": "2026-12-17"
   },
   {
@@ -625,7 +625,7 @@
    "label": "Fri Dec 18",
    "time": "9:00 AM",
    "event": "Michigan 1-Year Inflation Expectations \u00b7 Michigan 5-Year Inflation Expectations",
-   "move": 1.37,
+   "move": 1.33,
    "exp": "2026-12-18"
   }
  ],
@@ -636,9 +636,9 @@
    "days": 43,
    "time": "after close",
    "avg_move": 5.42,
-   "move": 6.17,
+   "move": 5.82,
    "front_iv": 53.8,
-   "back_iv": 51.8,
+   "back_iv": 52.1,
    "exp": "2027-01-29",
    "method": "event"
   },
@@ -648,9 +648,9 @@
    "days": 43,
    "time": "after close",
    "avg_move": 7.78,
-   "move": 6.24,
-   "front_iv": 48.7,
-   "back_iv": 47.8,
+   "move": 6.12,
+   "front_iv": 48.6,
+   "back_iv": 47.6,
    "exp": "2027-01-29",
    "method": "event"
   },
@@ -660,9 +660,9 @@
    "days": 43,
    "time": "after close",
    "avg_move": 6.28,
-   "move": 5.31,
-   "front_iv": 41.6,
-   "back_iv": 40.9,
+   "move": 5.47,
+   "front_iv": 41.7,
+   "back_iv": 40.8,
    "exp": "2027-01-29",
    "method": "event"
   },
@@ -672,8 +672,8 @@
    "days": 44,
    "time": "after close",
    "avg_move": 2.53,
-   "move": 3.38,
-   "front_iv": 28.3,
+   "move": 3.26,
+   "front_iv": 28.2,
    "back_iv": 28.7,
    "exp": "2027-01-29",
    "method": "event"
