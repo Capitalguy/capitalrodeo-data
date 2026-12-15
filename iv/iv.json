@@ -1,19 +1,19 @@
 {
  "session": "closed",
  "session_label": "Market closed \u00b7 prior close",
- "asof": "2026-12-15T04:45-06:00",
- "asof_label": "4:45 AM CT",
+ "asof": "2026-12-15T05:00-06:00",
+ "asof_label": "5:00 AM CT",
  "session_date": "2026-12-15",
  "regime": {
-  "head": "Elevated \u00b7 options leaning rich",
-  "text": "VIX at 23.9 is high and the curve is in contango. The last month moved more than options now price (gauge 1), but the forecast expects 18.4 for next month, so options charge about 6 points more than expected movement (gauge 2). Leaning rich: a modest edge for sellers on average; size for the risk of another spike."
+  "head": "Elevated \u00b7 options rich",
+  "text": "VIX at 24.1 is high and the curve is in contango. The last month moved more than options now price (gauge 1), but the forecast expects 18.6 for next month, so options charge about 6 points more than expected movement (gauge 2). Options are rich: sellers have the clearest edge on average; size for the risk of another spike."
  },
  "market": {
-  "vix": 23.92,
+  "vix": 24.13,
   "vix_prev": 24.61,
-  "vix_rank": 47,
+  "vix_rank": 48,
   "vix_pctl": 88,
-  "ratio": 0.955,
+  "ratio": 0.963,
   "skew": 143.6,
   "vvix": 105.1,
   "spy_skew25": 6.9,
@@ -22,18 +22,18 @@
   "vix_rank_band": "High"
  },
  "gauges": {
-  "g1": -3.9,
+  "g1": -3.7,
   "g1_band": "Low",
   "g1_cuts": [
    2.6,
    5.6
   ],
   "hv20": 27.8,
-  "vix": 23.92,
-  "forecast": 18.4,
+  "vix": 24.13,
+  "forecast": 18.6,
   "g2": 5.5,
-  "g2_pctl": 80,
-  "g2_score": 8.2,
+  "g2_pctl": 81,
+  "g2_score": 8.3,
   "g2_band": "Rich",
   "basis": "VIX"
  },
@@ -47,7 +47,7 @@
   {
    "name": "VIX",
    "days": 30,
-   "value": 23.92,
+   "value": 24.13,
    "prev": 24.61
   },
   {
@@ -74,29 +74,29 @@
    "hv": 27.8,
    "tag": "close",
    "curve": "Flat",
-   "idx": 23.92,
-   "rank": 47,
+   "idx": 24.13,
+   "rank": 48,
    "pctl": 88,
    "rank_src": "VIX 1y",
    "spread": -6.7,
    "g": {
-    "g1": -3.9,
+    "g1": -3.7,
     "g1_band": "Low",
     "g1_cuts": [
      2.6,
      5.6
     ],
     "hv20": 27.8,
-    "vix": 23.92,
-    "forecast": 18.4,
+    "vix": 24.13,
+    "forecast": 18.6,
     "g2": 5.5,
-    "g2_pctl": 80,
-    "g2_score": 8.2,
+    "g2_pctl": 81,
+    "g2_score": 8.3,
     "g2_band": "Rich",
     "basis": "VIX"
    },
    "rank_band": "High",
-   "signal": "Neutral",
+   "signal": "Sell premium",
    "moves": {
     "d": [
      9.27,
@@ -627,6 +627,14 @@
    "event": "Continuing Jobless Claims \u00b7 Initial Jobless Claims",
    "move": 1.38,
    "exp": "2026-12-17"
+  },
+  {
+   "date": "2026-12-18",
+   "label": "Fri Dec 18",
+   "time": "9:00 AM",
+   "event": "Michigan 1-Year Inflation Expectations \u00b7 Michigan 5-Year Inflation Expectations",
+   "move": 1.51,
+   "exp": "2026-12-18"
   }
  ],
  "earnings": [
