@@ -1,6 +1,6 @@
 {
- "asof": "2026-12-15T03:45-06:00",
- "asof_label": "3:45 AM CT",
+ "asof": "2026-12-15T04:00-06:00",
+ "asof_label": "4:00 AM CT",
  "calendar": {
   "days": [
    {
@@ -569,68 +569,7 @@
     "today": false,
     "past": false,
     "ok": true,
-    "events": [
-     {
-      "time": "9:00 AM",
-      "ts": "2026-12-18T09:00:00-06:00",
-      "event": "Michigan 1-Year Inflation Expectations",
-      "impact": "High",
-      "actual": "",
-      "consensus": "3.5%",
-      "previous": "3.5%",
-      "tone": null,
-      "surprise": null,
-      "released": false
-     },
-     {
-      "time": "9:00 AM",
-      "ts": "2026-12-18T09:00:00-06:00",
-      "event": "Michigan 5-Year Inflation Expectations",
-      "impact": "High",
-      "actual": "",
-      "consensus": "3.2%",
-      "previous": "3.2%",
-      "tone": null,
-      "surprise": null,
-      "released": false
-     },
-     {
-      "time": "9:00 AM",
-      "ts": "2026-12-18T09:00:00-06:00",
-      "event": "Michigan Consumer Expectations",
-      "impact": "High",
-      "actual": "",
-      "consensus": "58.8",
-      "previous": "58.8",
-      "tone": null,
-      "surprise": null,
-      "released": false
-     },
-     {
-      "time": "9:00 AM",
-      "ts": "2026-12-18T09:00:00-06:00",
-      "event": "Michigan Consumer Sentiment",
-      "impact": "High",
-      "actual": "",
-      "consensus": "55.7",
-      "previous": "55.7",
-      "tone": null,
-      "surprise": null,
-      "released": false
-     },
-     {
-      "time": "9:00 AM",
-      "ts": "2026-12-18T09:00:00-06:00",
-      "event": "Michigan Current Conditions",
-      "impact": "High",
-      "actual": "",
-      "consensus": "50.8",
-      "previous": "50.8",
-      "tone": null,
-      "surprise": null,
-      "released": false
-     }
-    ]
+    "events": []
    },
    {
     "date": "2026-12-21",
@@ -646,20 +585,7 @@
     "today": false,
     "past": false,
     "ok": true,
-    "events": [
-     {
-      "time": "9:00 AM",
-      "ts": "2026-12-22T09:00:00-06:00",
-      "event": "CB Consumer Confidence",
-      "impact": "Medium",
-      "actual": "",
-      "consensus": "",
-      "previous": "103.3",
-      "tone": null,
-      "surprise": null,
-      "released": false
-     }
-    ]
+    "events": []
    }
   ],
   "next_high": {
@@ -677,140 +603,141 @@
  },
  "news": [
   {
-   "title": "Oracle cloud sales jump; PPI ahead; Bitcoin drops - what\u2019s moving markets",
-   "url": "https://finance.yahoo.com/markets/articles/oracle-cloud-sales-jump-ppi-093200714.html?.tsrc=rss",
-   "source": "Yahoo Finance",
-   "time": "3:32 AM",
-   "age_min": 13,
+   "title": "U.S. Futures Rise Ahead of Inflation Data",
+   "url": "https://www.wsj.com/finance/stocks/u-s-futures-rise-ahead-of-inflation-data-fc906bb6?mod=rss_markets_main",
+   "source": "WSJ",
+   "time": "3:48 AM",
+   "age_min": 12,
    "topic": "Inflation",
-   "tone": "neutral",
+   "tone": "bullish",
    "outlets": [
-    "MarketWatch",
     "Stocktwits",
-    "Yahoo Finance"
+    "WSJ"
    ],
-   "score": 5.02
+   "score": 5.45
   },
   {
    "title": "Fed Chair Kevin Warsh Just Gave Wall Street an Unmistakable 6-Word Clue on the Future of Interest Rates",
    "url": "https://www.nasdaq.com/articles/fed-chair-kevin-warsh-just-gave-wall-street-unmistakable-6-word-clue-future-interest-rates",
    "source": "Nasdaq",
    "time": "3:26 AM",
-   "age_min": 19,
+   "age_min": 34,
    "topic": "Fed and rates",
    "tone": "bullish",
    "outlets": [
     "Fox Business",
     "Nasdaq"
    ],
-   "score": 4.34
+   "score": 4.2
+  },
+  {
+   "title": "Oracle cloud sales jump; PPI ahead; Bitcoin drops - what\u2019s moving markets",
+   "url": "https://finance.yahoo.com/markets/articles/oracle-cloud-sales-jump-ppi-093200714.html?.tsrc=rss",
+   "source": "Yahoo Finance",
+   "time": "3:32 AM",
+   "age_min": 28,
+   "topic": "Inflation",
+   "tone": "neutral",
+   "outlets": [
+    "MarketWatch",
+    "Yahoo Finance"
+   ],
+   "score": 3.87
   },
   {
    "title": "Energy Shock, Fed\u2019s Hawkish Policy Shift Fuel Dollar Strength",
    "url": "https://www.wsj.com/finance/currencies/asian-currencies-consolidate-but-may-be-weighed-by-fed-rate-hike-expectations-7276e2d8?mod=rss_markets_main",
    "source": "WSJ",
    "time": "3:32 AM",
-   "age_min": 13,
+   "age_min": 28,
    "topic": "Fed and rates",
    "tone": "neutral",
    "outlets": [
     "WSJ"
    ],
-   "score": 3.91
+   "score": 3.79
   },
   {
    "title": "Western leaders confront Putin over Ukraine war at Trump\u2019s G20 summit",
    "url": "https://www.cnbc.com/2026/12/15/g20-summit-putin-trump-russia-ukraine-war.html",
    "source": "CNBC",
-   "time": "3:41 AM",
-   "age_min": 3,
+   "time": "3:50 AM",
+   "age_min": 9,
    "topic": "Geopolitics",
    "tone": "bearish",
    "outlets": [
     "CNBC",
     "Mishtalk"
    ],
-   "score": 3.76
+   "score": 3.71
   },
   {
-   "title": "Gold Rises Ahead of U.S. Inflation Data",
-   "url": "https://www.wsj.com/finance/commodities-futures/gold-edges-higher-despite-dollar-pressure-7923f411?mod=rss_markets_main",
+   "title": "Stock Market Today: Oracle Earnings Give Stock Futures a Lift",
+   "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-15-2026?mod=rss_markets_main",
    "source": "WSJ",
-   "time": "2:34 AM",
-   "age_min": 71,
-   "topic": "Inflation",
-   "tone": "bullish",
+   "time": "3:54 AM",
+   "age_min": 6,
+   "topic": "Megacap earnings",
+   "tone": "neutral",
    "outlets": [
-    "WSJ"
+    "WSJ",
+    "Yahoo Finance"
    ],
-   "score": 3.57
+   "score": 3.46
   },
   {
    "title": "Asian Stocks Fall as Fed Rate-Hike Concerns, AI Jitters Weigh",
    "url": "https://www.wsj.com/finance/stocks/asian-stocks-fall-as-fed-rate-hike-concerns-ai-jitters-weigh-5725dd92?mod=rss_markets_main",
    "source": "WSJ",
    "time": "11:53 PM",
-   "age_min": 232,
+   "age_min": 247,
    "topic": "Fed and rates",
    "tone": "bearish",
    "outlets": [
     "Bloomberg",
     "WSJ"
    ],
-   "score": 3.45
+   "score": 3.34
   },
   {
    "title": "Treasury yields steady as traders brace for wholesale inflation data",
    "url": "https://www.cnbc.com/2026/12/15/treasury-yields-wholesale-inflation-data.html",
    "source": "CNBC",
    "time": "1:26 AM",
-   "age_min": 139,
+   "age_min": 154,
    "topic": "Inflation",
    "tone": "bullish",
    "outlets": [
     "CNBC"
    ],
-   "score": 2.83
+   "score": 2.74
   },
   {
    "title": "Trump touts $500 billion India trade deal as 'one of the biggest ever.' Here are 3 big takeaways",
    "url": "https://www.cnbc.com/2026/12/15/india-us-trade-g20-trump-modi.html",
    "source": "CNBC",
    "time": "2:33 AM",
-   "age_min": 71,
+   "age_min": 86,
    "topic": "Trade and tariffs",
    "tone": "neutral",
    "outlets": [
     "CNBC",
     "Reuters"
    ],
-   "score": 2.81
+   "score": 2.72
   },
   {
    "title": "U.S. Treasury Yields Trade Mixed, Investors Wary of Recession Signals",
    "url": "https://www.wsj.com/finance/investing/u-s-treasury-yields-trade-mixed-investors-wary-of-recession-signals-e878b3e4?mod=rss_markets_main",
    "source": "WSJ",
    "time": "1:42 AM",
-   "age_min": 123,
+   "age_min": 138,
    "topic": "Growth",
    "tone": "bearish",
    "outlets": [
     "WSJ"
    ],
-   "score": 2.7
-  },
-  {
-   "title": "Nvidia shares erase all gains since Jensen Huang returned as CEO",
-   "url": "https://www.cnbc.com/2026/12/15/nvidia-stock-jensen-huang-return.html",
-   "source": "CNBC",
-   "time": "3:10 AM",
-   "age_min": 34,
-   "topic": "Megacap earnings",
-   "tone": "bullish",
-   "outlets": [
-    "CNBC"
-   ],
-   "score": 2.53
+   "score": 2.62
   }
  ],
  "news_pool": 230
