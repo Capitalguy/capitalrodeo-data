@@ -1,6 +1,6 @@
 {
- "asof": "2026-12-15T04:00-06:00",
- "asof_label": "4:00 AM CT",
+ "asof": "2026-12-15T04:15-06:00",
+ "asof_label": "4:15 AM CT",
  "calendar": {
   "days": [
    {
@@ -126,11 +126,11 @@
      {
       "time": "7:30 AM",
       "ts": "2026-12-15T07:30:00-06:00",
-      "event": "PPI m/m",
+      "event": "PPI y/y",
       "impact": "High",
       "actual": "",
-      "consensus": "-0.1%",
-      "previous": "0.3%",
+      "consensus": "5.9%",
+      "previous": "6.5%",
       "tone": null,
       "surprise": null,
       "released": false
@@ -138,11 +138,11 @@
      {
       "time": "7:30 AM",
       "ts": "2026-12-15T07:30:00-06:00",
-      "event": "PPI y/y",
+      "event": "PPI m/m",
       "impact": "High",
       "actual": "",
-      "consensus": "5.9%",
-      "previous": "6.5%",
+      "consensus": "-0.1%",
+      "previous": "0.3%",
       "tone": null,
       "surprise": null,
       "released": false
@@ -569,7 +569,68 @@
     "today": false,
     "past": false,
     "ok": true,
-    "events": []
+    "events": [
+     {
+      "time": "9:00 AM",
+      "ts": "2026-12-18T09:00:00-06:00",
+      "event": "Michigan 1-Year Inflation Expectations",
+      "impact": "High",
+      "actual": "",
+      "consensus": "3.5%",
+      "previous": "3.5%",
+      "tone": null,
+      "surprise": null,
+      "released": false
+     },
+     {
+      "time": "9:00 AM",
+      "ts": "2026-12-18T09:00:00-06:00",
+      "event": "Michigan 5-Year Inflation Expectations",
+      "impact": "High",
+      "actual": "",
+      "consensus": "3.2%",
+      "previous": "3.2%",
+      "tone": null,
+      "surprise": null,
+      "released": false
+     },
+     {
+      "time": "9:00 AM",
+      "ts": "2026-12-18T09:00:00-06:00",
+      "event": "Michigan Consumer Expectations",
+      "impact": "High",
+      "actual": "",
+      "consensus": "58.8",
+      "previous": "58.8",
+      "tone": null,
+      "surprise": null,
+      "released": false
+     },
+     {
+      "time": "9:00 AM",
+      "ts": "2026-12-18T09:00:00-06:00",
+      "event": "Michigan Consumer Sentiment",
+      "impact": "High",
+      "actual": "",
+      "consensus": "55.7",
+      "previous": "55.7",
+      "tone": null,
+      "surprise": null,
+      "released": false
+     },
+     {
+      "time": "9:00 AM",
+      "ts": "2026-12-18T09:00:00-06:00",
+      "event": "Michigan Current Conditions",
+      "impact": "High",
+      "actual": "",
+      "consensus": "50.8",
+      "previous": "50.8",
+      "tone": null,
+      "surprise": null,
+      "released": false
+     }
+    ]
    },
    {
     "date": "2026-12-21",
@@ -585,7 +646,20 @@
     "today": false,
     "past": false,
     "ok": true,
-    "events": []
+    "events": [
+     {
+      "time": "9:00 AM",
+      "ts": "2026-12-22T09:00:00-06:00",
+      "event": "CB Consumer Confidence",
+      "impact": "Medium",
+      "actual": "",
+      "consensus": "",
+      "previous": "103.3",
+      "tone": null,
+      "surprise": null,
+      "released": false
+     }
+    ]
    }
   ],
   "next_high": {
@@ -607,138 +681,137 @@
    "url": "https://www.wsj.com/finance/stocks/u-s-futures-rise-ahead-of-inflation-data-fc906bb6?mod=rss_markets_main",
    "source": "WSJ",
    "time": "3:48 AM",
-   "age_min": 12,
+   "age_min": 27,
    "topic": "Inflation",
    "tone": "bullish",
    "outlets": [
     "Stocktwits",
     "WSJ"
    ],
-   "score": 5.45
+   "score": 5.28
   },
   {
    "title": "Fed Chair Kevin Warsh Just Gave Wall Street an Unmistakable 6-Word Clue on the Future of Interest Rates",
    "url": "https://www.nasdaq.com/articles/fed-chair-kevin-warsh-just-gave-wall-street-unmistakable-6-word-clue-future-interest-rates",
    "source": "Nasdaq",
    "time": "3:26 AM",
-   "age_min": 34,
+   "age_min": 49,
    "topic": "Fed and rates",
    "tone": "bullish",
    "outlets": [
     "Fox Business",
     "Nasdaq"
    ],
-   "score": 4.2
+   "score": 4.07
   },
   {
    "title": "Oracle cloud sales jump; PPI ahead; Bitcoin drops - what\u2019s moving markets",
    "url": "https://finance.yahoo.com/markets/articles/oracle-cloud-sales-jump-ppi-093200714.html?.tsrc=rss",
    "source": "Yahoo Finance",
    "time": "3:32 AM",
-   "age_min": 28,
+   "age_min": 43,
    "topic": "Inflation",
    "tone": "neutral",
    "outlets": [
     "MarketWatch",
     "Yahoo Finance"
    ],
-   "score": 3.87
+   "score": 3.75
   },
   {
    "title": "Energy Shock, Fed\u2019s Hawkish Policy Shift Fuel Dollar Strength",
    "url": "https://www.wsj.com/finance/currencies/asian-currencies-consolidate-but-may-be-weighed-by-fed-rate-hike-expectations-7276e2d8?mod=rss_markets_main",
    "source": "WSJ",
    "time": "3:32 AM",
-   "age_min": 28,
+   "age_min": 43,
    "topic": "Fed and rates",
    "tone": "neutral",
    "outlets": [
     "WSJ"
    ],
-   "score": 3.79
+   "score": 3.68
   },
   {
    "title": "Western leaders confront Putin over Ukraine war at Trump\u2019s G20 summit",
    "url": "https://www.cnbc.com/2026/12/15/g20-summit-putin-trump-russia-ukraine-war.html",
    "source": "CNBC",
    "time": "3:50 AM",
-   "age_min": 9,
+   "age_min": 24,
    "topic": "Geopolitics",
    "tone": "bearish",
    "outlets": [
     "CNBC",
     "Mishtalk"
    ],
-   "score": 3.71
+   "score": 3.6
   },
   {
    "title": "Stock Market Today: Oracle Earnings Give Stock Futures a Lift",
-   "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-15-2026?mod=rss_markets_main",
+   "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-15-2026",
    "source": "WSJ",
-   "time": "3:54 AM",
-   "age_min": 6,
+   "time": "4:00 AM",
+   "age_min": 15,
    "topic": "Megacap earnings",
    "tone": "neutral",
    "outlets": [
     "WSJ",
     "Yahoo Finance"
    ],
-   "score": 3.46
+   "score": 3.4
   },
   {
    "title": "Asian Stocks Fall as Fed Rate-Hike Concerns, AI Jitters Weigh",
    "url": "https://www.wsj.com/finance/stocks/asian-stocks-fall-as-fed-rate-hike-concerns-ai-jitters-weigh-5725dd92?mod=rss_markets_main",
    "source": "WSJ",
    "time": "11:53 PM",
-   "age_min": 247,
+   "age_min": 262,
    "topic": "Fed and rates",
    "tone": "bearish",
    "outlets": [
     "Bloomberg",
     "WSJ"
    ],
-   "score": 3.34
+   "score": 3.24
+  },
+  {
+   "title": "The Federal Reserve Just Raised Rates For the Second Time in 2026, and It Expects 2 More Hikes in 2027. Here\u2019s What History Says Happens Next.",
+   "url": "https://www.nasdaq.com/articles/federal-reserve-just-raised-rates-second-time-2026-and-it-expects-2-more-hikes-2027-heres",
+   "source": "Nasdaq",
+   "time": "3:55 AM",
+   "age_min": 20,
+   "topic": "Fed and rates",
+   "tone": "neutral",
+   "outlets": [
+    "Nasdaq"
+   ],
+   "score": 2.88
+  },
+  {
+   "title": "If You Can't Beat The NIMBYs, Go Around Them: Trump Offers 47,000 Federal Acres For Data Centers; OpenAI Rents A Fracking Billionaire's Ranch",
+   "url": "https://www.zerohedge.com/markets/if-you-cant-beat-nimbys-go-around-them-trump-offers-47000-federal-acres-data-centers-openai",
+   "source": "ZeroHedge",
+   "time": "4:00 AM",
+   "age_min": 15,
+   "topic": "Fed and rates",
+   "tone": "bearish",
+   "outlets": [
+    "ZeroHedge"
+   ],
+   "score": 2.81
   },
   {
    "title": "Treasury yields steady as traders brace for wholesale inflation data",
    "url": "https://www.cnbc.com/2026/12/15/treasury-yields-wholesale-inflation-data.html",
    "source": "CNBC",
    "time": "1:26 AM",
-   "age_min": 154,
+   "age_min": 169,
    "topic": "Inflation",
    "tone": "bullish",
    "outlets": [
     "CNBC"
    ],
-   "score": 2.74
-  },
-  {
-   "title": "Trump touts $500 billion India trade deal as 'one of the biggest ever.' Here are 3 big takeaways",
-   "url": "https://www.cnbc.com/2026/12/15/india-us-trade-g20-trump-modi.html",
-   "source": "CNBC",
-   "time": "2:33 AM",
-   "age_min": 86,
-   "topic": "Trade and tariffs",
-   "tone": "neutral",
-   "outlets": [
-    "CNBC",
-    "Reuters"
-   ],
-   "score": 2.72
-  },
-  {
-   "title": "U.S. Treasury Yields Trade Mixed, Investors Wary of Recession Signals",
-   "url": "https://www.wsj.com/finance/investing/u-s-treasury-yields-trade-mixed-investors-wary-of-recession-signals-e878b3e4?mod=rss_markets_main",
-   "source": "WSJ",
-   "time": "1:42 AM",
-   "age_min": 138,
-   "topic": "Growth",
-   "tone": "bearish",
-   "outlets": [
-    "WSJ"
-   ],
-   "score": 2.62
+   "score": 2.66
   }
  ],
- "news_pool": 230
+ "news_pool": 231
 }
