@@ -1,19 +1,19 @@
 {
  "session": "closed",
  "session_label": "Market closed \u00b7 prior close",
- "asof": "2026-12-15T04:05-06:00",
- "asof_label": "4:05 AM CT",
+ "asof": "2026-12-15T04:15-06:00",
+ "asof_label": "4:15 AM CT",
  "session_date": "2026-12-15",
  "regime": {
   "head": "Elevated \u00b7 options leaning rich",
-  "text": "VIX at 23.7 is high and the curve is in contango. The last month moved more than options now price (gauge 1), but the forecast expects 18.2 for next month, so options charge about 5 points more than expected movement (gauge 2). Leaning rich: a modest edge for sellers on average; size for the risk of another spike."
+  "text": "VIX at 23.6 is high and the curve is in contango. The last month moved more than options now price (gauge 1), but the forecast expects 18.2 for next month, so options charge about 5 points more than expected movement (gauge 2). Leaning rich: a modest edge for sellers on average; size for the risk of another spike."
  },
  "market": {
-  "vix": 23.66,
+  "vix": 23.61,
   "vix_prev": 24.61,
   "vix_rank": 45,
   "vix_pctl": 87,
-  "ratio": 0.944,
+  "ratio": 0.942,
   "skew": 143.6,
   "vvix": 105.1,
   "spy_skew25": 6.9,
@@ -22,18 +22,18 @@
   "vix_rank_band": "High"
  },
  "gauges": {
-  "g1": -4.1,
+  "g1": -4.2,
   "g1_band": "Low",
   "g1_cuts": [
    2.6,
    5.6
   ],
   "hv20": 27.8,
-  "vix": 23.66,
+  "vix": 23.61,
   "forecast": 18.2,
   "g2": 5.4,
-  "g2_pctl": 80,
-  "g2_score": 8.2,
+  "g2_pctl": 79,
+  "g2_score": 8.1,
   "g2_band": "Fair",
   "basis": "VIX"
  },
@@ -47,7 +47,7 @@
   {
    "name": "VIX",
    "days": 30,
-   "value": 23.66,
+   "value": 23.61,
    "prev": 24.61
   },
   {
@@ -74,24 +74,24 @@
    "hv": 27.8,
    "tag": "close",
    "curve": "Flat",
-   "idx": 23.66,
+   "idx": 23.61,
    "rank": 45,
    "pctl": 87,
    "rank_src": "VIX 1y",
    "spread": -6.7,
    "g": {
-    "g1": -4.1,
+    "g1": -4.2,
     "g1_band": "Low",
     "g1_cuts": [
      2.6,
      5.6
     ],
     "hv20": 27.8,
-    "vix": 23.66,
+    "vix": 23.61,
     "forecast": 18.2,
     "g2": 5.4,
-    "g2_pctl": 80,
-    "g2_score": 8.2,
+    "g2_pctl": 79,
+    "g2_score": 8.1,
     "g2_band": "Fair",
     "basis": "VIX"
    },
@@ -218,7 +218,7 @@
    "rank": 36,
    "pctl": 55,
    "rank_src": "VXTLT 1y",
-   "spread": -0.8,
+   "spread": -0.7,
    "g": {
     "g1": 0.5,
     "g1_band": "Low",
