@@ -1,6 +1,6 @@
 {
- "asof": "2026-12-15T09:30-06:00",
- "asof_label": "9:30 AM CT",
+ "asof": "2026-12-15T09:45-06:00",
+ "asof_label": "9:45 AM CT",
  "calendar": {
   "days": [
    {
@@ -66,128 +66,7 @@
     "today": false,
     "past": true,
     "ok": true,
-    "events": [
-     {
-      "time": "6:00 AM",
-      "ts": "2026-12-14T06:00:00-06:00",
-      "event": "FOMC Member Bowman Speaks",
-      "impact": "Medium",
-      "actual": "",
-      "consensus": "",
-      "previous": "",
-      "tone": null,
-      "surprise": null,
-      "released": false
-     },
-     {
-      "time": "7:30 AM",
-      "ts": "2026-12-14T07:30:00-06:00",
-      "event": "Core PPI m/m",
-      "impact": "High",
-      "actual": "0.4%",
-      "consensus": "0.2%",
-      "previous": "0.0%",
-      "tone": "bearish",
-      "surprise": 0.2,
-      "released": true
-     },
-     {
-      "time": "7:30 AM",
-      "ts": "2026-12-14T07:30:00-06:00",
-      "event": "Core PPI y/y",
-      "impact": "High",
-      "actual": "4.9%",
-      "consensus": "5.1%",
-      "previous": "4.7%",
-      "tone": "bullish",
-      "surprise": -0.2,
-      "released": true
-     },
-     {
-      "time": "7:30 AM",
-      "ts": "2026-12-14T07:30:00-06:00",
-      "event": "NY Empire State Manufacturing Index",
-      "impact": "Medium",
-      "actual": "15.90",
-      "consensus": "10.40",
-      "previous": "7.80",
-      "tone": "bullish",
-      "surprise": 5.5,
-      "released": true
-     },
-     {
-      "time": "7:30 AM",
-      "ts": "2026-12-14T07:30:00-06:00",
-      "event": "PPI m/m",
-      "impact": "High",
-      "actual": "-0.1%",
-      "consensus": "-0.1%",
-      "previous": "0.1%",
-      "tone": "in line",
-      "surprise": 0.0,
-      "released": true
-     },
-     {
-      "time": "7:30 AM",
-      "ts": "2026-12-14T07:30:00-06:00",
-      "event": "PPI y/y",
-      "impact": "High",
-      "actual": "5.7%",
-      "consensus": "5.9%",
-      "previous": "6.3%",
-      "tone": "bullish",
-      "surprise": -0.2,
-      "released": true
-     },
-     {
-      "time": "7:30 AM",
-      "ts": "2026-12-14T07:30:00-06:00",
-      "event": "PPI ex. Food/Energy/Transport y/y",
-      "impact": "High",
-      "actual": "4.9%",
-      "consensus": "5.0%",
-      "previous": "4.8%",
-      "tone": "bullish",
-      "surprise": -0.1,
-      "released": true
-     },
-     {
-      "time": "7:30 AM",
-      "ts": "2026-12-14T07:30:00-06:00",
-      "event": "PPI ex. Food/Energy/Transport m/m",
-      "impact": "High",
-      "actual": "0.4%",
-      "consensus": "",
-      "previous": "0.4%",
-      "tone": null,
-      "surprise": null,
-      "released": true
-     },
-     {
-      "time": "9:00 AM",
-      "ts": "2026-12-14T09:00:00-06:00",
-      "event": "FOMC Member Bowman Speaks",
-      "impact": "Medium",
-      "actual": "",
-      "consensus": "",
-      "previous": "",
-      "tone": null,
-      "surprise": null,
-      "released": false
-     },
-     {
-      "time": "12:15 PM",
-      "ts": "2026-12-14T12:15:00-06:00",
-      "event": "FOMC Member Williams Speaks",
-      "impact": "Medium",
-      "actual": "",
-      "consensus": "",
-      "previous": "",
-      "tone": null,
-      "surprise": null,
-      "released": false
-     }
-    ]
+    "events": []
    },
    {
     "date": "2026-12-15",
@@ -247,18 +126,6 @@
      {
       "time": "7:30 AM",
       "ts": "2026-12-15T07:30:00-06:00",
-      "event": "PPI y/y",
-      "impact": "High",
-      "actual": "5.7%",
-      "consensus": "5.9%",
-      "previous": "6.3%",
-      "tone": "bullish",
-      "surprise": -0.2,
-      "released": true
-     },
-     {
-      "time": "7:30 AM",
-      "ts": "2026-12-15T07:30:00-06:00",
       "event": "PPI m/m",
       "impact": "High",
       "actual": "-0.1%",
@@ -266,6 +133,18 @@
       "previous": "0.1%",
       "tone": "in line",
       "surprise": 0.0,
+      "released": true
+     },
+     {
+      "time": "7:30 AM",
+      "ts": "2026-12-15T07:30:00-06:00",
+      "event": "PPI y/y",
+      "impact": "High",
+      "actual": "5.7%",
+      "consensus": "5.9%",
+      "previous": "6.3%",
+      "tone": "bullish",
+      "surprise": -0.2,
       "released": true
      },
      {
@@ -802,107 +681,123 @@
    "url": "https://www.marketwatch.com/story/wholesale-prices-fall-in-november-due-to-cheaper-oil-but-inflation-isnt-getting-any-better-4d0807d8?mod=mw_rss_topstories",
    "source": "MarketWatch",
    "time": "8:48 AM",
-   "age_min": 42,
+   "age_min": 57,
    "topic": "Inflation",
    "tone": "bearish",
    "outlets": [
     "MarketWatch",
+    "Stocktwits",
     "Yahoo Finance"
    ],
-   "score": 4.9
+   "score": 5.98
   },
   {
    "title": "US Stocks Gain as Oracle Earnings Boosts AI Trade Optimism",
    "url": "https://www.bloomberg.com/news/articles/2026-12-15/us-stock-futures-rise-as-oracle-boosts-ai-trade-optimism",
    "source": "Bloomberg",
    "time": "8:46 AM",
-   "age_min": 44,
+   "age_min": 59,
    "topic": "Growth",
    "tone": "bullish",
    "outlets": [
     "Bloomberg",
     "MarketWatch"
    ],
-   "score": 4.79
+   "score": 4.64
+  },
+  {
+   "title": "Wholesale prices fell in November, but inflation isn\u2019t getting any better",
+   "url": "https://www.marketwatch.com/bulletins/redirect/go?g=1607abd5-1758-4099-b3ef-d8a0eff0a4c9&mod=mw_rss_bulletins",
+   "source": "MarketWatch",
+   "time": "7:40 AM",
+   "age_min": 125,
+   "topic": "Inflation",
+   "tone": "bullish",
+   "outlets": [
+    "CNBC",
+    "MarketWatch"
+   ],
+   "score": 4.3
   },
   {
    "title": "Canada inflation cools to 2.4%, boosting odds of a rate hike pause \u2014 for now",
    "url": "https://www.cnbc.com/2026/12/15/canada-inflation-bank-of-canada-interest-rates.html",
    "source": "CNBC",
    "time": "7:43 AM",
-   "age_min": 106,
+   "age_min": 121,
    "topic": "Fed and rates",
    "tone": "bullish",
    "outlets": [
     "CNBC",
     "ZeroHedge"
    ],
-   "score": 4.37
+   "score": 4.24
   },
   {
    "title": "Stock Market Today: Dow Pressured By Hot Inflation Report; Oracle Lifts These Tech Stocks (Live Coverage)",
    "url": "https://finance.yahoo.com/m/01175a71-c07d-3d2c-a49f-db8f8b48aa0d/stock-market-today%3A-dow.html?.tsrc=rss",
    "source": "Yahoo Finance",
    "time": "9:17 AM",
-   "age_min": 12,
+   "age_min": 27,
    "topic": "Inflation",
    "tone": "bearish",
    "outlets": [
     "Reuters",
     "Yahoo Finance"
    ],
-   "score": 4.34
+   "score": 4.21
   },
   {
    "title": "US Stocks Drop as Concerns About Fed, AI Linger: Markets Wrap",
    "url": "https://www.bloomberg.com/news/articles/2026-12-14/stock-market-today-dow-s-p-live-updates",
    "source": "Bloomberg",
    "time": "9:21 AM",
-   "age_min": 9,
+   "age_min": 24,
    "topic": "Fed and rates",
    "tone": "bearish",
    "outlets": [
     "Bloomberg"
    ],
-   "score": 4.11
+   "score": 3.98
+  },
+  {
+   "title": "Stock Market Today: Dow Slips; Oracle Shares Rally After Earnings",
+   "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-15-2026",
+   "source": "WSJ",
+   "time": "9:32 AM",
+   "age_min": 13,
+   "topic": "Megacap earnings",
+   "tone": "bullish",
+   "outlets": [
+    "MarketWatch",
+    "WSJ"
+   ],
+   "score": 3.94
   },
   {
    "title": "Dow falls 300 points as another comeback attempt fails with Nvidia hitting new low for year",
    "url": "https://www.cnbc.com/2026/12/14/stock-market-today-live-updates.html",
    "source": "CNBC",
    "time": "9:29 AM",
-   "age_min": 1,
+   "age_min": 16,
    "topic": "Megacap earnings",
    "tone": "bearish",
    "outlets": [
     "Bloomberg",
     "CNBC"
    ],
-   "score": 3.8
+   "score": 3.69
   },
   {
    "title": "Tesla shares rise as Musk's EV maker gets EU approval for assisted driving system",
    "url": "https://www.cnbc.com/2026/12/15/tesla-eu-assisted-driving.html",
    "source": "CNBC",
    "time": "9:24 AM",
-   "age_min": 5,
+   "age_min": 20,
    "topic": "Megacap earnings",
    "tone": "bullish",
    "outlets": [
     "CNBC",
-    "MarketWatch"
-   ],
-   "score": 3.8
-  },
-  {
-   "title": "Dow gives up early gains, S&P 500 and Nasdaq trade higher after wholesale inflation dips in November",
-   "url": "https://www.marketwatch.com/livecoverage/stock-market-today-dow-s-p-500-nasdaq-ppi-inflation-data-november",
-   "source": "MarketWatch",
-   "time": "9:07 AM",
-   "age_min": 23,
-   "topic": "Inflation",
-   "tone": "bullish",
-   "outlets": [
     "MarketWatch"
    ],
    "score": 3.68
@@ -912,28 +807,15 @@
    "url": "https://www.cnbc.com/2026/12/15/g20-summit-putin-trump-russia-ukraine-war.html",
    "source": "CNBC",
    "time": "8:25 AM",
-   "age_min": 64,
+   "age_min": 79,
    "topic": "Geopolitics",
    "tone": "bearish",
    "outlets": [
     "CNBC",
     "Mishtalk"
    ],
-   "score": 3.31
-  },
-  {
-   "title": "Underlying US Producer Prices Rise as Energy Shock Lingers",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-15/key-gauge-of-us-producer-prices-advances-at-firm-pace",
-   "source": "Bloomberg",
-   "time": "7:32 AM",
-   "age_min": 118,
-   "topic": "Inflation",
-   "tone": "neutral",
-   "outlets": [
-    "Bloomberg"
-   ],
-   "score": 3.15
+   "score": 3.21
   }
  ],
- "news_pool": 238
+ "news_pool": 239
 }
