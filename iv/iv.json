@@ -1,8 +1,8 @@
 {
  "session": "closed",
  "session_label": "Market closed \u00b7 prior close",
- "asof": "2026-12-15T05:30-06:00",
- "asof_label": "5:30 AM CT",
+ "asof": "2026-12-15T05:45-06:00",
+ "asof_label": "5:45 AM CT",
  "session_date": "2026-12-15",
  "regime": {
   "head": "Elevated \u00b7 options rich",
@@ -608,7 +608,7 @@
    "date": "2026-12-15",
    "label": "Tue Dec 15",
    "time": "7:30 AM",
-   "event": "Core PPI \u00b7 PPI",
+   "event": "Core Retail Sales \u00b7 Retail Sales",
    "move": null,
    "exp": null
   },
@@ -616,17 +616,9 @@
    "date": "2026-12-16",
    "label": "Wed Dec 16",
    "time": "7:30 AM",
-   "event": "Core Retail Sales \u00b7 Retail Sales",
+   "event": "Continuing Jobless Claims \u00b7 Initial Jobless Claims",
    "move": 2.01,
    "exp": "2026-12-16"
-  },
-  {
-   "date": "2026-12-17",
-   "label": "Thu Dec 17",
-   "time": "7:30 AM",
-   "event": "Continuing Jobless Claims \u00b7 Initial Jobless Claims",
-   "move": 1.38,
-   "exp": "2026-12-17"
   },
   {
    "date": "2026-12-18",
@@ -657,7 +649,7 @@
    "time": "after close",
    "avg_move": 7.78,
    "move": 6.73,
-   "front_iv": 49.3,
+   "front_iv": 49.4,
    "back_iv": 47.3,
    "exp": "2027-01-29",
    "method": "event"
