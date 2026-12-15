@@ -1,6 +1,6 @@
 {
- "asof": "2026-12-15T07:45-06:00",
- "asof_label": "7:45 AM CT",
+ "asof": "2026-12-15T08:00-06:00",
+ "asof_label": "8:00 AM CT",
  "calendar": {
   "days": [
    {
@@ -66,7 +66,128 @@
     "today": false,
     "past": true,
     "ok": true,
-    "events": []
+    "events": [
+     {
+      "time": "6:00 AM",
+      "ts": "2026-12-14T06:00:00-06:00",
+      "event": "FOMC Member Bowman Speaks",
+      "impact": "Medium",
+      "actual": "",
+      "consensus": "",
+      "previous": "",
+      "tone": null,
+      "surprise": null,
+      "released": false
+     },
+     {
+      "time": "7:30 AM",
+      "ts": "2026-12-14T07:30:00-06:00",
+      "event": "Core PPI m/m",
+      "impact": "High",
+      "actual": "",
+      "consensus": "0.2%",
+      "previous": "0.3%",
+      "tone": null,
+      "surprise": null,
+      "released": false
+     },
+     {
+      "time": "7:30 AM",
+      "ts": "2026-12-14T07:30:00-06:00",
+      "event": "Core PPI y/y",
+      "impact": "High",
+      "actual": "",
+      "consensus": "5.1%",
+      "previous": "5.0%",
+      "tone": null,
+      "surprise": null,
+      "released": false
+     },
+     {
+      "time": "7:30 AM",
+      "ts": "2026-12-14T07:30:00-06:00",
+      "event": "NY Empire State Manufacturing Index",
+      "impact": "Medium",
+      "actual": "",
+      "consensus": "10.40",
+      "previous": "7.80",
+      "tone": null,
+      "surprise": null,
+      "released": false
+     },
+     {
+      "time": "7:30 AM",
+      "ts": "2026-12-14T07:30:00-06:00",
+      "event": "PPI y/y",
+      "impact": "High",
+      "actual": "",
+      "consensus": "5.9%",
+      "previous": "6.5%",
+      "tone": null,
+      "surprise": null,
+      "released": false
+     },
+     {
+      "time": "7:30 AM",
+      "ts": "2026-12-14T07:30:00-06:00",
+      "event": "PPI m/m",
+      "impact": "High",
+      "actual": "",
+      "consensus": "-0.1%",
+      "previous": "0.3%",
+      "tone": null,
+      "surprise": null,
+      "released": false
+     },
+     {
+      "time": "7:30 AM",
+      "ts": "2026-12-14T07:30:00-06:00",
+      "event": "PPI ex. Food/Energy/Transport y/y",
+      "impact": "High",
+      "actual": "",
+      "consensus": "",
+      "previous": "4.9%",
+      "tone": null,
+      "surprise": null,
+      "released": false
+     },
+     {
+      "time": "7:30 AM",
+      "ts": "2026-12-14T07:30:00-06:00",
+      "event": "PPI ex. Food/Energy/Transport m/m",
+      "impact": "High",
+      "actual": "",
+      "consensus": "",
+      "previous": "0.5%",
+      "tone": null,
+      "surprise": null,
+      "released": false
+     },
+     {
+      "time": "9:00 AM",
+      "ts": "2026-12-14T09:00:00-06:00",
+      "event": "FOMC Member Bowman Speaks",
+      "impact": "Medium",
+      "actual": "",
+      "consensus": "",
+      "previous": "",
+      "tone": null,
+      "surprise": null,
+      "released": false
+     },
+     {
+      "time": "12:15 PM",
+      "ts": "2026-12-14T12:15:00-06:00",
+      "event": "FOMC Member Williams Speaks",
+      "impact": "Medium",
+      "actual": "",
+      "consensus": "",
+      "previous": "",
+      "tone": null,
+      "surprise": null,
+      "released": false
+     }
+    ]
    },
    {
     "date": "2026-12-15",
@@ -560,143 +681,141 @@
    "url": "https://www.bloomberg.com/news/articles/2026-12-15/us-stock-futures-rise-as-oracle-boosts-ai-trade-optimism",
    "source": "Bloomberg",
    "time": "6:57 AM",
-   "age_min": 48,
+   "age_min": 63,
    "topic": "Growth",
    "tone": "bullish",
    "outlets": [
     "Bloomberg",
     "CNBC",
-    "Yahoo Finance",
     "ZeroHedge"
    ],
-   "score": 7.2
+   "score": 5.78
   },
   {
-   "title": "Stock Market Today: Dow Rises Ahead Of Critical Inflation Report; Oracle Jumps On Earnings News (Live Coverage)",
-   "url": "https://finance.yahoo.com/m/01175a71-c07d-3d2c-a49f-db8f8b48aa0d/stock-market-today%3A-dow-rises.html?.tsrc=rss",
-   "source": "Yahoo Finance",
-   "time": "7:00 AM",
-   "age_min": 45,
+   "title": "US Futures Hold Gains as Traders Assess PPI Data: Markets Wrap",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-14/stock-market-today-dow-s-p-live-updates",
+   "source": "Bloomberg",
+   "time": "7:52 AM",
+   "age_min": 8,
    "topic": "Inflation",
    "tone": "bullish",
    "outlets": [
-    "CNBC",
-    "MarketWatch",
+    "Bloomberg",
+    "Yahoo Finance"
+   ],
+   "score": 5.56
+  },
+  {
+   "title": "U.S. Futures Rise Ahead of Inflation Data",
+   "url": "https://www.wsj.com/finance/stocks/u-s-futures-rise-ahead-of-inflation-data-fc906bb6?mod=rss_markets_main",
+   "source": "WSJ",
+   "time": "7:45 AM",
+   "age_min": 15,
+   "topic": "Inflation",
+   "tone": "bullish",
+   "outlets": [
     "WSJ",
     "Yahoo Finance"
    ],
-   "score": 5.98
+   "score": 5.42
   },
   {
    "title": "Wholesale prices fell in November, but inflation isn\u2019t getting any better",
    "url": "https://www.marketwatch.com/bulletins/redirect/go?g=1607abd5-1758-4099-b3ef-d8a0eff0a4c9&mod=mw_rss_bulletins",
    "source": "MarketWatch",
    "time": "7:40 AM",
-   "age_min": 5,
+   "age_min": 20,
    "topic": "Inflation",
    "tone": "bullish",
    "outlets": [
     "CNBC",
     "MarketWatch"
    ],
-   "score": 5.52
+   "score": 5.35
   },
   {
-   "title": "US Equity Futures Rise Pre-Bell as Traders Await Major Inflation Report",
-   "url": "https://finance.yahoo.com/economy/articles/us-equity-futures-rise-pre-125544271.html?.tsrc=rss",
+   "title": "Stock Market Today: Dow Rises Ahead Of Critical Inflation Report; Oracle Jumps On Earnings News (Live Coverage)",
+   "url": "https://finance.yahoo.com/m/01175a71-c07d-3d2c-a49f-db8f8b48aa0d/stock-market-today%3A-dow-rises.html?.tsrc=rss",
    "source": "Yahoo Finance",
-   "time": "6:55 AM",
-   "age_min": 49,
+   "time": "7:00 AM",
+   "age_min": 60,
    "topic": "Inflation",
    "tone": "bullish",
    "outlets": [
-    "Nasdaq",
-    "WSJ",
+    "CNBC",
+    "MarketWatch",
     "Yahoo Finance"
    ],
-   "score": 4.99
+   "score": 4.81
   },
   {
    "title": "The Contrarian Case for Investing in Bitcoin, Regardless of Further Fed Rate Hikes",
    "url": "https://www.nasdaq.com/articles/contrarian-case-investing-bitcoin-regardless-further-fed-rate-hikes",
    "source": "Nasdaq",
    "time": "7:04 AM",
-   "age_min": 41,
+   "age_min": 56,
    "topic": "Fed and rates",
    "tone": "neutral",
    "outlets": [
     "CNBC",
     "Nasdaq"
    ],
-   "score": 3.72
+   "score": 3.6
   },
   {
    "title": "Tesla shares rise as Musk's EV maker gets EU approval for assisted driving system",
    "url": "https://www.cnbc.com/2026/12/15/tesla-eu-assisted-driving.html",
    "source": "CNBC",
    "time": "7:20 AM",
-   "age_min": 24,
+   "age_min": 39,
    "topic": "Megacap earnings",
    "tone": "bullish",
    "outlets": [
     "CNBC",
     "MarketWatch"
    ],
-   "score": 3.65
+   "score": 3.54
   },
   {
    "title": "Australian central bank sells almost half its gold reserves as U.S. dollar strength weighs",
    "url": "https://www.cnbc.com/2026/12/15/australia-central-bank-gold-sale.html",
    "source": "CNBC",
    "time": "6:45 AM",
-   "age_min": 60,
+   "age_min": 75,
    "topic": "Fed and rates",
    "tone": "bullish",
    "outlets": [
     "CNBC"
    ],
-   "score": 3.57
+   "score": 3.46
   },
   {
    "title": "Apple starts shipping first U.S.-made Mac minis from Houston",
    "url": "https://www.cnbc.com/2026/12/15/apple-starts-shipping-first-us-made-mac-minis-from-houston.html",
    "source": "CNBC",
    "time": "7:40 AM",
-   "age_min": 4,
+   "age_min": 19,
    "topic": "Megacap earnings",
    "tone": "neutral",
    "outlets": [
     "CNBC",
     "Nasdaq"
    ],
-   "score": 3.21
+   "score": 3.11
   },
   {
    "title": "Rate-Hike Odds Jump As Core PPI Prints Hot - Soaring AI Costs Offset Energy Deflation",
    "url": "https://www.zerohedge.com/markets/rate-hike-odds-jump-core-ppi-prints-hot-soaring-ai-costs-offset-energy-deflation",
    "source": "ZeroHedge",
    "time": "7:45 AM",
-   "age_min": 0,
+   "age_min": 15,
    "topic": "Inflation",
    "tone": "bullish",
    "outlets": [
     "ZeroHedge"
    ],
-   "score": 2.97
-  },
-  {
-   "title": "Stocks are in correction. A recession signal is close.",
-   "url": "https://www.marketwatch.com/story/stocks-are-in-correction-a-recession-signal-is-close-138362f9?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "time": "6:31 AM",
-   "age_min": 74,
-   "topic": "Growth",
-   "tone": "bearish",
-   "outlets": [
-    "MarketWatch"
-   ],
-   "score": 2.86
+   "score": 2.88
   }
  ],
- "news_pool": 236
+ "news_pool": 238
 }
