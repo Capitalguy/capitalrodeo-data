@@ -1,6 +1,6 @@
 {
- "asof": "2026-12-15T04:45-06:00",
- "asof_label": "4:45 AM CT",
+ "asof": "2026-12-15T05:00-06:00",
+ "asof_label": "5:00 AM CT",
  "calendar": {
   "days": [
    {
@@ -9,7 +9,56 @@
     "today": false,
     "past": true,
     "ok": true,
-    "events": []
+    "events": [
+     {
+      "time": "8:40 AM",
+      "ts": "2026-12-11T08:40:00-06:00",
+      "event": "Fed Goolsbee Speaks",
+      "impact": "Medium",
+      "actual": "",
+      "consensus": "",
+      "previous": "",
+      "tone": null,
+      "surprise": null,
+      "released": false
+     },
+     {
+      "time": "8:40 AM",
+      "ts": "2026-12-11T08:40:00-06:00",
+      "event": "FOMC Member Barkin Speaks",
+      "impact": "Medium",
+      "actual": "",
+      "consensus": "",
+      "previous": "",
+      "tone": null,
+      "surprise": null,
+      "released": false
+     },
+     {
+      "time": "1:00 PM",
+      "ts": "2026-12-11T13:00:00-06:00",
+      "event": "Fed Governor Cook Speaks",
+      "impact": "Medium",
+      "actual": "",
+      "consensus": "",
+      "previous": "",
+      "tone": null,
+      "surprise": null,
+      "released": false
+     },
+     {
+      "time": "1:00 PM",
+      "ts": "2026-12-11T13:00:00-06:00",
+      "event": "Fed Waller Speaks",
+      "impact": "Medium",
+      "actual": "",
+      "consensus": "",
+      "previous": "",
+      "tone": null,
+      "surprise": null,
+      "released": false
+     }
+    ]
    },
    {
     "date": "2026-12-14",
@@ -25,128 +74,7 @@
     "today": true,
     "past": false,
     "ok": true,
-    "events": [
-     {
-      "time": "6:00 AM",
-      "ts": "2026-12-15T06:00:00-06:00",
-      "event": "FOMC Member Bowman Speaks",
-      "impact": "Medium",
-      "actual": "",
-      "consensus": "",
-      "previous": "",
-      "tone": null,
-      "surprise": null,
-      "released": false
-     },
-     {
-      "time": "7:30 AM",
-      "ts": "2026-12-15T07:30:00-06:00",
-      "event": "Core PPI m/m",
-      "impact": "High",
-      "actual": "",
-      "consensus": "0.2%",
-      "previous": "0.3%",
-      "tone": null,
-      "surprise": null,
-      "released": false
-     },
-     {
-      "time": "7:30 AM",
-      "ts": "2026-12-15T07:30:00-06:00",
-      "event": "Core PPI y/y",
-      "impact": "High",
-      "actual": "",
-      "consensus": "5.1%",
-      "previous": "5.0%",
-      "tone": null,
-      "surprise": null,
-      "released": false
-     },
-     {
-      "time": "7:30 AM",
-      "ts": "2026-12-15T07:30:00-06:00",
-      "event": "NY Empire State Manufacturing Index",
-      "impact": "Medium",
-      "actual": "",
-      "consensus": "10.40",
-      "previous": "7.80",
-      "tone": null,
-      "surprise": null,
-      "released": false
-     },
-     {
-      "time": "7:30 AM",
-      "ts": "2026-12-15T07:30:00-06:00",
-      "event": "PPI m/m",
-      "impact": "High",
-      "actual": "",
-      "consensus": "-0.1%",
-      "previous": "0.3%",
-      "tone": null,
-      "surprise": null,
-      "released": false
-     },
-     {
-      "time": "7:30 AM",
-      "ts": "2026-12-15T07:30:00-06:00",
-      "event": "PPI y/y",
-      "impact": "High",
-      "actual": "",
-      "consensus": "5.9%",
-      "previous": "6.5%",
-      "tone": null,
-      "surprise": null,
-      "released": false
-     },
-     {
-      "time": "7:30 AM",
-      "ts": "2026-12-15T07:30:00-06:00",
-      "event": "PPI ex. Food/Energy/Transport y/y",
-      "impact": "High",
-      "actual": "",
-      "consensus": "",
-      "previous": "4.9%",
-      "tone": null,
-      "surprise": null,
-      "released": false
-     },
-     {
-      "time": "7:30 AM",
-      "ts": "2026-12-15T07:30:00-06:00",
-      "event": "PPI ex. Food/Energy/Transport m/m",
-      "impact": "High",
-      "actual": "",
-      "consensus": "",
-      "previous": "0.5%",
-      "tone": null,
-      "surprise": null,
-      "released": false
-     },
-     {
-      "time": "9:00 AM",
-      "ts": "2026-12-15T09:00:00-06:00",
-      "event": "FOMC Member Bowman Speaks",
-      "impact": "Medium",
-      "actual": "",
-      "consensus": "",
-      "previous": "",
-      "tone": null,
-      "surprise": null,
-      "released": false
-     },
-     {
-      "time": "12:15 PM",
-      "ts": "2026-12-15T12:15:00-06:00",
-      "event": "FOMC Member Williams Speaks",
-      "impact": "Medium",
-      "actual": "",
-      "consensus": "",
-      "previous": "",
-      "tone": null,
-      "surprise": null,
-      "released": false
-     }
-    ]
+    "events": []
    },
    {
     "date": "2026-12-16",
@@ -597,17 +525,30 @@
     "today": false,
     "past": false,
     "ok": true,
-    "events": []
+    "events": [
+     {
+      "time": "9:00 AM",
+      "ts": "2026-12-22T09:00:00-06:00",
+      "event": "CB Consumer Confidence",
+      "impact": "Medium",
+      "actual": "",
+      "consensus": "",
+      "previous": "103.3",
+      "tone": null,
+      "surprise": null,
+      "released": false
+     }
+    ]
    }
   ],
   "next_high": {
    "time": "7:30 AM",
-   "ts": "2026-12-15T07:30:00-06:00",
-   "event": "Core PPI m/m",
+   "ts": "2026-12-16T07:30:00-06:00",
+   "event": "Core Retail Sales",
    "impact": "High",
    "actual": "",
-   "consensus": "0.2%",
-   "previous": "0.3%",
+   "consensus": "-0.1%",
+   "previous": "0.6%",
    "tone": null,
    "surprise": null,
    "released": false
@@ -619,7 +560,7 @@
    "url": "https://www.wsj.com/finance/stocks/u-s-futures-rise-ahead-of-inflation-data-fc906bb6?mod=rss_markets_main",
    "source": "WSJ",
    "time": "3:48 AM",
-   "age_min": 57,
+   "age_min": 72,
    "topic": "Inflation",
    "tone": "bullish",
    "outlets": [
@@ -627,130 +568,131 @@
     "Stocktwits",
     "WSJ"
    ],
-   "score": 6.25
+   "score": 6.06
   },
   {
    "title": "JPMorgan and Jefferies slash 2027 S&P 500 targets as Warsh\u2019s Fed clouds the outlook",
    "url": "https://www.marketwatch.com/story/jpmorgan-and-jefferies-slash-2027-s-p-500-targets-as-kevin-warshs-fed-clouds-the-outlook-1c541160",
    "source": "MarketWatch",
    "time": "4:23 AM",
-   "age_min": 22,
+   "age_min": 37,
    "topic": "Fed and rates",
    "tone": "bearish",
    "outlets": [
     "MarketWatch",
     "Reuters"
    ],
-   "score": 4.96
+   "score": 4.8
   },
   {
    "title": "Fed Chair Kevin Warsh Just Gave Wall Street an Unmistakable 6-Word Clue on the Future of Interest Rates",
    "url": "https://www.nasdaq.com/articles/fed-chair-kevin-warsh-just-gave-wall-street-unmistakable-6-word-clue-future-interest-rates",
    "source": "Nasdaq",
    "time": "3:26 AM",
-   "age_min": 79,
+   "age_min": 94,
    "topic": "Fed and rates",
    "tone": "bullish",
    "outlets": [
     "Fox Business",
     "Nasdaq"
    ],
-   "score": 3.83
+   "score": 3.71
+  },
+  {
+   "title": "Global Bond Yields Fall as Investors Await Europe\u2019s Central-Bank Meetings",
+   "url": "https://www.wsj.com/finance/investing/u-s-treasury-yields-trade-mixed-investors-wary-of-recession-signals-e878b3e4?mod=rss_markets_main",
+   "source": "WSJ",
+   "time": "4:53 AM",
+   "age_min": 7,
+   "topic": "Bonds and yields",
+   "tone": "neutral",
+   "outlets": [
+    "Bloomberg",
+    "WSJ"
+   ],
+   "score": 3.59
   },
   {
    "title": "Western leaders confront Putin over Ukraine war at Trump\u2019s G20 summit",
    "url": "https://www.cnbc.com/2026/12/15/g20-summit-putin-trump-russia-ukraine-war.html",
    "source": "CNBC",
    "time": "4:15 AM",
-   "age_min": 29,
+   "age_min": 44,
    "topic": "Geopolitics",
    "tone": "bearish",
    "outlets": [
     "CNBC",
     "Mishtalk"
    ],
-   "score": 3.56
+   "score": 3.46
   },
   {
    "title": "Energy Shock, Fed\u2019s Hawkish Policy Shift Fuel Dollar Strength",
    "url": "https://www.wsj.com/finance/currencies/asian-currencies-consolidate-but-may-be-weighed-by-fed-rate-hike-expectations-7276e2d8?mod=rss_markets_main",
    "source": "WSJ",
    "time": "3:32 AM",
-   "age_min": 73,
+   "age_min": 88,
    "topic": "Fed and rates",
    "tone": "neutral",
    "outlets": [
     "WSJ"
    ],
-   "score": 3.45
+   "score": 3.35
   },
   {
    "title": "Stock Market Today: Oracle Earnings Give Stock Futures a Lift",
    "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-15-2026",
    "source": "WSJ",
    "time": "4:00 AM",
-   "age_min": 45,
+   "age_min": 60,
    "topic": "Megacap earnings",
    "tone": "neutral",
    "outlets": [
     "WSJ",
     "Yahoo Finance"
    ],
-   "score": 3.19
+   "score": 3.1
   },
   {
    "title": "Asian Stocks Fall as Fed Rate-Hike Concerns, AI Jitters Weigh",
    "url": "https://www.wsj.com/finance/stocks/asian-stocks-fall-as-fed-rate-hike-concerns-ai-jitters-weigh-5725dd92?mod=rss_markets_main",
    "source": "WSJ",
    "time": "11:53 PM",
-   "age_min": 292,
+   "age_min": 307,
    "topic": "Fed and rates",
    "tone": "bearish",
    "outlets": [
     "Bloomberg",
     "WSJ"
    ],
-   "score": 3.04
+   "score": 2.95
+  },
+  {
+   "title": "Tesla stock rises as automaker says Europe okays assisted driving: markets live",
+   "url": "https://www.marketwatch.com/bulletins/redirect/go?g=41a7c149-e4c9-4fae-b551-0382a46d83db&mod=mw_rss_bulletins",
+   "source": "MarketWatch",
+   "time": "4:45 AM",
+   "age_min": 15,
+   "topic": "Megacap earnings",
+   "tone": "bullish",
+   "outlets": [
+    "MarketWatch"
+   ],
+   "score": 2.69
   },
   {
    "title": "The Federal Reserve Just Raised Rates For the Second Time in 2026, and It Expects 2 More Hikes in 2027. Here\u2019s What History Says Happens Next.",
    "url": "https://www.nasdaq.com/articles/federal-reserve-just-raised-rates-second-time-2026-and-it-expects-2-more-hikes-2027-heres",
    "source": "Nasdaq",
    "time": "3:55 AM",
-   "age_min": 50,
+   "age_min": 65,
    "topic": "Fed and rates",
    "tone": "neutral",
    "outlets": [
     "Nasdaq"
    ],
-   "score": 2.7
-  },
-  {
-   "title": "If You Can't Beat The NIMBYs, Go Around Them: Trump Offers 47,000 Federal Acres For Data Centers; OpenAI Rents A Fracking Billionaire's Ranch",
-   "url": "https://www.zerohedge.com/markets/if-you-cant-beat-nimbys-go-around-them-trump-offers-47000-federal-acres-data-centers-openai",
-   "source": "ZeroHedge",
-   "time": "4:00 AM",
-   "age_min": 45,
-   "topic": "Fed and rates",
-   "tone": "bearish",
-   "outlets": [
-    "ZeroHedge"
-   ],
-   "score": 2.64
-  },
-  {
-   "title": "Oracle cloud sales jump; PPI ahead; Bitcoin drops - what\u2019s moving markets",
-   "url": "https://finance.yahoo.com/markets/articles/oracle-cloud-sales-jump-ppi-093200714.html?.tsrc=rss",
-   "source": "Yahoo Finance",
-   "time": "3:32 AM",
-   "age_min": 73,
-   "topic": "Inflation",
-   "tone": "neutral",
-   "outlets": [
-    "Yahoo Finance"
-   ],
-   "score": 2.61
+   "score": 2.62
   }
  ],
- "news_pool": 233
+ "news_pool": 231
 }
