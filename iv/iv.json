@@ -1,8 +1,8 @@
 {
  "session": "pre",
  "session_label": "Premarket \u00b7 options open 8:30 AM CT",
- "asof": "2026-12-16T04:15-06:00",
- "asof_label": "4:15 AM CT",
+ "asof": "2026-12-16T04:30-06:00",
+ "asof_label": "4:30 AM CT",
  "session_date": "2026-12-15",
  "regime": {
   "head": "Elevated \u00b7 options rich",
@@ -68,7 +68,7 @@
    "sym": "SPY",
    "name": "S&P 500",
    "src": "VIX",
-   "price": 692.86,
+   "price": 691.9,
    "iv": 21.1,
    "iv90": 21.4,
    "hv": 27.4,
@@ -99,25 +99,25 @@
    "signal": "Sell premium",
    "moves": {
     "d": [
-     9.21,
+     9.2,
      1.33
     ],
     "w": [
-     20.59,
+     20.56,
      2.97
     ],
     "m": [
-     42.2,
+     42.14,
      6.09
     ]
    },
-   "week": 20.59
+   "week": 20.56
   },
   {
    "sym": "QQQ",
    "name": "Nasdaq-100",
    "src": "VXN",
-   "price": 633.22,
+   "price": 631.91,
    "iv": 27.8,
    "iv90": 28.3,
    "hv": 41.0,
@@ -148,25 +148,25 @@
    "signal": "Sell premium",
    "moves": {
     "d": [
-     11.09,
+     11.07,
      1.75
     ],
     "w": [
-     24.8,
+     24.74,
      3.92
     ],
     "m": [
-     50.82,
+     50.71,
      8.03
     ]
    },
-   "week": 24.8
+   "week": 24.74
   },
   {
    "sym": "IWM",
    "name": "Russell 2000",
    "src": "option chain",
-   "price": 257.46,
+   "price": 257.52,
    "iv": 22.4,
    "iv90": 23.1,
    "hv": 25.1,
@@ -194,7 +194,7 @@
      1.41
     ],
     "w": [
-     8.12,
+     8.13,
      3.16
     ],
     "m": [
@@ -202,13 +202,13 @@
      6.47
     ]
    },
-   "week": 8.12
+   "week": 8.13
   },
   {
    "sym": "TLT",
    "name": "20y+ Treasuries",
    "src": "VXTLT",
-   "price": 82.21,
+   "price": 82.27,
    "iv": 11.3,
    "iv90": 12.1,
    "hv": 12.0,
@@ -257,7 +257,7 @@
    "sym": "GLD",
    "name": "Gold",
    "src": "GVZ",
-   "price": 335.63,
+   "price": 334.62,
    "iv": 26.7,
    "iv90": 26.3,
    "hv": 33.3,
@@ -288,25 +288,25 @@
    "signal": "Sell premium",
    "moves": {
     "d": [
-     5.65,
+     5.63,
      1.68
     ],
     "w": [
-     12.62,
+     12.58,
      3.76
     ],
     "m": [
-     25.87,
+     25.79,
      7.71
     ]
    },
-   "week": 12.62
+   "week": 12.58
   },
   {
    "sym": "XLF",
    "name": "Financials",
    "src": "option chain",
-   "price": 52.94,
+   "price": 52.95,
    "iv": 20.9,
    "iv90": 21.0,
    "hv": 18.7,
@@ -683,6 +683,6 @@
   "vix_now": 24.43,
   "vix_close": 25.4,
   "factor": 0.9618,
-  "spy_pre": 692.86
+  "spy_pre": 691.9
  }
 }
