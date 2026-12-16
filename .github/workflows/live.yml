@@ -37,13 +37,13 @@ jobs:
           git config user.name "capitalrodeo-bot"; git config user.email "actions@users.noreply.github.com"
           START=$(date +%s)
           while true; do
-            ( cd model && python spy_live.py ../out ${{ inputs.force && '--force' || '' }} > /dev/null ) || echo "update failed, will retry next slot"
+            ( cd model && timeout -k 10 600 python spy_live.py ../out ${{ inputs.force && '--force' || '' }} > /dev/null ) || echo "update failed, will retry next slot"
             if [ -f out/live.json ]; then
               cp out/live.json spy/live.json; rm -f out/live.json
               git add spy/live.json
               if ! git diff --cached --quiet; then
                 git commit -q -m "live $(TZ=America/Chicago date '+%Y-%m-%d %H:%M CT')"
-                for i in 1 2 3; do git pull -q --rebase && git push -q && break; sleep 5; done
+                for i in 1 2 3; do timeout 60 git pull -q --rebase && timeout 60 git push -q && break; git rebase --abort 2>/dev/null; sleep 5; done
               fi
             fi
             [ "${{ inputs.force }}" = "true" ] && break
