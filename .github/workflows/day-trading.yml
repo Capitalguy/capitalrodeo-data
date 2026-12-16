@@ -38,7 +38,7 @@ jobs:
             # publish: start from the latest main every time, so a failed rebase can never leave the loop stuck
             rm -rf /tmp/keep && mkdir -p /tmp/keep && cp day-trading/*.json day-trading/*.csv /tmp/keep/ 2>/dev/null || true
             for i in 1 2 3; do
-              git rebase --abort 2>/dev/null; git merge --abort 2>/dev/null
+              git rebase --abort 2>/dev/null || true; git merge --abort 2>/dev/null || true
               timeout 60 git fetch -q origin main && git checkout -q -B main origin/main || { sleep 5; continue; }
               cp /tmp/keep/* day-trading/ 2>/dev/null || true
               git add day-trading/*.json day-trading/*.csv 2>/dev/null || true
