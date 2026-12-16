@@ -1,13 +1,13 @@
 {
- "asof": "2026-12-16T06:45-06:00",
- "asof_label": "6:45 AM CT",
+ "asof": "2026-12-16T07:00-06:00",
+ "asof_label": "7:00 AM CT",
  "session_date": "2026-12-16",
  "prior_session": "2026-12-14",
  "instruments": {
   "SPY": {
    "rating": 2.4,
    "raw_rating": 2.4,
-   "mood": 3.0,
+   "mood": 3.1,
    "mood_label": "Leaning bearish",
    "split": false,
    "pulled": false,
@@ -15,18 +15,18 @@
    "label": "Bearish",
    "z": -1.03,
    "prev_close": 697.43,
-   "exp_gap_pct": -0.66,
-   "exp_open": 692.85,
-   "range_pct": 1.57,
-   "range_lo": 687.43,
+   "exp_gap_pct": -0.65,
+   "exp_open": 692.88,
+   "range_pct": 1.56,
+   "range_lo": 687.47,
    "range_hi": 698.28,
    "gap_fill": 0.453,
    "agreement": 4,
    "groups": {
     "asia": 2.9,
-    "europe": 2.7,
+    "europe": 3.0,
     "futures": 2.8,
-    "cross": 5.8,
+    "cross": 5.7,
     "yesterday": 1.9
    },
    "yday": {
@@ -56,27 +56,27 @@
   },
   "QQQ": {
    "rating": 6.2,
-   "raw_rating": 6.8,
+   "raw_rating": 6.9,
    "mood": 3.7,
    "mood_label": "Leaning bearish",
    "split": true,
    "pulled": true,
    "driver": "Futures-driven: Asia, Europe, Cross-asset and Yesterday disagree",
    "label": "Neutral",
-   "z": 0.18,
+   "z": 0.19,
    "prev_close": 631.8,
-   "exp_gap_pct": 0.39,
-   "exp_open": 634.29,
+   "exp_gap_pct": 0.41,
+   "exp_open": 634.38,
    "range_pct": 2.0,
-   "range_lo": 627.94,
-   "range_hi": 640.65,
+   "range_lo": 628.04,
+   "range_hi": 640.72,
    "gap_fill": 0.635,
    "agreement": 1,
    "groups": {
     "asia": 2.9,
-    "europe": 2.7,
+    "europe": 3.0,
     "futures": 6.6,
-    "cross": 5.8,
+    "cross": 5.7,
     "yesterday": 2.0
    },
    "yday": {
@@ -143,17 +143,17 @@
    "key": "europe",
    "name": "Europe",
    "dot": "live",
-   "detail": "DAX -0.7%, Euro Stoxx 50 -0.8%, FTSE -0.8%, CAC -1.1%",
+   "detail": "DAX -0.6%, Euro Stoxx 50 -0.7%, FTSE -0.7%, CAC -0.9%",
    "ratings": {
-    "SPY": 2.7,
-    "QQQ": 2.7
+    "SPY": 3.0,
+    "QQQ": 3.0
    }
   },
   {
    "key": "futures",
    "name": "US futures",
    "dot": "live",
-   "detail": "ES -0.68%, NQ +0.41%, RTY -0.92% vs the Dec 14 close",
+   "detail": "ES -0.68%, NQ +0.43%, RTY -0.96% vs the Dec 14 close",
    "ratings": {
     "SPY": 2.8,
     "QQQ": 6.6
@@ -163,10 +163,10 @@
    "key": "cross",
    "name": "Cross-asset",
    "dot": "live",
-   "detail": "VIX -2.1%, Dollar +0.4%, 10-yr note -0.1%, Oil -0.3%, Gold -0.1%, Bitcoin -4.5%",
+   "detail": "VIX -2.6%, Dollar +0.3%, 10-yr note -0.1%, Oil -0.1%, Gold -0.0%, Bitcoin -4.9%",
    "ratings": {
-    "SPY": 5.8,
-    "QQQ": 5.8
+    "SPY": 5.7,
+    "QQQ": 5.7
    }
   },
   {
@@ -184,10 +184,10 @@
    "name": "Headlines (B)",
    "dot": "live",
    "ratings": {
-    "SPY": 6.0,
-    "QQQ": 6.0
+    "SPY": 5.8,
+    "QQQ": 5.8
    },
-   "detail": "48 headlines \u00b7 16 positive, 12 negative \u00b7 themes: Tech and AI, Trade and tariffs, Geopolitics",
+   "detail": "49 headlines \u00b7 16 positive, 14 negative \u00b7 themes: Tech and AI, Fed and rates, Trade and tariffs",
    "in_score": false
   },
   {
@@ -200,34 +200,34 @@
   }
  ],
  "news": {
-  "n": 48,
+  "n": 49,
   "pos": 16,
-  "neg": 12,
-  "net": 0.018,
-  "rating": 6.0,
+  "neg": 14,
+  "net": 0.01,
+  "rating": 5.8,
   "themes": [
    "Tech and AI",
-   "Trade and tariffs",
-   "Geopolitics"
+   "Fed and rates",
+   "Trade and tariffs"
   ],
   "feeds": 6
  },
- "vix": 24.41,
+ "vix": 24.29,
  "raw": {
-  "^GDAXI": -0.721,
-  "^STOXX50E": -0.824,
-  "^FTSE": -0.814,
-  "^FCHI": -1.053,
-  "^VIX": -2.086,
-  "DX-Y.NYB": 0.397,
-  "JPY=X": 0.176,
-  "CL=F": -0.271,
-  "GC=F": -0.087,
-  "BTC-USD": -4.531,
-  "ZN=F": -0.058,
-  "ES=F": -0.684,
-  "NQ=F": 0.412,
-  "RTY=F": -0.915,
+  "^GDAXI": -0.588,
+  "^STOXX50E": -0.673,
+  "^FTSE": -0.73,
+  "^FCHI": -0.94,
+  "^VIX": -2.567,
+  "DX-Y.NYB": 0.348,
+  "JPY=X": 0.151,
+  "CL=F": -0.052,
+  "GC=F": -0.011,
+  "BTC-USD": -4.867,
+  "ZN=F": -0.073,
+  "ES=F": -0.68,
+  "NQ=F": 0.427,
+  "RTY=F": -0.957,
   "^N225": -1.108,
   "^HSI": -1.682,
   "000001.SS": -0.288,
