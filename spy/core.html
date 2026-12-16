@@ -84,7 +84,7 @@
     <text x="58" y="346" fill="#A9B4C7" font-size="22" text-anchor="middle">1 · Bearish</text><text x="582" y="346" fill="#A9B4C7" font-size="22" text-anchor="middle">Bullish · 10</text>
    </svg>
    <div class="crw-score dsp"><span id="crw-comp"></span><span style="font-size:22px;color:var(--mut)"> / 10</span></div>
-   <div class="crw-n" id="crw-gdelta">Composite of 12 proprietary indicators</div>
+   <div class="crw-n" id="crw-gdelta">Composite of 11 directional indicators</div>
   </div>
   <div class="crw-plan" style="margin-top:14px">
    <div class="crw-hd" style="margin-top:0"><b style="color:var(--fg);margin:0" id="crw-ydh">Yesterday's trend</b><span class="crw-tag crw-tl"><i class="crw-dot"></i>Live</span></div><div class="crw-src">Based on: SPY, incl. after-hours and premarket; S&amp;P futures (ES)</div>
@@ -104,7 +104,7 @@
    <div class="crw-tg"><span>Volatility</span><div class="crw-tiles" id="crw-tC"></div></div>
   </div>
   <div class="crw-tg" style="margin-top:14px"><span>Volume &amp; money flow: the part that tends to move first <span class="crw-tag crw-tc"><svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><rect x="4" y="5" width="16" height="16" rx="2"/><path d="M16 3v4M8 3v4M4 11h16"/></svg><span class="crw-tct">From the close</span></span></span><div class="crw-tiles" id="crw-tB" style="grid-template-columns:repeat(6,minmax(0,1fr))"></div></div>
-  <div class="crw-legend" style="margin-top:14px"><span>Each indicator rated 1 to 10, ▲▼ change since the close:</span><span><i class="crw-sw" style="background:var(--bull)"></i>6.5+</span><span><i class="crw-sw" style="background:var(--neu)"></i>4.6–6.4</span><span><i class="crw-sw" style="background:var(--bear)"></i>4.5 or less</span></div>
+  <div class="crw-legend" style="margin-top:14px"><span>Each indicator rated 1 to 10, ▲▼ change since the close:</span><span><i class="crw-sw" style="background:var(--bull)"></i>6.5+</span><span><i class="crw-sw" style="background:var(--neu)"></i>4.6–6.4</span><span><i class="crw-sw" style="background:var(--bear)"></i>4.5 or less</span><span style="margin-left:6px">Volatility: 1 calmest to 100 most volatile since 1994, not counted as bull or bear.</span></div>
   <div style="border-top:1px solid var(--line);margin-top:14px;padding-top:2px">
   <div class="crw-n" id="crw-basis" style="margin-top:10px"></div>
   <div class="crw-row"><b id="crw-ow"></b><b class="dsp" id="crw-ov"></b></div><div class="crw-bar"><div id="crw-compb"></div></div>
@@ -154,6 +154,13 @@
  function pbar(id,v){$(id).style.width=Math.max(2,v)+'%';txt(id+'t',v.toFixed(1)+'%')}
  function tug(id,p){var t=$(id);t.textContent='';t.appendChild(el('div','','width:'+p+'%;background:var(--bull)','Bull '+Math.round(p)+'%'));t.appendChild(el('div','','flex:1;justify-content:flex-end;background:var(--bear)',(100-Math.round(p))+'% Bear'));t.appendChild(el('i','','left:40%'));t.appendChild(el('i','','left:60%'))}
  function tiles(id,rs,ps){var T=$(id);T.textContent='';rs.forEach(function(r,i){var d=el('div','crw-t','background:'+col(r)+';color:'+(r>4.5&&r<6.5?'var(--fg)':'var(--bg)'));d.appendChild(el('b','',null,r.toFixed(1)));var p=ps?ps[i]:null;d.appendChild(el('span','',null,word(r)));if(p!=null&&Math.abs(r-p)>=0.3)d.appendChild(el('span','','font-size:10px;font-weight:600;opacity:.85',(r>p?'▲ ':'▼ ')+'from '+p.toFixed(1)));T.appendChild(d)})}
+ function vcol(sc){return sc<=20?'#3FB27F':sc<=40?'#9BCB5A':sc<=60?'#F2C14E':sc<=80?'#FF9A3C':'#E5484D'}
+ function voltile(v){var T=$('crw-tC');T.textContent='';if(!v)return;var d=el('div','crw-t','background:'+vcol(v.score)+';color:#0E1726');
+  d.title='SPY 20-day volatility, annualized, ranked against every day since '+(v.since||'1994')+' (1 = calmest, 100 = most volatile)';
+  var lb=v.label||(v.score<=20?'Very low':v.score<=40?'Low':v.score<=60?'Normal':v.score<=80?'Elevated':v.score<=95?'High':'Extreme'),tr=v.trend||(v.ratio_100d>1.05?'rising':v.ratio_100d<0.95?'falling':'steady');d.appendChild(el('b','',null,String(v.score)));d.appendChild(el('span','',null,lb));
+  d.appendChild(el('span','','font-size:10px;font-weight:600;opacity:.85',v.ann_pct.toFixed(0)+'% p.a.'+(tr==='rising'?' ▲':tr==='falling'?' ▼':'')));
+  if(v.prev_score!=null&&Math.abs(v.score-v.prev_score)>=3)d.appendChild(el('span','','font-size:10px;font-weight:600;opacity:.85',(v.score>v.prev_score?'▲ ':'▼ ')+'from '+v.prev_score));
+  T.appendChild(d)}
  function needle0(s){var t=(s-1)/9*Math.PI;$('crw-needle0').setAttribute('x2',(320-205*Math.cos(t)).toFixed(1));$('crw-needle0').setAttribute('y2',(320-205*Math.sin(t)).toFixed(1))}
  function gauge(s){var cx=320,cy=320,r=250,pt=function(v){var t=(v-1)/9*Math.PI;return [cx-r*Math.cos(t),cy-r*Math.sin(t)]};
   var arc=function(a,b){var p=pt(a),q=pt(b);return 'M '+p[0].toFixed(1)+' '+p[1].toFixed(1)+' A '+r+' '+r+' 0 0 1 '+q[0].toFixed(1)+' '+q[1].toFixed(1)};
@@ -221,7 +228,7 @@
    txt('crw-basis',L.prov?('Price indicators recalculated with '+(pre?"today's implied open of "+f0(L.open):'the session so far')+'. Volume indicators use '+dayName+"'s close."):'');
    var gw=$('crw-gword');gw.textContent=word(V.c).toUpperCase();gw.style.color=V.c>=6.5?'var(--bull)':V.c<=4.5?'var(--bear)':'var(--gold)';
    var dl=function(a,b){return Math.abs(a-b)>=0.05?' ('+(a>b?'▲':'▼')+Math.abs(a-b).toFixed(1)+')':''};txt('crw-ow','Overall: '+word(V.c));txt('crw-ov',V.c.toFixed(1)+dl(V.c,V.c0));bar('crw-compb',V.c);txt('crw-ps',V.p.toFixed(1)+dl(V.p,V.p0));bar('crw-psb',V.p);txt('crw-vs',V.v.toFixed(1));bar('crw-vsb',V.v);
-   var all=[];if(V.r){all=V.r.slice();tiles('crw-tA',V.r.slice(0,5),V.r0.slice(0,5));tiles('crw-tB',V.r.slice(5,11),V.r0.slice(5,11));tiles('crw-tC',V.r.slice(11,12),V.r0.slice(11,12))}else{D.tiles.forEach(function(g){all=all.concat(g.ratings);if(g.group.indexOf('Price')===0)tiles('crw-tA',g.ratings);else if(g.group.indexOf('Vol')===0&&g.group.indexOf('Volume')!==0)tiles('crw-tC',g.ratings);else tiles('crw-tB',g.ratings)})}
+   var all=[];if(V.r){all=V.r.slice();tiles('crw-tA',V.r.slice(0,5),V.r0.slice(0,5));tiles('crw-tB',V.r.slice(5,11),V.r0.slice(5,11));voltile(L.vol||D.vol);all=all.slice(0,11)}else{D.tiles.forEach(function(g){if(g.group.indexOf('Price')===0){all=all.concat(g.ratings);tiles('crw-tA',g.ratings)}else if(g.group.indexOf('Vol')===0&&g.group.indexOf('Volume')!==0)voltile(D.vol);else{all=all.concat(g.ratings);tiles('crw-tB',g.ratings)}})}
    var nb=all.filter(function(r){return r>=6.5}).length,ne=all.filter(function(r){return r<=4.5}).length,nn=all.length-nb-ne;
    var c=$('crw-counts');c.textContent='';c.appendChild(el('span','','color:var(--bull)',nb+' bullish'));c.appendChild(document.createTextNode(' · '));c.appendChild(el('span','','color:#C9D1DE',nn+' neutral'));c.appendChild(document.createTextNode(' · '));c.appendChild(el('span','','color:var(--bear)',ne+' bearish'));
    tug('crw-tug1',D.p_up);tug('crw-tug2',D.p_up_weighted);
