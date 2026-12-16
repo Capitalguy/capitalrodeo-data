@@ -39,12 +39,17 @@ jobs:
           while true; do
             ( cd model && timeout -k 10 600 python spy_live.py ../out ${{ inputs.force && '--force' || '' }} > /dev/null ) || echo "update failed, will retry next slot"
             if [ -f out/live.json ]; then
-              cp out/live.json spy/live.json; rm -f out/live.json
-              git add spy/live.json
-              if ! git diff --cached --quiet; then
+              mv out/live.json /tmp/live.json
+              # publish: start from the latest main every time, so a failed rebase can never leave the loop stuck
+              for i in 1 2 3; do
+                git rebase --abort 2>/dev/null; git merge --abort 2>/dev/null
+                timeout 60 git fetch -q origin main && git checkout -q -B main origin/main || { sleep 5; continue; }
+                cp /tmp/live.json spy/live.json; git add spy/live.json
+                git diff --cached --quiet && break
                 git commit -q -m "live $(TZ=America/Chicago date '+%Y-%m-%d %H:%M CT')"
-                for i in 1 2 3; do timeout 60 git pull -q --rebase && timeout 60 git push -q && break; git rebase --abort 2>/dev/null; sleep 5; done
-              fi
+                timeout 60 git push -q origin main && break
+                sleep 5
+              done
             fi
             [ "${{ inputs.force }}" = "true" ] && break
             NOW=$(date +%s); H=$(TZ=America/Chicago date +%-H); M=$(TZ=America/Chicago date +%-M)
