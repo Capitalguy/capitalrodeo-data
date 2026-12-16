@@ -1,6 +1,6 @@
 {
- "asof": "2026-12-16T02:55-06:00",
- "asof_label": "2:55 AM CT",
+ "asof": "2026-12-16T03:00-06:00",
+ "asof_label": "3:00 AM CT",
  "SPY": {
   "last": 687.7,
   "prev_close": 688.53,
@@ -50,17 +50,7 @@
    "dist_pct": -0.23
   },
   "in_session": false,
-  "implied": {
-   "expiry": "2026-12-16",
-   "dte": 0,
-   "strike": 690.0,
-   "straddle": 8.0,
-   "move_pct": 1.16,
-   "low": 679.7,
-   "high": 695.7,
-   "quotes": "last quotes from the prior session",
-   "model_range_pct": 1.57
-  }
+  "implied": null
  },
  "QQQ": {
   "last": 625.47,
@@ -111,29 +101,19 @@
    "dist_pct": -0.43
   },
   "in_session": false,
-  "implied": {
-   "expiry": "2026-12-16",
-   "dte": 0,
-   "strike": 625.0,
-   "straddle": 9.73,
-   "move_pct": 1.56,
-   "low": 615.74,
-   "high": 635.2,
-   "quotes": "last quotes from the prior session",
-   "model_range_pct": 2.0
-  }
+  "implied": null
  },
  "vix_term": {
   "vix9d": 25.27,
   "vix9d_prev": 23.29,
-  "vix": 24.4,
+  "vix": 24.37,
   "vix_prev": 24.61,
   "vix3m": 25.06,
   "vix3m_prev": 24.22,
   "vix6m": 25.54,
   "vix6m_prev": 24.89,
-  "ratio_3m": 0.974,
-  "ratio_9d": 1.036,
+  "ratio_3m": 0.972,
+  "ratio_9d": 1.037,
   "rating": 3.9,
   "state": "Flat: caution"
  },
