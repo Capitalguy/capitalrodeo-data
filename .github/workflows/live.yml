@@ -43,7 +43,7 @@ jobs:
               # publish: start from the latest main every time, so a failed rebase can never leave the loop stuck
               for i in 1 2 3; do
                 git rebase --abort 2>/dev/null || true; git merge --abort 2>/dev/null || true
-                timeout 60 git fetch -q origin main && git checkout -q -B main origin/main || { sleep 5; continue; }
+                timeout 60 git fetch -q origin main && git checkout -q -f -B main origin/main || { sleep 5; continue; }
                 cp /tmp/live.json spy/live.json; git add spy/live.json
                 git diff --cached --quiet && break
                 git commit -q -m "live $(TZ=America/Chicago date '+%Y-%m-%d %H:%M CT')"
