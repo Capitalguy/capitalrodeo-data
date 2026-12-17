@@ -19,7 +19,7 @@ jobs:
               try: print('OK  ',n,'|',f())
               except Exception as e: print('FAIL',n,'|',type(e).__name__,str(e)[:160])
           for u in ['https://finviz.com/calendar/economic','https://finviz.com/calendar.ashx?v=economic',
-                    'https://api.nasdaq.com/api/calendar/economicevents?date=2026-12-10','https://api.nasdaq.com/api/calendar/economicevents?date=2026-12-16',
+                    'https://api.nasdaq.com/api/calendar/economicevents?date=2026-12-17','https://api.nasdaq.com/api/calendar/economicevents?date=2026-12-18',
                     'https://www.nasdaq.com/feed/rssoutbound?category=Economy']:
               def g(u=u):
                   r=requests.get(u,headers={**H,'Accept':'application/json, text/html'},timeout=30); t=r.text
