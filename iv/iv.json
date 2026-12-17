@@ -1,8 +1,8 @@
 {
  "session": "pre",
  "session_label": "Premarket \u00b7 options open 8:30 AM CT",
- "asof": "2026-12-17T05:00-06:00",
- "asof_label": "5:00 AM CT",
+ "asof": "2026-12-17T05:15-06:00",
+ "asof_label": "5:15 AM CT",
  "session_date": "2026-12-16",
  "regime": {
   "head": "Elevated \u00b7 options leaning rich",
@@ -68,7 +68,7 @@
    "sym": "SPY",
    "name": "S&P 500",
    "src": "VIX",
-   "price": 705.23,
+   "price": 704.41,
    "iv": 18.2,
    "iv90": 20.1,
    "hv": 27.8,
@@ -99,25 +99,25 @@
    "signal": "Neutral",
    "moves": {
     "d": [
-     8.09,
+     8.08,
      1.15
     ],
     "w": [
-     18.08,
+     18.06,
      2.56
     ],
     "m": [
-     37.05,
+     37.01,
      5.25
     ]
    },
-   "week": 18.08
+   "week": 18.06
   },
   {
    "sym": "QQQ",
    "name": "Nasdaq-100",
    "src": "VXN",
-   "price": 651.44,
+   "price": 650.6,
    "iv": 25.0,
    "iv90": 27.7,
    "hv": 41.7,
@@ -148,25 +148,25 @@
    "signal": "Neutral",
    "moves": {
     "d": [
-     10.26,
+     10.25,
      1.57
     ],
     "w": [
-     22.94,
+     22.91,
      3.52
     ],
     "m": [
-     47.01,
+     46.95,
      7.22
     ]
    },
-   "week": 22.94
+   "week": 22.91
   },
   {
    "sym": "IWM",
    "name": "Russell 2000",
    "src": "option chain",
-   "price": 260.13,
+   "price": 259.94,
    "iv": 19.8,
    "iv90": 21.9,
    "hv": 25.0,
@@ -194,21 +194,21 @@
      1.25
     ],
     "w": [
-     7.26,
+     7.25,
      2.79
     ],
     "m": [
-     14.87,
+     14.86,
      5.72
     ]
    },
-   "week": 7.26
+   "week": 7.25
   },
   {
    "sym": "TLT",
    "name": "20y+ Treasuries",
    "src": "VXTLT",
-   "price": 81.02,
+   "price": 80.99,
    "iv": 11.0,
    "iv90": 11.8,
    "hv": 12.6,
@@ -243,7 +243,7 @@
      0.69
     ],
     "w": [
-     1.26,
+     1.25,
      1.55
     ],
     "m": [
@@ -251,13 +251,13 @@
      3.18
     ]
    },
-   "week": 1.26
+   "week": 1.25
   },
   {
    "sym": "GLD",
    "name": "Gold",
    "src": "GVZ",
-   "price": 336.64,
+   "price": 336.45,
    "iv": 27.0,
    "iv90": 26.3,
    "hv": 33.5,
@@ -288,7 +288,7 @@
    "signal": "Sell premium",
    "moves": {
     "d": [
-     5.73,
+     5.72,
      1.7
     ],
     "w": [
@@ -296,7 +296,7 @@
      3.8
     ],
     "m": [
-     26.24,
+     26.22,
      7.79
     ]
    },
@@ -691,6 +691,6 @@
   "vix_now": 21.94,
   "vix_close": 23.86,
   "factor": 0.9195,
-  "spy_pre": 705.23
+  "spy_pre": 704.41
  }
 }
