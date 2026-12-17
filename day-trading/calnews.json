@@ -1,6 +1,6 @@
 {
- "asof": "2026-12-17T05:00-06:00",
- "asof_label": "5:00 AM CT",
+ "asof": "2026-12-17T05:15-06:00",
+ "asof_label": "5:15 AM CT",
  "calendar": {
   "days": [
    {
@@ -346,8 +346,8 @@
       "event": "Housing Starts",
       "impact": "Medium",
       "actual": "",
-      "consensus": "1.260M",
-      "previous": "1.309M",
+      "consensus": "",
+      "previous": "9.9%",
       "tone": null,
       "surprise": null,
       "released": false
@@ -358,8 +358,8 @@
       "event": "Housing Starts",
       "impact": "Medium",
       "actual": "",
-      "consensus": "",
-      "previous": "9.9%",
+      "consensus": "1.260M",
+      "previous": "1.309M",
       "tone": null,
       "surprise": null,
       "released": false
@@ -882,37 +882,50 @@
  },
  "news": [
   {
-   "title": "The Investment Bargain for Those Who Think the Fed Will Fail on Inflation",
-   "url": "https://www.wsj.com/finance/investing/the-investment-bargain-for-those-who-think-the-fed-will-fail-on-inflation-cc363e22?mod=rss_markets_main",
+   "title": "The Perils of Pressuring the Fed",
+   "url": "https://www.wsj.com/economy/the-perils-of-pressuring-the-fed-38e06178?mod=rss_markets_main",
    "source": "WSJ",
-   "time": "4:30 AM",
-   "age_min": 30,
+   "time": "4:59 AM",
+   "age_min": 16,
    "topic": "Fed and rates",
    "tone": "bearish",
    "outlets": [
     "WSJ"
    ],
-   "score": 4.03
+   "score": 4.09
+  },
+  {
+   "title": "The Investment Bargain for Those Who Think the Fed Will Fail on Inflation",
+   "url": "https://www.wsj.com/finance/investing/the-investment-bargain-for-those-who-think-the-fed-will-fail-on-inflation-cc363e22?mod=rss_markets_main",
+   "source": "WSJ",
+   "time": "4:30 AM",
+   "age_min": 45,
+   "topic": "Fed and rates",
+   "tone": "bearish",
+   "outlets": [
+    "WSJ"
+   ],
+   "score": 3.91
   },
   {
    "title": "Potential BOE Rate Hike Could Provide Limited Support to Sterling",
    "url": "https://www.wsj.com/finance/currencies/yen-consolidates-as-bojs-two-day-meeting-kicks-off-0a945f6c?mod=rss_markets_main",
    "source": "WSJ",
    "time": "4:28 AM",
-   "age_min": 32,
+   "age_min": 47,
    "topic": "Fed and rates",
    "tone": "bullish",
    "outlets": [
     "WSJ"
    ],
-   "score": 3.83
+   "score": 3.71
   },
   {
    "title": "Wall St futures rise as chips extend rally; Micron results awaited",
    "url": "https://www.reuters.com/business/wall-st-futures-rise-chips-extend-rally-micron-results-awaited-2026-12-17/",
    "source": "Reuters",
    "time": "4:19 AM",
-   "age_min": 41,
+   "age_min": 56,
    "topic": "Market moves",
    "tone": "bullish",
    "outlets": [
@@ -920,101 +933,90 @@
     "Reuters",
     "Stocktwits"
    ],
-   "score": 3.54
+   "score": 3.43
   },
   {
    "title": "Stock Market Today: Nasdaq Futures Jump on Tech Optimism",
    "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-17-2026",
    "source": "WSJ",
    "time": "3:56 AM",
-   "age_min": 64,
+   "age_min": 79,
    "topic": "Growth",
    "tone": "bullish",
    "outlets": [
     "WSJ"
    ],
-   "score": 3.35
+   "score": 3.24
   },
   {
    "title": "Senate Banking chair Tim Scott to ask Lutnick if U.S. was too slow to stop advanced Nvidia chips from reaching China",
    "url": "https://www.cnbc.com/2026/12/17/tim-scott-lutnick-chip-exports-china.html",
    "source": "CNBC",
    "time": "4:57 AM",
-   "age_min": 3,
+   "age_min": 18,
    "topic": "Trade and tariffs",
    "tone": "neutral",
    "outlets": [
     "CNBC",
     "NYT"
    ],
-   "score": 3.34
+   "score": 3.24
   },
   {
    "title": "Treasury, European Bond Yields Rise Ahead of BOE, ECB Rate Decisions",
    "url": "https://www.wsj.com/finance/investing/u-s-treasury-yields-rise-europe-focuses-on-german-funding-plans-boe-and-ecb-meetings-67c21b49?mod=rss_markets_main",
    "source": "WSJ",
    "time": "3:46 AM",
-   "age_min": 74,
+   "age_min": 89,
    "topic": "Bonds and yields",
    "tone": "bullish",
    "outlets": [
     "Reuters",
     "WSJ"
    ],
-   "score": 3.32
+   "score": 3.22
+  },
+  {
+   "title": "Stock futures climb as S&P 500 fights to hold 2026 gains",
+   "url": "https://www.cnbc.com/2026/12/16/stock-market-today-live-updates.html",
+   "source": "CNBC",
+   "time": "5:13 AM",
+   "age_min": 2,
+   "topic": "Market moves",
+   "tone": "neutral",
+   "outlets": [
+    "CNBC",
+    "Nasdaq",
+    "WSJ"
+   ],
+   "score": 3.14
   },
   {
    "title": "Why Women at the Top of Europe\u2019s Central Bank Are a Rare Sight",
    "url": "https://www.nytimes.com/2026/12/17/business/christine-lagarde-ecb-gender-women.html",
    "source": "NYT",
    "time": "4:02 AM",
-   "age_min": 58,
+   "age_min": 73,
    "topic": "Fed and rates",
    "tone": "bullish",
    "outlets": [
     "NYT"
    ],
-   "score": 3.21
+   "score": 3.11
   },
   {
    "title": "The stock market is pricing in almost double the recession risk that Wall Street economists see",
    "url": "https://www.marketwatch.com/story/the-stock-market-is-pricing-in-almost-double-the-recession-risk-that-wall-street-economists-see-f448220a",
    "source": "MarketWatch",
    "time": "4:04 AM",
-   "age_min": 56,
+   "age_min": 71,
    "topic": "Growth",
    "tone": "bearish",
    "outlets": [
     "MarketWatch"
    ],
-   "score": 3.06
-  },
-  {
-   "title": "3 Things Investors Should Know About Powell's Q4",
-   "url": "https://www.nasdaq.com/articles/3-things-investors-should-know-about-powells-q4",
-   "source": "Nasdaq",
-   "time": "4:31 AM",
-   "age_min": 29,
-   "topic": "Fed and rates",
-   "tone": "neutral",
-   "outlets": [
-    "Nasdaq"
-   ],
-   "score": 2.82
-  },
-  {
-   "title": "Asian stocks rally as AI trades roar back, central banks loom",
-   "url": "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-17/",
-   "source": "Reuters",
-   "time": "1:12 AM",
-   "age_min": 228,
-   "topic": "Fed and rates",
-   "tone": "bullish",
-   "outlets": [
-    "Reuters"
-   ],
-   "score": 2.56
+   "score": 2.97
   }
  ],
- "news_pool": 232
+ "news_pool": 230
 }
