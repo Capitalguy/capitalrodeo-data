@@ -1,8 +1,8 @@
 {
- "asof": "2026-12-18T09:25-06:00",
- "asof_label": "9:25 AM CT",
+ "asof": "2026-12-18T09:30-06:00",
+ "asof_label": "9:30 AM CT",
  "session_date": "2026-12-18",
- "minutes": 60,
+ "minutes": 65,
  "instruments": {
   "SPY": {
    "rating": 10.0,
@@ -10,51 +10,51 @@
    "day_type": "Trend day up",
    "call": 5.5,
    "follow": null,
-   "last": 721.47,
+   "last": 722.36,
    "open": 716.97,
-   "vwap": 717.56,
+   "vwap": 717.74,
    "or_high": 719.65,
    "or_low": 714.69,
-   "day_pct": 0.33,
-   "since_open_pct": 0.63,
+   "day_pct": 0.45,
+   "since_open_pct": 0.75,
    "gap_pct": -0.29,
    "pace": 1.5,
    "signals": {
-    "vwap": 0.899,
+    "vwap": 0.942,
     "or": 1.0,
-    "breadth": 0.861,
+    "breadth": 1.0,
     "lead": 1.0,
-    "risk": 0.788,
-    "fear": 0.731,
+    "risk": 0.775,
+    "fear": 0.802,
     "volume": 1.0,
-    "rates": -0.348,
+    "rates": -0.338,
     "morning": 1.0
    }
   },
   "QQQ": {
    "rating": 10.0,
-   "change": 1.8,
+   "change": 0.0,
    "day_type": "Trend day up",
    "call": 5.5,
    "follow": null,
-   "last": 669.86,
+   "last": 670.29,
    "open": 664.88,
-   "vwap": 665.8,
+   "vwap": 665.91,
    "or_high": 669.15,
    "or_low": 663.34,
-   "day_pct": 0.35,
-   "since_open_pct": 0.75,
+   "day_pct": 0.41,
+   "since_open_pct": 0.81,
    "gap_pct": -0.4,
-   "pace": 1.41,
+   "pace": 1.28,
    "signals": {
-    "vwap": 0.78,
-    "or": 0.865,
-    "breadth": 0.861,
-    "lead": 0.332,
-    "risk": 0.788,
-    "fear": 0.731,
-    "volume": 0.813,
-    "rates": -0.348,
+    "vwap": 0.824,
+    "or": 1.0,
+    "breadth": 1.0,
+    "lead": 0.237,
+    "risk": 0.775,
+    "fear": 0.802,
+    "volume": 0.558,
+    "rates": -0.338,
     "morning": 1.0
    }
   }
@@ -65,10 +65,10 @@
    "name": "VWAP",
    "dot": "live",
    "ratings": {
-    "SPY": 9.5,
-    "QQQ": 9.0
+    "SPY": 9.7,
+    "QQQ": 9.2
    },
-   "detail": "SPY: Above VWAP 717.56 (+0.55%), VWAP rising \u00b7 QQQ above"
+   "detail": "SPY: Above VWAP 717.74 (+0.64%), VWAP rising \u00b7 QQQ above"
   },
   {
    "key": "or",
@@ -76,7 +76,7 @@
    "dot": "open",
    "ratings": {
     "SPY": 10.0,
-    "QQQ": 9.4
+    "QQQ": 10.0
    },
    "detail": "SPY: Above the 30-min high 719.65 \u00b7 QQQ above"
   },
@@ -85,10 +85,10 @@
    "name": "Breadth",
    "dot": "live",
    "ratings": {
-    "SPY": 9.4,
-    "QQQ": 9.4
+    "SPY": 10.0,
+    "QQQ": 10.0
    },
-   "detail": "10 of 11 sectors and 39 of the top 50 holdings green"
+   "detail": "11 of 11 sectors and 40 of the top 50 holdings green"
   },
   {
    "key": "lead",
@@ -96,9 +96,9 @@
    "dot": "live",
    "ratings": {
     "SPY": 10.0,
-    "QQQ": 7.0
+    "QQQ": 6.6
    },
-   "detail": "RSP +0.59% vs SPY, IWM +0.35% vs SPY \u00b7 QQQ +0.02% vs SPY"
+   "detail": "RSP +0.61% vs SPY, IWM +0.33% vs SPY \u00b7 QQQ -0.04% vs SPY"
   },
   {
    "key": "risk",
@@ -108,17 +108,17 @@
     "SPY": 9.0,
     "QQQ": 9.0
    },
-   "detail": "Tech, financials, discretionary +0.94% vs utilities, staples, health care -0.00% since open"
+   "detail": "Tech, financials, discretionary +1.08% vs utilities, staples, health care +0.15% since open"
   },
   {
    "key": "fear",
    "name": "Fear",
    "dot": "live",
    "ratings": {
-    "SPY": 8.8,
-    "QQQ": 8.8
+    "SPY": 9.1,
+    "QQQ": 9.1
    },
-   "detail": "VIX 19.33, -8.8% since open"
+   "detail": "VIX 19.15, -9.6% since open"
   },
   {
    "key": "volume",
@@ -126,19 +126,19 @@
    "dot": "live",
    "ratings": {
     "SPY": 10.0,
-    "QQQ": 9.2
+    "QQQ": 8.0
    },
-   "detail": "SPY 150% of normal for this time \u00b7 QQQ 141% of normal for this time"
+   "detail": "SPY 150% of normal for this time \u00b7 QQQ 128% of normal for this time"
   },
   {
    "key": "rates",
    "name": "Rates and dollar",
    "dot": "live",
    "ratings": {
-    "SPY": 3.9,
-    "QQQ": 3.9
+    "SPY": 4.0,
+    "QQQ": 4.0
    },
-   "detail": "10-yr +0.4 bp, dollar +0.39% since open"
+   "detail": "10-yr +0.8 bp, dollar +0.36% since open"
   },
   {
    "key": "morning",
@@ -148,8 +148,8 @@
     "SPY": 10.0,
     "QQQ": 10.0
    },
-   "detail": "SPY: Premarket call 5.5 \u00b7 no clear morning lean \u00b7 +0.63% since open \u00b7 QQQ +0.75%"
+   "detail": "SPY: Premarket call 5.5 \u00b7 no clear morning lean \u00b7 +0.75% since open \u00b7 QQQ +0.81%"
   }
  ],
- "next_update": "9:30 AM CT"
+ "next_update": "9:35 AM CT"
 }
