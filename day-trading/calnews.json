@@ -1,6 +1,6 @@
 {
- "asof": "2026-12-18T08:45-06:00",
- "asof_label": "8:45 AM CT",
+ "asof": "2026-12-18T09:00-06:00",
+ "asof_label": "9:00 AM CT",
  "calendar": {
   "days": [
    {
@@ -393,60 +393,60 @@
       "ts": "2026-12-18T09:00:00-06:00",
       "event": "Michigan 5 Year Inflation Expectations Final",
       "impact": "High",
-      "actual": "",
+      "actual": "3.2%",
       "consensus": "3.2%",
       "previous": "3.3%",
-      "tone": null,
-      "surprise": null,
-      "released": false
+      "tone": "in line",
+      "surprise": 0.0,
+      "released": true
      },
      {
       "time": "9:00 AM",
       "ts": "2026-12-18T09:00:00-06:00",
       "event": "Michigan Consumer Expectations Final",
       "impact": "High",
-      "actual": "",
+      "actual": "58.7",
       "consensus": "",
-      "previous": "52.9",
+      "previous": "58.8",
       "tone": null,
       "surprise": null,
-      "released": false
+      "released": true
      },
      {
       "time": "9:00 AM",
       "ts": "2026-12-18T09:00:00-06:00",
       "event": "Michigan Consumer Sentiment Final",
       "impact": "High",
-      "actual": "",
+      "actual": "56.4",
       "consensus": "55.8",
       "previous": "51.5",
-      "tone": null,
-      "surprise": null,
-      "released": false
+      "tone": "bullish",
+      "surprise": 0.6,
+      "released": true
      },
      {
       "time": "9:00 AM",
       "ts": "2026-12-18T09:00:00-06:00",
       "event": "Michigan Current Conditions Final",
       "impact": "High",
-      "actual": "",
+      "actual": "52.9",
       "consensus": "",
       "previous": "49.4",
       "tone": null,
       "surprise": null,
-      "released": false
+      "released": true
      },
      {
       "time": "9:00 AM",
       "ts": "2026-12-18T09:00:00-06:00",
       "event": "Michigan Inflation Expectations Final",
       "impact": "High",
-      "actual": "",
+      "actual": "3.5%",
       "consensus": "3.5%",
       "previous": "3.7%",
-      "tone": null,
-      "surprise": null,
-      "released": false
+      "tone": "in line",
+      "surprise": 0.0,
+      "released": true
      }
     ]
    },
@@ -843,13 +843,13 @@
    }
   ],
   "next_high": {
-   "time": "9:00 AM",
-   "ts": "2026-12-18T09:00:00-06:00",
-   "event": "Michigan 5 Year Inflation Expectations Final",
+   "time": "7:30 AM",
+   "ts": "2026-12-23T07:30:00-06:00",
+   "event": "Core PCE Price Index MoM",
    "impact": "High",
    "actual": "",
-   "consensus": "3.2%",
-   "previous": "3.3%",
+   "consensus": "",
+   "previous": "0.3%",
    "tone": null,
    "surprise": null,
    "released": false
@@ -857,140 +857,140 @@
  },
  "news": [
   {
-   "title": "Sterling Lifted by Prospect of February BOE Rate Hike",
-   "url": "https://www.wsj.com/finance/currencies/yen-consolidates-ahead-of-bojs-rate-decision-5fe5dadf?mod=rss_markets_main",
-   "source": "WSJ",
-   "time": "8:17 AM",
-   "age_min": 28,
-   "topic": "Fed and rates",
-   "tone": "bullish",
-   "outlets": [
-    "WSJ"
-   ],
-   "score": 3.95
-  },
-  {
-   "title": "U.S. Stock Futures Mixed as Micron Earnings Pull Nasdaq Lower",
-   "url": "https://www.wsj.com/finance/stocks/u-s-stock-futures-slip-as-micron-earnings-pull-nasdaq-lower-de3ac9f1?mod=rss_markets_main",
-   "source": "WSJ",
-   "time": "7:15 AM",
-   "age_min": 90,
-   "topic": "Megacap earnings",
-   "tone": "bearish",
-   "outlets": [
-    "CNBC",
-    "WSJ",
-    "Yahoo Finance"
-   ],
-   "score": 3.93
-  },
-  {
    "title": "New York Fed President Williams says AI-driven inflation likely will require higher interest rates",
    "url": "https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html",
    "source": "CNBC",
-   "time": "8:32 AM",
+   "time": "8:48 AM",
    "age_min": 12,
    "topic": "Fed and rates",
    "tone": "bullish",
    "outlets": [
+    "Bloomberg",
     "CNBC"
    ],
-   "score": 3.91
+   "score": 5.28
+  },
+  {
+   "title": "Stock Market Today: Dow Rises Ahead Of Inflation Survey; Micron Dives On Earnings (Live Coverage)",
+   "url": "https://finance.yahoo.com/m/acf2efb4-8ba2-3f9e-9ab0-fc3070256a92/stock-market-today%3A-dow-rises.html?.tsrc=rss",
+   "source": "Yahoo Finance",
+   "time": "8:46 AM",
+   "age_min": 13,
+   "topic": "Inflation",
+   "tone": "bullish",
+   "outlets": [
+    "MarketWatch",
+    "Yahoo Finance"
+   ],
+   "score": 4.18
   },
   {
    "title": "US Stocks Waver as Micron Dents AI Optimism: Markets Wrap",
    "url": "https://www.bloomberg.com/news/articles/2026-12-17/stock-market-today-dow-s-p-live-updates",
    "source": "Bloomberg",
    "time": "8:42 AM",
-   "age_min": 3,
+   "age_min": 18,
    "topic": "Growth",
    "tone": "bullish",
    "outlets": [
     "Bloomberg"
    ],
-   "score": 3.67
-  },
-  {
-   "title": "Stock Market Today: Dow Dips Ahead Of Inflation Survey; Micron Dives On Earnings (Live Coverage)",
-   "url": "https://finance.yahoo.com/m/acf2efb4-8ba2-3f9e-9ab0-fc3070256a92/stock-market-today%3A-dow-dips.html?.tsrc=rss",
-   "source": "Yahoo Finance",
-   "time": "7:50 AM",
-   "age_min": 54,
-   "topic": "Inflation",
-   "tone": "neutral",
-   "outlets": [
-    "MarketWatch",
-    "Yahoo Finance"
-   ],
-   "score": 3.62
+   "score": 3.55
   },
   {
    "title": "Micron offers year-end reassurance on AI buildout. But skepticism remains",
    "url": "https://www.cnbc.com/2026/12/18/micron-closes-2026-on-reassuring-note-for-ai-buildout-skeptics-remain.html",
    "source": "CNBC",
    "time": "8:43 AM",
-   "age_min": 2,
+   "age_min": 17,
    "topic": "Growth",
    "tone": "neutral",
    "outlets": [
     "CNBC"
    ],
-   "score": 3.13
+   "score": 3.03
+  },
+  {
+   "title": "U.S. Stock Futures Mixed as Micron Earnings Pull Nasdaq Lower",
+   "url": "https://www.wsj.com/finance/stocks/u-s-stock-futures-slip-as-micron-earnings-pull-nasdaq-lower-de3ac9f1?mod=rss_markets_main",
+   "source": "WSJ",
+   "time": "7:15 AM",
+   "age_min": 105,
+   "topic": "Megacap earnings",
+   "tone": "bearish",
+   "outlets": [
+    "WSJ",
+    "Yahoo Finance"
+   ],
+   "score": 3.03
   },
   {
    "title": "Belgian Coalition Collapse Risks Market Trust, Central Bank Says",
    "url": "https://www.bloomberg.com/news/articles/2026-12-18/belgian-coalition-collapse-risks-market-trust-central-bank-says",
    "source": "Bloomberg",
    "time": "6:08 AM",
-   "age_min": 157,
+   "age_min": 172,
    "topic": "Fed and rates",
    "tone": "bearish",
    "outlets": [
     "Bloomberg"
    ],
-   "score": 2.99
+   "score": 2.89
   },
   {
    "title": "S&P 500, Nasdaq open subdued as Micron results halt AI rally",
    "url": "https://www.reuters.com/business/us-stock-futures-dip-chip-rally-pauses-micron-nike-slide-after-results-2026-12-18/",
    "source": "Reuters",
    "time": "8:39 AM",
-   "age_min": 6,
+   "age_min": 21,
    "topic": "Market moves",
    "tone": "bullish",
    "outlets": [
     "MarketWatch",
     "Reuters"
    ],
-   "score": 2.87
+   "score": 2.78
   },
   {
    "title": "Gold on Track for Weekly Loss on Fed Rate-Hike Outlook",
    "url": "https://www.wsj.com/finance/commodities-futures/gold-wavers-as-markets-weigh-central-bank-decisions-126126a9?mod=rss_markets_main",
    "source": "WSJ",
    "time": "3:16 AM",
-   "age_min": 329,
+   "age_min": 344,
    "topic": "Fed and rates",
    "tone": "bearish",
    "outlets": [
     "CNBC",
     "WSJ"
    ],
-   "score": 2.86
+   "score": 2.77
   },
   {
    "title": "Stock Market Today: Micron Guidance Disappoints, Denting Tech Momentum",
    "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-18-2026",
    "source": "WSJ",
    "time": "8:36 AM",
-   "age_min": 9,
+   "age_min": 24,
    "topic": "Megacap earnings",
    "tone": "bearish",
    "outlets": [
     "WSJ"
    ],
-   "score": 2.79
+   "score": 2.71
+  },
+  {
+   "title": "Wall St Week Ahead Inflation data headlines holiday-shortened week as investors hope for Santa rally",
+   "url": "https://www.reuters.com/business/wall-st-week-ahead-inflation-data-headlines-holiday-shortened-week-investors-2026-12-18/",
+   "source": "Reuters",
+   "time": "4:04 AM",
+   "age_min": 296,
+   "topic": "Inflation",
+   "tone": "bullish",
+   "outlets": [
+    "Reuters"
+   ],
+   "score": 2.47
   }
  ],
- "news_pool": 235
+ "news_pool": 234
 }
