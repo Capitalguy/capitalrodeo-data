@@ -1,6 +1,6 @@
 {
- "asof": "2026-12-18T06:00-06:00",
- "asof_label": "6:00 AM CT",
+ "asof": "2026-12-18T06:15-06:00",
+ "asof_label": "6:15 AM CT",
  "calendar": {
   "days": [
    {
@@ -180,9 +180,9 @@
       "ts": "2026-12-17T07:30:00-06:00",
       "event": "Continuing Jobless Claims",
       "impact": "High",
-      "actual": "1,683K",
+      "actual": "1683K",
       "consensus": "",
-      "previous": "1,653K",
+      "previous": "1653K",
       "tone": null,
       "surprise": null,
       "released": true
@@ -218,7 +218,7 @@
       "impact": "Medium",
       "actual": "1.191M",
       "consensus": "1.255M",
-      "previous": "1.309M",
+      "previous": "1.282M",
       "tone": "bearish",
       "surprise": -64000.0,
       "released": true
@@ -230,7 +230,7 @@
       "impact": "Medium",
       "actual": "-7.1%",
       "consensus": "",
-      "previous": "9.9%",
+      "previous": "7.1%",
       "tone": null,
       "surprise": null,
       "released": true
@@ -350,7 +350,7 @@
       "impact": "Medium",
       "actual": "-0.6%",
       "consensus": "0.3%",
-      "previous": "-4.7%",
+      "previous": "-4.5%",
       "tone": "bearish",
       "surprise": -0.9,
       "released": true
@@ -372,9 +372,9 @@
       "ts": "2026-12-17T09:30:00-06:00",
       "event": "EIA Natural Gas Stocks Change",
       "impact": "Medium",
-      "actual": "-55B",
+      "actual": "-55Bcf",
       "consensus": "-43Bcf",
-      "previous": "-23B",
+      "previous": "-23Bcf",
       "tone": "bearish",
       "surprise": -12000000000.0,
       "released": true
@@ -528,7 +528,7 @@
       "event": "Building Permits Final",
       "impact": "Medium",
       "actual": "",
-      "consensus": "",
+      "consensus": "1.191M",
       "previous": "1.297M",
       "tone": null,
       "surprise": null,
@@ -540,7 +540,7 @@
       "event": "Building Permits MoM Final",
       "impact": "Medium",
       "actual": "",
-      "consensus": "",
+      "consensus": "-8.2%",
       "previous": "-7.2%",
       "tone": null,
       "surprise": null,
@@ -790,7 +790,7 @@
       "impact": "High",
       "actual": "",
       "consensus": "",
-      "previous": "",
+      "previous": "1683K",
       "tone": null,
       "surprise": null,
       "released": false
@@ -800,6 +800,18 @@
       "ts": "2026-12-24T07:30:00-06:00",
       "event": "Initial Jobless Claims",
       "impact": "High",
+      "actual": "",
+      "consensus": "",
+      "previous": "181K",
+      "tone": null,
+      "surprise": null,
+      "released": false
+     },
+     {
+      "time": "8:30 AM",
+      "ts": "2026-12-24T08:30:00-06:00",
+      "event": "Fed Cook Speech",
+      "impact": "Medium",
       "actual": "",
       "consensus": "",
       "previous": "",
@@ -814,7 +826,7 @@
       "impact": "Medium",
       "actual": "",
       "consensus": "",
-      "previous": "",
+      "previous": "-55Bcf",
       "tone": null,
       "surprise": null,
       "released": false
@@ -845,140 +857,140 @@
  },
  "news": [
   {
-   "title": "Dow Jones Futures: Techs Fall On Micron Earnings After Nvidia Leads Nasdaq Surge",
+   "title": "Dow Jones Futures: Techs Fall On Micron Earnings After Nvidia Leads Rally, Palantir Breaks Out",
    "url": "https://finance.yahoo.com/m/9fb619af-df1b-3b63-a8a9-e50c60331585/dow-jones-futures%3A-techs-fall.html?.tsrc=rss",
    "source": "Yahoo Finance",
-   "time": "5:56 AM",
-   "age_min": 3,
+   "time": "6:02 AM",
+   "age_min": 12,
    "topic": "Megacap earnings",
    "tone": "bullish",
    "outlets": [
     "CNBC",
-    "Investorshub",
+    "MarketWatch",
+    "Reuters",
     "WSJ",
     "Yahoo Finance"
    ],
-   "score": 4.32
+   "score": 4.91
   },
   {
    "title": "Gold on Track for Weekly Loss on Fed Rate-Hike Outlook",
    "url": "https://www.wsj.com/finance/commodities-futures/gold-wavers-as-markets-weigh-central-bank-decisions-126126a9?mod=rss_markets_main",
    "source": "WSJ",
    "time": "3:16 AM",
-   "age_min": 164,
+   "age_min": 179,
    "topic": "Fed and rates",
    "tone": "bearish",
    "outlets": [
     "CNBC",
     "WSJ"
    ],
-   "score": 4.04
+   "score": 3.91
   },
   {
    "title": "Wall St Week Ahead Inflation data headlines holiday-shortened week as investors hope for Santa rally",
    "url": "https://www.reuters.com/business/wall-st-week-ahead-inflation-data-headlines-holiday-shortened-week-investors-2026-12-18/",
    "source": "Reuters",
    "time": "4:04 AM",
-   "age_min": 116,
+   "age_min": 131,
    "topic": "Inflation",
    "tone": "bullish",
    "outlets": [
     "Reuters"
    ],
-   "score": 3.59
+   "score": 3.48
+  },
+  {
+   "title": "Micron offers year-end reassurance on AI buildout. But skepticism remains",
+   "url": "https://www.cnbc.com/2026/12/18/micron-closes-2026-on-reassuring-note-for-ai-buildout-skeptics-remain.html",
+   "source": "CNBC",
+   "time": "6:10 AM",
+   "age_min": 4,
+   "topic": "Growth",
+   "tone": "neutral",
+   "outlets": [
+    "CNBC"
+   ],
+   "score": 3.11
   },
   {
    "title": "FTSE 100 holds firm as retail sales lift sentiment",
    "url": "https://www.reuters.com/world/uk/ftse-100-holds-firm-retail-sales-lift-sentiment-2026-12-18/",
    "source": "Reuters",
    "time": "5:21 AM",
-   "age_min": 39,
+   "age_min": 54,
    "topic": "Growth",
    "tone": "neutral",
    "outlets": [
     "Reuters"
    ],
-   "score": 2.99
+   "score": 2.9
   },
   {
    "title": "The Tug of War Between A.I. and Interest Rates",
    "url": "https://www.nytimes.com/2026/12/18/business/ai-interest-rates-stock-market-2027.html",
    "source": "NYT",
    "time": "4:02 AM",
-   "age_min": 118,
+   "age_min": 133,
    "topic": "Fed and rates",
    "tone": "bearish",
    "outlets": [
     "NYT"
    ],
-   "score": 2.85
+   "score": 2.76
   },
   {
    "title": "US Stock Rally Fades as Micron Tempers AI Optimism: Markets Wrap",
    "url": "https://www.bloomberg.com/news/articles/2026-12-17/stock-market-today-dow-s-p-live-updates",
    "source": "Bloomberg",
    "time": "3:38 AM",
-   "age_min": 142,
+   "age_min": 157,
    "topic": "Growth",
    "tone": "bullish",
    "outlets": [
     "Bloomberg"
    ],
-   "score": 2.79
+   "score": 2.7
   },
   {
    "title": "Micron shares slide as export curbs, weak China demand cloud outlook",
    "url": "https://www.reuters.com/world/china/micron-shares-slide-export-curbs-weak-china-demand-cloud-outlook-2026-12-18/",
    "source": "Reuters",
    "time": "5:13 AM",
-   "age_min": 47,
+   "age_min": 62,
    "topic": "Trade and tariffs",
    "tone": "bearish",
    "outlets": [
     "Reuters"
    ],
-   "score": 2.68
+   "score": 2.6
   },
   {
    "title": "China Has the U.S. Over a Barrel in the Fight Over AI Chip Exports",
    "url": "https://www.wsj.com/tech/china-has-the-u-s-over-a-barrel-in-the-fight-over-ai-chip-exports-dc17028f?mod=rss_markets_main",
    "source": "WSJ",
    "time": "5:06 AM",
-   "age_min": 54,
+   "age_min": 69,
    "topic": "Trade and tariffs",
    "tone": "bearish",
    "outlets": [
     "WSJ"
    ],
-   "score": 2.54
+   "score": 2.47
   },
   {
    "title": "Brent oil holds near $90 as Iranian tanker attacks spread beyond Strait of Hormuz",
    "url": "https://www.cnbc.com/2026/12/18/oil-prices-brent-wti-crude-iran-war.html",
    "source": "CNBC",
    "time": "5:36 AM",
-   "age_min": 24,
+   "age_min": 39,
    "topic": "Geopolitics",
    "tone": "bearish",
    "outlets": [
     "CNBC"
    ],
-   "score": 2.53
-  },
-  {
-   "title": "Why South Korea\u2019s central bank is staring at a potential strike for the first time in 76 years",
-   "url": "https://www.cnbc.com/2026/12/18/bok-south-korea-central-bank-strike.html",
-   "source": "CNBC",
-   "time": "12:19 AM",
-   "age_min": 340,
-   "topic": "Fed and rates",
-   "tone": "neutral",
-   "outlets": [
-    "CNBC",
-    "Mishtalk"
-   ],
-   "score": 2.47
+   "score": 2.46
   }
  ],
- "news_pool": 227
+ "news_pool": 226
 }
