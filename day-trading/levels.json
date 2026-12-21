@@ -1,6 +1,6 @@
 {
- "asof": "2026-12-21T05:25-06:00",
- "asof_label": "5:25 AM CT",
+ "asof": "2026-12-21T05:30-06:00",
+ "asof_label": "5:30 AM CT",
  "SPY": {
   "last": 730.45,
   "prev_close": 727.31,
@@ -69,58 +69,58 @@
   }
  },
  "QQQ": {
-  "last": 680.35,
+  "last": 680.2,
   "prev_close": 677.8,
-  "chg_pct": 0.38,
+  "chg_pct": 0.35,
   "levels": [
    {
     "key": "Overnight / premarket high",
     "price": 681.61,
     "group": "premarket",
-    "dist_pct": 0.19
+    "dist_pct": 0.21
    },
    {
     "key": "Premarket low",
     "price": 680.03,
     "group": "premarket",
-    "dist_pct": -0.05
+    "dist_pct": -0.02
    },
    {
     "key": "Yesterday high",
     "price": 677.88,
     "group": "prior",
-    "dist_pct": -0.36
+    "dist_pct": -0.34
    },
    {
     "key": "Yesterday close",
     "price": 677.8,
     "group": "prior",
-    "dist_pct": -0.37
+    "dist_pct": -0.35
    },
    {
     "key": "Overnight low",
     "price": 677.24,
     "group": "overnight",
-    "dist_pct": -0.46
+    "dist_pct": -0.44
    },
    {
     "key": "Yesterday low",
     "price": 663.34,
     "group": "prior",
-    "dist_pct": -2.5
+    "dist_pct": -2.48
    }
   ],
   "resistance": {
    "key": "Overnight / premarket high",
    "price": 681.61,
    "group": "premarket",
-   "dist_pct": 0.19
+   "dist_pct": 0.21
   },
   "support": {
    "key": "Premarket low",
    "price": 680.03,
    "group": "premarket",
-   "dist_pct": -0.05
+   "dist_pct": -0.02
   },
   "in_session": false,
   "implied": {
@@ -129,8 +129,8 @@
    "strike": 680.0,
    "straddle": 6.45,
    "move_pct": 0.95,
-   "low": 673.9,
-   "high": 686.8,
+   "low": 673.75,
+   "high": 686.65,
    "quotes": "last quotes from the prior session",
    "model_range_pct": 1.82
   }
@@ -138,14 +138,14 @@
  "vix_term": {
   "vix9d": 14.29,
   "vix9d_prev": 19.48,
-  "vix": 17.69,
+  "vix": 17.75,
   "vix_prev": 17.39,
   "vix3m": 20.29,
   "vix3m_prev": 22.01,
   "vix6m": 22.32,
   "vix6m_prev": 23.34,
-  "ratio_3m": 0.872,
-  "ratio_9d": 0.808,
+  "ratio_3m": 0.875,
+  "ratio_9d": 0.805,
   "rating": 6.9,
   "state": "Contango: calm"
  },
@@ -154,66 +154,66 @@
    {
     "sym": "GOOGL",
     "name": "Alphabet",
-    "last": 293.44,
-    "chg_pct": 3.88,
-    "spy_pts": 0.163,
-    "qqq_pts": 0.252
-   },
-   {
-    "sym": "TSLA",
-    "name": "Tesla",
-    "last": 403.12,
-    "chg_pct": 2.49,
-    "spy_pts": 0.05,
-    "qqq_pts": 0.082
+    "last": 293.41,
+    "chg_pct": 3.87,
+    "spy_pts": 0.162,
+    "qqq_pts": 0.251
    },
    {
     "sym": "NVDA",
     "name": "Nvidia",
-    "last": 144.72,
+    "last": 144.78,
+    "chg_pct": 2.52,
+    "spy_pts": 0.189,
+    "qqq_pts": 0.239
+   },
+   {
+    "sym": "TSLA",
+    "name": "Tesla",
+    "last": 403.09,
     "chg_pct": 2.48,
-    "spy_pts": 0.186,
-    "qqq_pts": 0.235
+    "spy_pts": 0.05,
+    "qqq_pts": 0.082
    },
    {
     "sym": "META",
     "name": "Meta",
-    "last": 727.95,
-    "chg_pct": 2.17,
-    "spy_pts": 0.063,
-    "qqq_pts": 0.078
+    "last": 727.5,
+    "chg_pct": 2.11,
+    "spy_pts": 0.061,
+    "qqq_pts": 0.076
    },
    {
     "sym": "MSFT",
     "name": "Microsoft",
-    "last": 459.0,
-    "chg_pct": 1.51,
-    "spy_pts": 0.094,
-    "qqq_pts": 0.121
+    "last": 458.81,
+    "chg_pct": 1.47,
+    "spy_pts": 0.091,
+    "qqq_pts": 0.118
    },
    {
     "sym": "AMZN",
     "name": "Amazon",
-    "last": 268.11,
-    "chg_pct": 1.41,
+    "last": 268.05,
+    "chg_pct": 1.39,
     "spy_pts": 0.056,
-    "qqq_pts": 0.077
-   },
-   {
-    "sym": "AVGO",
-    "name": "Broadcom",
-    "last": 392.0,
-    "chg_pct": 0.24,
-    "spy_pts": 0.007,
-    "qqq_pts": 0.012
+    "qqq_pts": 0.076
    },
    {
     "sym": "AAPL",
     "name": "Apple",
-    "last": 337.05,
-    "chg_pct": -0.21,
-    "spy_pts": -0.014,
-    "qqq_pts": -0.018
+    "last": 337.37,
+    "chg_pct": -0.12,
+    "spy_pts": -0.008,
+    "qqq_pts": -0.01
+   },
+   {
+    "sym": "AVGO",
+    "name": "Broadcom",
+    "last": 391.42,
+    "chg_pct": 0.09,
+    "spy_pts": 0.003,
+    "qqq_pts": 0.005
    }
   ],
   "spy_contrib": 0.6,
