@@ -1,8 +1,8 @@
 {
  "session": "pre",
  "session_label": "Premarket \u00b7 options open 8:30 AM CT",
- "asof": "2026-12-21T04:45-06:00",
- "asof_label": "4:45 AM CT",
+ "asof": "2026-12-21T05:00-06:00",
+ "asof_label": "5:00 AM CT",
  "session_date": "2026-12-18",
  "regime": {
   "head": "Normal \u00b7 options leaning cheap",
@@ -68,7 +68,7 @@
    "sym": "SPY",
    "name": "S&P 500",
    "src": "VIX",
-   "price": 730.52,
+   "price": 730.31,
    "iv": 14.7,
    "iv90": 16.4,
    "hv": 29.8,
@@ -103,21 +103,21 @@
      0.93
     ],
     "w": [
-     15.13,
+     15.12,
      2.07
     ],
     "m": [
-     31.0,
+     30.99,
      4.24
     ]
    },
-   "week": 15.13
+   "week": 15.12
   },
   {
    "sym": "QQQ",
    "name": "Nasdaq-100",
    "src": "VXN",
-   "price": 680.64,
+   "price": 680.38,
    "iv": 20.7,
    "iv90": 22.9,
    "hv": 44.1,
@@ -148,25 +148,25 @@
    "signal": "Neutral",
    "moves": {
     "d": [
-     8.88,
+     8.87,
      1.3
     ],
     "w": [
-     19.85,
+     19.84,
      2.92
     ],
     "m": [
-     40.67,
+     40.66,
      5.98
     ]
    },
-   "week": 19.85
+   "week": 19.84
   },
   {
    "sym": "IWM",
    "name": "Russell 2000",
    "src": "option chain",
-   "price": 267.37,
+   "price": 267.39,
    "iv": 16.7,
    "iv90": 18.6,
    "hv": 25.5,
@@ -208,7 +208,7 @@
    "sym": "TLT",
    "name": "20y+ Treasuries",
    "src": "VXTLT",
-   "price": 80.11,
+   "price": 80.16,
    "iv": 10.4,
    "iv90": 11.7,
    "hv": 13.3,
@@ -239,7 +239,7 @@
    "signal": "Buy premium",
    "moves": {
     "d": [
-     0.52,
+     0.53,
      0.66
     ],
     "w": [
@@ -257,7 +257,7 @@
    "sym": "GLD",
    "name": "Gold",
    "src": "GVZ",
-   "price": 333.8,
+   "price": 333.73,
    "iv": 24.9,
    "iv90": 25.3,
    "hv": 31.7,
@@ -288,7 +288,7 @@
    "signal": "Sell premium",
    "moves": {
     "d": [
-     5.24,
+     5.23,
      1.57
     ],
     "w": [
@@ -687,6 +687,6 @@
   "vix_now": 17.71,
   "vix_close": 17.39,
   "factor": 1.0184,
-  "spy_pre": 730.52
+  "spy_pre": 730.31
  }
 }
