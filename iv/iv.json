@@ -1,39 +1,39 @@
 {
  "session": "live",
  "session_label": "Market open",
- "asof": "2026-12-21T11:30-06:00",
- "asof_label": "11:30 AM CT",
+ "asof": "2026-12-21T11:45-06:00",
+ "asof_label": "11:45 AM CT",
  "session_date": "2026-12-21",
  "regime": {
-  "head": "Normal \u00b7 options fairly priced",
-  "text": "VIX at 17.9 is normal and the curve is in contango. The last month moved more than options now price (gauge 1), but the forecast expects 14.0 for next month, so options charge about 4 points more than expected movement (gauge 2). No strong edge either way."
+  "head": "Normal \u00b7 options leaning cheap",
+  "text": "VIX at 17.8 is normal and the curve is in contango. The last month moved more than options now price (gauge 1), but the forecast expects 13.9 for next month, so options charge about 4 points more than expected movement (gauge 2). No strong edge either way."
  },
  "market": {
-  "vix": 17.92,
+  "vix": 17.76,
   "vix_prev": 17.39,
-  "vix_rank": 20,
-  "vix_pctl": 54,
-  "ratio": 0.877,
+  "vix_rank": 19,
+  "vix_pctl": 52,
+  "ratio": 0.873,
   "skew": 147.4,
-  "vvix": 92.3,
-  "spy_skew25": 5.5,
+  "vvix": 91.5,
+  "spy_skew25": 5.9,
   "rate": 4.3,
   "vix_band": "Neutral",
   "vix_rank_band": "Neutral"
  },
  "gauges": {
-  "g1": -8.3,
+  "g1": -8.5,
   "g1_band": "Low",
   "g1_cuts": [
    2.6,
    5.6
   ],
   "hv20": 26.3,
-  "vix": 17.92,
-  "forecast": 14.0,
+  "vix": 17.76,
+  "forecast": 13.9,
   "g2": 3.9,
-  "g2_pctl": 40,
-  "g2_score": 4.6,
+  "g2_pctl": 39,
+  "g2_score": 4.5,
   "g2_band": "Fair",
   "basis": "VIX"
  },
@@ -41,25 +41,25 @@
   {
    "name": "VIX9D",
    "days": 9,
-   "value": 15.85,
+   "value": 15.6,
    "prev": 14.29
   },
   {
    "name": "VIX",
    "days": 30,
-   "value": 17.92,
+   "value": 17.76,
    "prev": 17.39
   },
   {
    "name": "VIX3M",
    "days": 93,
-   "value": 20.44,
+   "value": 20.34,
    "prev": 20.29
   },
   {
    "name": "VIX6M",
    "days": 184,
-   "value": 22.47,
+   "value": 22.48,
    "prev": 22.32
   }
  ],
@@ -68,30 +68,30 @@
    "sym": "SPY",
    "name": "S&P 500",
    "src": "VIX",
-   "price": 729.39,
-   "iv": 14.4,
-   "iv90": 16.3,
+   "price": 730.96,
+   "iv": 14.1,
+   "iv90": 16.1,
    "hv": 26.3,
    "tag": "live",
    "curve": "Contango",
-   "idx": 17.92,
-   "rank": 20,
-   "pctl": 54,
+   "idx": 17.76,
+   "rank": 19,
+   "pctl": 52,
    "rank_src": "VIX 1y",
-   "spread": -11.8,
+   "spread": -12.1,
    "g": {
-    "g1": -8.3,
+    "g1": -8.5,
     "g1_band": "Low",
     "g1_cuts": [
      2.6,
      5.6
     ],
     "hv20": 26.3,
-    "vix": 17.92,
-    "forecast": 14.0,
+    "vix": 17.76,
+    "forecast": 13.9,
     "g2": 3.9,
-    "g2_pctl": 40,
-    "g2_score": 4.6,
+    "g2_pctl": 39,
+    "g2_score": 4.5,
     "g2_band": "Fair",
     "basis": "VIX"
    },
@@ -99,35 +99,35 @@
    "signal": "Neutral",
    "moves": {
     "d": [
-     6.62,
-     0.91
+     6.49,
+     0.89
     ],
     "w": [
-     14.79,
-     2.03
+     14.52,
+     1.99
     ],
     "m": [
-     30.32,
-     4.16
+     29.75,
+     4.07
     ]
    },
-   "week": 14.79
+   "week": 14.52
   },
   {
    "sym": "QQQ",
    "name": "Nasdaq-100",
    "src": "VXN",
-   "price": 674.9,
-   "iv": 19.9,
-   "iv90": 22.5,
+   "price": 676.76,
+   "iv": 19.6,
+   "iv90": 22.3,
    "hv": 37.9,
    "tag": "live",
    "curve": "Contango",
-   "idx": 23.28,
-   "rank": 22,
-   "pctl": 40,
+   "idx": 23.13,
+   "rank": 21,
+   "pctl": 37,
    "rank_src": "VXN 1y",
-   "spread": -18.1,
+   "spread": -18.3,
    "g": {
     "g1": -14.7,
     "g1_band": "Low",
@@ -136,8 +136,8 @@
      5.8
     ],
     "hv20": 37.9,
-    "vix": 23.28,
-    "forecast": 19.6,
+    "vix": 23.13,
+    "forecast": 19.4,
     "g2": 3.7,
     "g2_pctl": 37,
     "g2_score": 4.3,
@@ -148,36 +148,36 @@
    "signal": "Neutral",
    "moves": {
     "d": [
-     8.46,
-     1.25
+     8.36,
+     1.23
     ],
     "w": [
-     18.92,
-     2.8
+     18.68,
+     2.76
     ],
     "m": [
-     38.77,
-     5.74
+     38.29,
+     5.66
     ]
    },
-   "week": 18.92
+   "week": 18.68
   },
   {
    "sym": "IWM",
    "name": "Russell 2000",
    "src": "option chain",
-   "price": 266.92,
-   "iv": 16.4,
-   "iv90": 18.7,
+   "price": 267.37,
+   "iv": 16.2,
+   "iv90": 18.6,
    "hv": 23.0,
    "tag": "live",
    "curve": "Contango",
    "rank": null,
    "pctl": null,
    "rank_src": "building history 4/60",
-   "spread": -6.6,
+   "spread": -6.7,
    "g": {
-    "g1": -6.6,
+    "g1": -6.7,
     "g1_band": "Low",
     "g1_cuts": [
      2.5,
@@ -190,48 +190,48 @@
    "signal": "Neutral",
    "moves": {
     "d": [
-     2.76,
-     1.03
+     2.73,
+     1.02
     ],
     "w": [
-     6.17,
-     2.31
+     6.1,
+     2.28
     ],
     "m": [
-     12.64,
-     4.73
+     12.5,
+     4.68
     ]
    },
-   "week": 6.17
+   "week": 6.1
   },
   {
    "sym": "TLT",
    "name": "20y+ Treasuries",
    "src": "VXTLT",
-   "price": 80.0,
-   "iv": 10.8,
+   "price": 79.99,
+   "iv": 10.7,
    "iv90": 11.8,
    "hv": 12.3,
    "tag": "live",
    "curve": "Contango",
-   "idx": 12.15,
-   "rank": 32,
-   "pctl": 40,
+   "idx": 12.09,
+   "rank": 31,
+   "pctl": 38,
    "rank_src": "VXTLT 1y",
    "spread": -1.6,
    "g": {
-    "g1": -0.2,
+    "g1": -0.3,
     "g1_band": "Low",
     "g1_cuts": [
      0.9,
      3.0
     ],
     "hv20": 12.3,
-    "vix": 12.15,
-    "forecast": 11.3,
+    "vix": 12.09,
+    "forecast": 11.2,
     "g2": 0.9,
-    "g2_pctl": 18,
-    "g2_score": 2.6,
+    "g2_pctl": 17,
+    "g2_score": 2.5,
     "g2_band": "Cheap",
     "basis": "VXTLT"
    },
@@ -240,43 +240,43 @@
    "moves": {
     "d": [
      0.54,
-     0.68
+     0.67
     ],
     "w": [
-     1.22,
-     1.52
+     1.21,
+     1.51
     ],
     "m": [
-     2.49,
-     3.12
+     2.47,
+     3.09
     ]
    },
-   "week": 1.22
+   "week": 1.21
   },
   {
    "sym": "GLD",
    "name": "Gold",
    "src": "GVZ",
-   "price": 331.62,
-   "iv": 25.0,
+   "price": 331.91,
+   "iv": 25.1,
    "iv90": 25.1,
-   "hv": 28.7,
+   "hv": 28.6,
    "tag": "live",
    "curve": "Flat",
-   "idx": 27.69,
+   "idx": 27.71,
    "rank": 28,
-   "pctl": 61,
+   "pctl": 62,
    "rank_src": "GVZ 1y",
    "spread": -3.6,
    "g": {
-    "g1": -1.0,
+    "g1": -0.9,
     "g1_band": "Low",
     "g1_cuts": [
      1.2,
      3.5
     ],
-    "hv20": 28.7,
-    "vix": 27.69,
+    "hv20": 28.6,
+    "vix": 27.71,
     "forecast": 22.4,
     "g2": 5.3,
     "g2_pctl": 95,
@@ -288,42 +288,42 @@
    "signal": "Sell premium",
    "moves": {
     "d": [
-     5.22,
-     1.57
+     5.25,
+     1.58
     ],
     "w": [
-     11.68,
-     3.52
+     11.73,
+     3.54
     ],
     "m": [
-     23.93,
-     7.22
+     24.05,
+     7.25
     ]
    },
-   "week": 11.68
+   "week": 11.73
   },
   {
    "sym": "XLF",
    "name": "Financials",
    "src": "option chain",
-   "price": 54.86,
-   "iv": 16.2,
+   "price": 54.88,
+   "iv": 16.1,
    "iv90": 17.0,
-   "hv": 18.8,
+   "hv": 18.7,
    "tag": "live",
    "curve": "Contango",
    "rank": null,
    "pctl": null,
    "rank_src": "building history 4/60",
-   "spread": -2.5,
+   "spread": -2.6,
    "g": {
-    "g1": -2.5,
+    "g1": -2.6,
     "g1_band": "Low",
     "g1_cuts": [
      2.5,
      5.5
     ],
-    "hv20": 18.8,
+    "hv20": 18.7,
     "basis": "ATM IV"
    },
    "rank_band": null,
@@ -331,18 +331,18 @@
    "moves": {
     "d": [
      0.56,
-     1.02
+     1.01
     ],
     "w": [
-     1.25,
-     2.28
+     1.24,
+     2.27
     ],
     "m": [
-     2.57,
-     4.68
+     2.55,
+     4.65
     ]
    },
-   "week": 1.25
+   "week": 1.24
   }
  ],
  "ivhv": [
@@ -598,8 +598,8 @@
   },
   {
    "d": "2026-12-21",
-   "iv": 17.92,
-   "hv": 26.25
+   "iv": 17.76,
+   "hv": 26.26
   }
  ],
  "ivhv_above_pct": 84,
@@ -609,7 +609,7 @@
    "label": "Wed Dec 23",
    "time": "7:30 AM",
    "event": "Core PCE Price Index MoM \u00b7 Core PCE Price Index YoY",
-   "move": 0.7,
+   "move": 0.67,
    "exp": "2026-12-23"
   },
   {
@@ -617,7 +617,7 @@
    "label": "Thu Dec 24",
    "time": "7:30 AM",
    "event": "Continuing Jobless Claims \u00b7 Initial Jobless Claims",
-   "move": 0.62,
+   "move": 0.57,
    "exp": "2026-12-24"
   }
  ],
@@ -628,9 +628,9 @@
    "days": 37,
    "time": "after close",
    "avg_move": 5.42,
-   "move": 6.02,
-   "front_iv": 45.0,
-   "back_iv": 43.9,
+   "move": 6.04,
+   "front_iv": 45.1,
+   "back_iv": 43.8,
    "exp": "2027-01-29",
    "method": "event"
   },
@@ -640,9 +640,9 @@
    "days": 37,
    "time": "after close",
    "avg_move": 7.78,
-   "move": 6.03,
+   "move": 5.97,
    "front_iv": 42.2,
-   "back_iv": 41.8,
+   "back_iv": 41.7,
    "exp": "2027-01-29",
    "method": "event"
   },
@@ -652,8 +652,8 @@
    "days": 37,
    "time": "after close",
    "avg_move": 6.28,
-   "move": 5.73,
-   "front_iv": 36.9,
+   "move": 5.74,
+   "front_iv": 36.8,
    "back_iv": 35.5,
    "exp": "2027-01-29",
    "method": "event"
@@ -664,9 +664,9 @@
    "days": 38,
    "time": "after close",
    "avg_move": 2.53,
-   "move": 2.68,
-   "front_iv": 23.7,
-   "back_iv": 25.9,
+   "move": 2.71,
+   "front_iv": 23.5,
+   "back_iv": 25.7,
    "exp": "2027-01-29",
    "method": "event"
   },
@@ -676,9 +676,9 @@
    "days": 42,
    "time": "after close",
    "avg_move": 12.09,
-   "move": 10.12,
-   "front_iv": 53.9,
-   "back_iv": 52.5,
+   "move": 10.08,
+   "front_iv": 53.7,
+   "back_iv": 52.4,
    "exp": "2027-02-19",
    "method": "event"
   },
@@ -688,9 +688,9 @@
    "days": 43,
    "time": "after close",
    "avg_move": 7.62,
-   "move": 6.67,
-   "front_iv": 61.7,
-   "back_iv": 61.2,
+   "move": 6.9,
+   "front_iv": 62.0,
+   "back_iv": 61.5,
    "exp": "2027-02-19",
    "method": "event"
   },
@@ -700,9 +700,9 @@
    "days": 45,
    "time": "after close",
    "avg_move": 5.63,
-   "move": 6.6,
-   "front_iv": 36.4,
-   "back_iv": 35.7,
+   "move": 6.68,
+   "front_iv": 36.2,
+   "back_iv": 35.4,
    "exp": "2027-02-19",
    "method": "event"
   }
