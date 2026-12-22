@@ -1,31 +1,31 @@
 {
- "asof": "2026-12-22T05:00-06:00",
- "asof_label": "5:00 AM CT",
+ "asof": "2026-12-22T05:15-06:00",
+ "asof_label": "5:15 AM CT",
  "session_date": "2026-12-22",
  "prior_session": "2026-12-21",
  "instruments": {
   "SPY": {
-   "rating": 4.3,
-   "raw_rating": 3.3,
-   "mood": 5.5,
+   "rating": 4.5,
+   "raw_rating": 3.6,
+   "mood": 5.6,
    "mood_label": "Neutral",
    "split": false,
    "pulled": true,
    "driver": "Futures-driven: Europe, Cross-asset and Yesterday disagree",
-   "label": "Leaning bearish",
-   "z": -0.32,
+   "label": "Neutral",
+   "z": -0.27,
    "prev_close": 731.48,
-   "exp_gap_pct": -0.4,
-   "exp_open": 728.59,
+   "exp_gap_pct": -0.32,
+   "exp_open": 729.13,
    "range_pct": 1.28,
-   "range_lo": 723.93,
-   "range_hi": 733.25,
+   "range_lo": 724.47,
+   "range_hi": 733.79,
    "gap_fill": 0.653,
    "agreement": 2,
    "groups": {
     "asia": 3.7,
-    "europe": 7.5,
-    "futures": 3.7,
+    "europe": 7.4,
+    "futures": 4.0,
     "cross": 6.3,
     "yesterday": 6.6
    },
@@ -55,27 +55,27 @@
    "confidence": "Low"
   },
   "QQQ": {
-   "rating": 3.4,
-   "raw_rating": 2.1,
+   "rating": 3.6,
+   "raw_rating": 2.3,
    "mood": 5.0,
    "mood_label": "Neutral",
    "split": false,
    "pulled": true,
    "driver": "Futures-driven: Europe, Cross-asset and Yesterday disagree",
    "label": "Leaning bearish",
-   "z": -0.6,
+   "z": -0.54,
    "prev_close": 677.99,
-   "exp_gap_pct": -1.1,
-   "exp_open": 670.56,
+   "exp_gap_pct": -0.99,
+   "exp_open": 671.29,
    "range_pct": 1.82,
-   "range_lo": 664.45,
-   "range_hi": 676.67,
-   "gap_fill": 0.409,
+   "range_lo": 665.18,
+   "range_hi": 677.41,
+   "gap_fill": 0.482,
    "agreement": 2,
    "groups": {
     "asia": 3.7,
-    "europe": 7.5,
-    "futures": 2.5,
+    "europe": 7.4,
+    "futures": 2.7,
     "cross": 6.3,
     "yesterday": 5.6
    },
@@ -139,25 +139,25 @@
    "dot": "live",
    "detail": "DAX +0.9%, Euro Stoxx 50 +0.4%, FTSE +0.5%, CAC +0.8%",
    "ratings": {
-    "SPY": 7.5,
-    "QQQ": 7.5
+    "SPY": 7.4,
+    "QQQ": 7.4
    }
   },
   {
    "key": "futures",
    "name": "US futures",
    "dot": "live",
-   "detail": "ES -0.41%, NQ -1.15%, RTY -0.29% vs the Dec 21 close",
+   "detail": "ES -0.33%, NQ -1.03%, RTY -0.25% vs the Dec 21 close",
    "ratings": {
-    "SPY": 3.7,
-    "QQQ": 2.5
+    "SPY": 4.0,
+    "QQQ": 2.7
    }
   },
   {
    "key": "cross",
    "name": "Cross-asset",
    "dot": "live",
-   "detail": "VIX +4.3%, Dollar -0.1%, 10-yr note +0.0%, Oil +1.1%, Gold -0.9%, Bitcoin +1.7%",
+   "detail": "VIX +4.2%, Dollar -0.1%, 10-yr note +0.1%, Oil +1.0%, Gold -0.9%, Bitcoin +1.6%",
    "ratings": {
     "SPY": 6.3,
     "QQQ": 6.3
@@ -178,10 +178,10 @@
    "name": "Headlines (B)",
    "dot": "live",
    "ratings": {
-    "SPY": 7.6,
-    "QQQ": 7.6
+    "SPY": 7.1,
+    "QQQ": 7.1
    },
-   "detail": "48 headlines \u00b7 20 positive, 16 negative \u00b7 themes: Tech and AI, Trade and tariffs, Geopolitics",
+   "detail": "49 headlines \u00b7 20 positive, 17 negative \u00b7 themes: Tech and AI, Trade and tariffs, Geopolitics",
    "in_score": false
   },
   {
@@ -194,11 +194,11 @@
   }
  ],
  "news": {
-  "n": 48,
+  "n": 49,
   "pos": 20,
-  "neg": 16,
-  "net": 0.076,
-  "rating": 7.6,
+  "neg": 17,
+  "net": 0.055,
+  "rating": 7.1,
   "themes": [
    "Tech and AI",
    "Trade and tariffs",
@@ -206,22 +206,22 @@
   ],
   "feeds": 6
  },
- "vix": 17.67,
+ "vix": 17.65,
  "raw": {
-  "^GDAXI": 0.865,
-  "^STOXX50E": 0.443,
-  "^FTSE": 0.524,
-  "^FCHI": 0.819,
-  "^VIX": 4.25,
-  "DX-Y.NYB": -0.07,
-  "JPY=X": -0.112,
-  "CL=F": 1.126,
-  "GC=F": -0.899,
-  "BTC-USD": 1.683,
-  "ZN=F": 0.044,
-  "ES=F": -0.411,
-  "NQ=F": -1.147,
-  "RTY=F": -0.294,
+  "^GDAXI": 0.86,
+  "^STOXX50E": 0.421,
+  "^FTSE": 0.46,
+  "^FCHI": 0.785,
+  "^VIX": 4.191,
+  "DX-Y.NYB": -0.055,
+  "JPY=X": -0.09,
+  "CL=F": 0.966,
+  "GC=F": -0.869,
+  "BTC-USD": 1.624,
+  "ZN=F": 0.059,
+  "ES=F": -0.334,
+  "NQ=F": -1.034,
+  "RTY=F": -0.246,
   "^N225": -0.692,
   "^HSI": 0.071,
   "000001.SS": -0.585,
