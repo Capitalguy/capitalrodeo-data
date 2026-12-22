@@ -1,6 +1,6 @@
 {
- "asof": "2026-12-22T08:45-06:00",
- "asof_label": "8:45 AM CT",
+ "asof": "2026-12-22T09:00-06:00",
+ "asof_label": "9:00 AM CT",
  "calendar": {
   "days": [
    {
@@ -92,48 +92,48 @@
       "ts": "2026-12-22T09:00:00-06:00",
       "event": "CB Consumer Confidence",
       "impact": "Medium",
-      "actual": "",
+      "actual": "92.2",
       "consensus": "101.6",
-      "previous": "103.3",
-      "tone": null,
-      "surprise": null,
-      "released": false
+      "previous": "102.4",
+      "tone": "bearish",
+      "surprise": -9.4,
+      "released": true
      },
      {
       "time": "9:00 AM",
       "ts": "2026-12-22T09:00:00-06:00",
       "event": "Richmond Fed Manufacturing Index",
       "impact": "Medium",
-      "actual": "",
+      "actual": "4",
       "consensus": "4",
       "previous": "3",
-      "tone": null,
-      "surprise": null,
-      "released": false
+      "tone": "in line",
+      "surprise": 0.0,
+      "released": true
      },
      {
       "time": "9:00 AM",
       "ts": "2026-12-22T09:00:00-06:00",
       "event": "Richmond Fed Manufacturing Shipments Index",
       "impact": "Medium",
-      "actual": "",
+      "actual": "7",
       "consensus": "",
       "previous": "2",
       "tone": null,
       "surprise": null,
-      "released": false
+      "released": true
      },
      {
       "time": "9:00 AM",
       "ts": "2026-12-22T09:00:00-06:00",
       "event": "Richmond Fed Services Revenues Index",
       "impact": "Medium",
-      "actual": "",
+      "actual": "-8",
       "consensus": "",
       "previous": "-7",
       "tone": null,
       "surprise": null,
-      "released": false
+      "released": true
      }
     ]
    },
@@ -561,7 +561,7 @@
    "url": "https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html",
    "source": "CNBC",
    "time": "8:38 AM",
-   "age_min": 6,
+   "age_min": 21,
    "topic": "Trade and tariffs",
    "tone": "bearish",
    "outlets": [
@@ -570,128 +570,128 @@
     "WSJ",
     "Yahoo Finance"
    ],
-   "score": 5.15
+   "score": 5.0
   },
   {
    "title": "10-year yield remains above 5% as investors look ahead to a key inflation gauge",
    "url": "https://www.cnbc.com/2026/12/22/us-treasury-yields-investors-key-inflation-gauge.html",
    "source": "CNBC",
    "time": "8:08 AM",
-   "age_min": 36,
+   "age_min": 51,
    "topic": "Inflation",
    "tone": "neutral",
    "outlets": [
     "CNBC"
    ],
-   "score": 3.34
+   "score": 3.23
   },
   {
    "title": "Nvidia and ASML\u2019s stocks fall after Congress passes the Match Act. Why Beijing may hold its fire.",
    "url": "https://www.marketwatch.com/story/nvidia-and-asml-stock-fall-after-congress-passes-the-match-act-why-beijing-may-hold-its-fire-e17ea024?mod=mw_rss_topstories",
    "source": "MarketWatch",
    "time": "7:11 AM",
-   "age_min": 94,
+   "age_min": 109,
    "topic": "Megacap earnings",
    "tone": "bearish",
    "outlets": [
     "Bbc",
     "MarketWatch"
    ],
-   "score": 3.01
+   "score": 2.92
+  },
+  {
+   "title": "Trump says Democrats gave Iran a 'Hope Certificate' after Senate defense bill vote",
+   "url": "https://www.cnbc.com/2026/12/22/us-iran-war-trump-defense-bill-hormuz.html",
+   "source": "CNBC",
+   "time": "8:59 AM",
+   "age_min": 0,
+   "topic": "Geopolitics",
+   "tone": "bullish",
+   "outlets": [
+    "CNBC"
+   ],
+   "score": 2.71
+  },
+  {
+   "title": "Nasdaq falls for the first time in 5 days as chip stocks react to new restriction bill",
+   "url": "https://www.cnbc.com/2026/12/21/stock-market-today-live-updates.html",
+   "source": "CNBC",
+   "time": "8:32 AM",
+   "age_min": 28,
+   "topic": "Market moves",
+   "tone": "bearish",
+   "outlets": [
+    "CNBC",
+    "Motley Fool"
+   ],
+   "score": 2.56
   },
   {
    "title": "Dow, S&P 500 and Nasdaq see mixed start as rebound rally runs out of steam",
    "url": "https://www.marketwatch.com/bulletins/redirect/go?g=c4d774fc-324f-472b-95cc-0a28bb7efbe9&mod=mw_rss_bulletins",
    "source": "MarketWatch",
    "time": "8:31 AM",
-   "age_min": 14,
+   "age_min": 29,
    "topic": "Market moves",
    "tone": "bullish",
    "outlets": [
     "Bloomberg",
     "MarketWatch"
    ],
-   "score": 2.61
+   "score": 2.53
+  },
+  {
+   "title": "Christmas tree indicator points to cautious consumer spending",
+   "url": "https://www.cnbc.com/2026/12/21/christmas-tree-sales-holiday-spending-2026.html",
+   "source": "CNBC",
+   "time": "7:02 AM",
+   "age_min": 117,
+   "topic": "Growth",
+   "tone": "neutral",
+   "outlets": [
+    "CNBC"
+   ],
+   "score": 2.41
   },
   {
    "title": "What 20 years of CNBC polling reveal about how Americans see the economy and themselves",
    "url": "https://www.cnbc.com/2026/12/22/all-america-survey-20-years.html",
    "source": "CNBC",
    "time": "7:12 AM",
-   "age_min": 92,
+   "age_min": 107,
    "topic": "Growth",
    "tone": "neutral",
    "outlets": [
     "CNBC"
    ],
-   "score": 2.47
+   "score": 2.4
   },
   {
-   "title": "Nasdaq Futures Fall as Congress Moves to Restrict Chip Exports",
-   "url": "https://www.wsj.com/finance/stocks/nasdaq-futures-fall-as-congress-moves-to-restrict-chip-exports-4fa37926?mod=rss_markets_main",
-   "source": "WSJ",
-   "time": "6:47 AM",
-   "age_min": 118,
+   "title": "US Stocks Decline as AI Chip Crackdown Halts Rally: Markets Wrap",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-21/tock-market-today-dow-s-p-live-updates",
+   "source": "Bloomberg",
+   "time": "8:47 AM",
+   "age_min": 13,
    "topic": "Market moves",
-   "tone": "bearish",
-   "outlets": [
-    "Mishtalk",
-    "WSJ"
-   ],
-   "score": 2.34
-  },
-  {
-   "title": "Update: US Equity Futures Mostly Lower on Looming China Chip Woes",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/us-equity-futures-mostly-lower-140216989.html?.tsrc=rss",
-   "source": "Yahoo Finance",
-   "time": "8:02 AM",
-   "age_min": 43,
-   "topic": "Trade and tariffs",
-   "tone": "bearish",
-   "outlets": [
-    "Yahoo Finance"
-   ],
-   "score": 2.14
-  },
-  {
-   "title": "America\u2019s Adversaries Are Building an Economy Beyond U.S. Reach",
-   "url": "https://www.wsj.com/articles/americas-adversaries-are-building-an-economy-beyond-u-s-reach-43dd6f7d?mod=rss_markets_main",
-   "source": "WSJ",
-   "time": "4:53 AM",
-   "age_min": 232,
-   "topic": "Growth",
-   "tone": "bearish",
-   "outlets": [
-    "WSJ"
-   ],
-   "score": 2.12
-  },
-  {
-   "title": "U.S. Natural Gas Futures Recover Some Ground",
-   "url": "https://www.wsj.com/finance/commodities-futures/u-s-natural-gas-futures-recover-some-ground-c9ff47c8?mod=rss_markets_main",
-   "source": "WSJ",
-   "time": "8:40 AM",
-   "age_min": 5,
-   "topic": "Oil and energy",
    "tone": "bullish",
    "outlets": [
-    "WSJ"
+    "Bloomberg"
    ],
    "score": 2.1
   },
   {
-   "title": "Stock Market Today: Chip Restrictions Send Tech Stocks Lower",
-   "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-22-2026",
+   "title": "Chip Restrictions Send Tech Stocks Lower",
+   "url": "https://www.wsj.com/finance/stocks/nasdaq-futures-fall-as-congress-moves-to-restrict-chip-exports-4fa37926?mod=rss_markets_main",
    "source": "WSJ",
-   "time": "8:37 AM",
-   "age_min": 8,
+   "time": "8:58 AM",
+   "age_min": 2,
    "topic": "Market moves",
    "tone": "bearish",
    "outlets": [
     "WSJ"
    ],
-   "score": 2.06
+   "score": 2.08
   }
  ],
- "news_pool": 205
+ "news_pool": 208
 }
