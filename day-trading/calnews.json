@@ -1,6 +1,6 @@
 {
- "asof": "2026-12-22T06:00-06:00",
- "asof_label": "6:00 AM CT",
+ "asof": "2026-12-22T06:15-06:00",
+ "asof_label": "6:15 AM CT",
  "calendar": {
   "days": [
    {
@@ -222,7 +222,7 @@
       "event": "Durable Goods Orders Ex Transp MoM",
       "impact": "Medium",
       "actual": "",
-      "consensus": "",
+      "consensus": "0.4%",
       "previous": "0.5%",
       "tone": null,
       "surprise": null,
@@ -234,7 +234,7 @@
       "event": "Durable Goods Orders MoM",
       "impact": "Medium",
       "actual": "",
-      "consensus": "",
+      "consensus": "-0.5%",
       "previous": "0.2%",
       "tone": null,
       "surprise": null,
@@ -442,8 +442,8 @@
       "released": false
      },
      {
-      "time": "9:30 AM",
-      "ts": "2026-12-24T09:30:00-06:00",
+      "time": "11:00 AM",
+      "ts": "2026-12-24T11:00:00-06:00",
       "event": "EIA Natural Gas Stocks Change",
       "impact": "Medium",
       "actual": "",
@@ -557,28 +557,11 @@
  },
  "news": [
   {
-   "title": "Nasdaq futures fall as investors assess 4-day tech rally's staying power",
-   "url": "https://www.cnbc.com/2026/12/21/stock-market-today-live-updates.html",
-   "source": "CNBC",
-   "time": "5:55 AM",
-   "age_min": 5,
-   "topic": "Market moves",
-   "tone": "bearish",
-   "outlets": [
-    "Bloomberg",
-    "CNBC",
-    "Stocktwits",
-    "WSJ",
-    "Yahoo Finance"
-   ],
-   "score": 4.54
-  },
-  {
    "title": "Chip stocks fall after House passes bill tightening AI export controls",
    "url": "https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html",
    "source": "CNBC",
    "time": "5:09 AM",
-   "age_min": 50,
+   "age_min": 65,
    "topic": "Trade and tariffs",
    "tone": "bearish",
    "outlets": [
@@ -586,116 +569,130 @@
     "Reuters",
     "Yahoo Finance"
    ],
-   "score": 3.9
+   "score": 3.78
   },
   {
-   "title": "Nvidia and ASML stock fall after Congress passes the Match Act. Why Beijing may hold its fire.",
+   "title": "Nasdaq futures fall as investors assess 4-day tech rally's staying power",
+   "url": "https://www.cnbc.com/2026/12/21/stock-market-today-live-updates.html",
+   "source": "CNBC",
+   "time": "5:55 AM",
+   "age_min": 20,
+   "topic": "Market moves",
+   "tone": "bearish",
+   "outlets": [
+    "Bloomberg",
+    "CNBC",
+    "Stocktwits",
+    "WSJ"
+   ],
+   "score": 3.76
+  },
+  {
+   "title": "Kevin Warsh May Kill the Fed\u2019s Dot Plot. It Was Badly Wrong in 6 of 14 Years",
+   "url": "https://247wallst.com/investing/2026/12/22/kevin-warsh-may-kill-the-feds-dot-plot-it-was-badly-wrong-in-6-of-14-years/?.tsrc=rss",
+   "source": "247wallst",
+   "time": "6:02 AM",
+   "age_min": 12,
+   "topic": "Fed and rates",
+   "tone": "bearish",
+   "outlets": [
+    "247wallst"
+   ],
+   "score": 3.22
+  },
+  {
+   "title": "Nvidia and ASML\u2019s stocks fall after Congress passes the Match Act. Why Beijing may hold its fire.",
    "url": "https://www.marketwatch.com/story/nvidia-and-asml-stock-fall-after-congress-passes-the-match-act-why-beijing-may-hold-its-fire-e17ea024?mod=mw_rss_topstories",
    "source": "MarketWatch",
    "time": "4:57 AM",
-   "age_min": 63,
+   "age_min": 78,
    "topic": "Megacap earnings",
    "tone": "bearish",
    "outlets": [
     "Bbc",
     "MarketWatch"
    ],
-   "score": 3.21
+   "score": 3.11
   },
   {
    "title": "America\u2019s Adversaries Are Building an Economy Beyond U.S. Reach",
    "url": "https://www.wsj.com/articles/americas-adversaries-are-building-an-economy-beyond-u-s-reach-43dd6f7d?mod=rss_markets_main",
    "source": "WSJ",
    "time": "4:53 AM",
-   "age_min": 67,
+   "age_min": 82,
    "topic": "Growth",
    "tone": "bearish",
    "outlets": [
     "WSJ"
    ],
-   "score": 2.98
-  },
-  {
-   "title": "The S&P 500 Santa Claus Rally Could Signal Trouble Ahead for Investors in 2027",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/p-500-santa-claus-rally-111941231.html?.tsrc=rss",
-   "source": "Yahoo Finance",
-   "time": "5:19 AM",
-   "age_min": 40,
-   "topic": "Market moves",
-   "tone": "neutral",
-   "outlets": [
-    "Beincrypto",
-    "Bloomberg",
-    "Motley Fool",
-    "Yahoo Finance"
-   ],
-   "score": 2.84
+   "score": 2.89
   },
   {
    "title": "10-year yield remains above 5% as investors look ahead to a key inflation gauge",
    "url": "https://www.cnbc.com/2026/12/22/us-treasury-yields-investors-key-inflation-gauge.html",
    "source": "CNBC",
    "time": "2:42 AM",
-   "age_min": 197,
+   "age_min": 212,
    "topic": "Inflation",
    "tone": "neutral",
    "outlets": [
     "CNBC"
    ],
-   "score": 2.39
+   "score": 2.31
+  },
+  {
+   "title": "BofA\u2019s 2026 Santa Rally playbook: Signals and S&P 500 levels to watch",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/bofa-2026-santa-rally-playbook-120544810.html?.tsrc=rss",
+   "source": "Yahoo Finance",
+   "time": "6:05 AM",
+   "age_min": 9,
+   "topic": "Market moves",
+   "tone": "bullish",
+   "outlets": [
+    "Bloomberg",
+    "Yahoo Finance"
+   ],
+   "score": 2.19
   },
   {
    "title": "Reckitt cuts annual sales outlook again as China troubles deepen",
    "url": "https://www.reuters.com/world/china/reckitt-cuts-annual-sales-view-again-weak-china-2026-12-22/",
    "source": "Reuters",
    "time": "1:14 AM",
-   "age_min": 286,
+   "age_min": 301,
    "topic": "Trade and tariffs",
    "tone": "bearish",
    "outlets": [
     "Bloomberg",
     "Reuters"
    ],
-   "score": 2.24
+   "score": 2.17
   },
   {
    "title": "U.S. Restrictions on A.I. Chips Draws Backlash From China, Europe and Japan",
    "url": "https://www.nytimes.com/2026/12/22/business/ai-chips-export-us-china-eu-japan.html",
    "source": "NYT",
    "time": "5:34 AM",
-   "age_min": 26,
+   "age_min": 41,
    "topic": "Trade and tariffs",
    "tone": "neutral",
    "outlets": [
     "NYT"
    ],
-   "score": 2.18
+   "score": 2.11
   },
   {
    "title": "Health Care Roundup: Market Talk",
    "url": "https://www.wsj.com/business/health-care-roundup-market-talk-32134d0b?mod=rss_markets_main",
    "source": "WSJ",
    "time": "5:31 AM",
-   "age_min": 29,
+   "age_min": 44,
    "topic": "Market moves",
    "tone": "bullish",
    "outlets": [
     "WSJ"
    ],
-   "score": 2.06
-  },
-  {
-   "title": "Selloff in Chip Stocks Puts Year-End Rally on Hold: Markets Wrap",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-21/tock-market-today-dow-s-p-live-updates",
-   "source": "Bloomberg",
-   "time": "5:47 AM",
-   "age_min": 13,
-   "topic": "Market moves",
-   "tone": "neutral",
-   "outlets": [
-    "Bloomberg"
-   ],
-   "score": 1.95
+   "score": 2.0
   }
  ],
  "news_pool": 209
