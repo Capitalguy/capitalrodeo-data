@@ -1,77 +1,8 @@
 {
- "asof": "2026-12-22T15:30-06:00",
- "asof_label": "3:30 PM CT",
+ "asof": "2026-12-23T02:02-06:00",
+ "asof_label": "2:02 AM CT",
  "calendar": {
   "days": [
-   {
-    "date": "2026-12-18",
-    "label": "Fri Dec 18",
-    "today": false,
-    "past": true,
-    "ok": true,
-    "events": [
-     {
-      "time": "9:00 AM",
-      "ts": "2026-12-18T09:00:00-06:00",
-      "event": "Michigan 5 Year Inflation Expectations Final",
-      "impact": "High",
-      "actual": "3.2%",
-      "consensus": "3.2%",
-      "previous": "3.3%",
-      "tone": "in line",
-      "surprise": 0.0,
-      "released": true
-     },
-     {
-      "time": "9:00 AM",
-      "ts": "2026-12-18T09:00:00-06:00",
-      "event": "Michigan Consumer Expectations Final",
-      "impact": "High",
-      "actual": "58.7",
-      "consensus": "",
-      "previous": "52.9",
-      "tone": null,
-      "surprise": null,
-      "released": true
-     },
-     {
-      "time": "9:00 AM",
-      "ts": "2026-12-18T09:00:00-06:00",
-      "event": "Michigan Consumer Sentiment Final",
-      "impact": "High",
-      "actual": "56.4",
-      "consensus": "55.8",
-      "previous": "51.5",
-      "tone": "bullish",
-      "surprise": 0.6,
-      "released": true
-     },
-     {
-      "time": "9:00 AM",
-      "ts": "2026-12-18T09:00:00-06:00",
-      "event": "Michigan Current Conditions Final",
-      "impact": "High",
-      "actual": "52.9",
-      "consensus": "",
-      "previous": "49.4",
-      "tone": null,
-      "surprise": null,
-      "released": true
-     },
-     {
-      "time": "9:00 AM",
-      "ts": "2026-12-18T09:00:00-06:00",
-      "event": "Michigan Inflation Expectations Final",
-      "impact": "High",
-      "actual": "3.5%",
-      "consensus": "3.5%",
-      "previous": "3.7%",
-      "tone": "in line",
-      "surprise": 0.0,
-      "released": true
-     }
-    ]
-   },
    {
     "date": "2026-12-21",
     "label": "Mon Dec 21",
@@ -83,8 +14,8 @@
    {
     "date": "2026-12-22",
     "label": "Tue Dec 22",
-    "today": true,
-    "past": false,
+    "today": false,
+    "past": true,
     "ok": true,
     "events": [
      {
@@ -140,7 +71,7 @@
    {
     "date": "2026-12-23",
     "label": "Wed Dec 23",
-    "today": false,
+    "today": true,
     "past": false,
     "ok": true,
     "events": [
@@ -540,6 +471,63 @@
       "released": false
      }
     ]
+   },
+   {
+    "date": "2026-12-30",
+    "label": "Wed Dec 30",
+    "today": false,
+    "past": false,
+    "ok": true,
+    "events": [
+     {
+      "time": "8:45 AM",
+      "ts": "2026-12-30T08:45:00-06:00",
+      "event": "Chicago PMI",
+      "impact": "Medium",
+      "actual": "",
+      "consensus": "",
+      "previous": "57.4",
+      "tone": null,
+      "surprise": null,
+      "released": false
+     },
+     {
+      "time": "9:30 AM",
+      "ts": "2026-12-30T09:30:00-06:00",
+      "event": "EIA Crude Oil Imports Change",
+      "impact": "Medium",
+      "actual": "",
+      "consensus": "",
+      "previous": "",
+      "tone": null,
+      "surprise": null,
+      "released": false
+     },
+     {
+      "time": "9:30 AM",
+      "ts": "2026-12-30T09:30:00-06:00",
+      "event": "EIA Crude Oil Stocks Change",
+      "impact": "Medium",
+      "actual": "",
+      "consensus": "",
+      "previous": "",
+      "tone": null,
+      "surprise": null,
+      "released": false
+     },
+     {
+      "time": "1:00 PM",
+      "ts": "2026-12-30T13:00:00-06:00",
+      "event": "FOMC Minutes",
+      "impact": "High",
+      "actual": "",
+      "consensus": "",
+      "previous": "",
+      "tone": null,
+      "surprise": null,
+      "released": false
+     }
+    ]
    }
   ],
   "next_high": {
@@ -557,143 +545,143 @@
  },
  "news": [
   {
-   "title": "S&P 500, Nasdaq end lower on chip-export curbs, Nvidia downgrade",
-   "url": "https://www.reuters.com/business/sp-500-nasdaq-futures-slip-chip-export-control-bill-rekindles-ai-jitters-2026-12-22/",
-   "source": "Reuters",
-   "time": "3:03 PM",
-   "age_min": 27,
-   "topic": "Megacap earnings",
-   "tone": "bearish",
+   "title": "Dollar Rises Ahead of Key PCE Inflation Data",
+   "url": "https://www.wsj.com/finance/currencies/asian-currencies-consolidate-ahead-of-major-u-s-data-bb279c9a?mod=rss_markets_main",
+   "source": "WSJ",
+   "time": "1:55 AM",
+   "age_min": 7,
+   "topic": "Inflation",
+   "tone": "bullish",
    "outlets": [
-    "Bloomberg",
     "CNBC",
-    "MarketWatch",
-    "Reuters",
-    "WSJ",
-    "Yahoo Finance"
+    "WSJ"
    ],
-   "score": 7.79
+   "score": 5.51
   },
   {
-   "title": "10-year yield remains above 5% as investors look ahead to a key inflation gauge",
-   "url": "https://www.cnbc.com/2026/12/22/us-treasury-yields-investors-key-inflation-gauge.html",
-   "source": "CNBC",
-   "time": "3:02 PM",
-   "age_min": 27,
+   "title": "Dow, S&P 500, Nasdaq Futures Slip Overnight Amid Chip Selloff, All Eyes On Inflation Data \u2014 SPCX, AGLT, KODK, COHR, KBH In Focus",
+   "url": "https://stocktwits.com/news-articles/markets/equity/stock-market-futures-chip-selloff-pce-inflation-spcx-nvda-kodk-cohr/cNdKBoTRaIp?.tsrc=rss",
+   "source": "Stocktwits",
+   "time": "10:34 PM",
+   "age_min": 207,
    "topic": "Inflation",
+   "tone": "bearish",
+   "outlets": [
+    "MarketWatch",
+    "Reuters",
+    "Stocktwits",
+    "Yahoo Finance"
+   ],
+   "score": 4.03
+  },
+  {
+   "title": "Will the S&P 500 Rise in 2027? History and the Fed Disagree",
+   "url": "https://beincrypto.com/sp-500-presidential-cycle-2027-fed/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss",
+   "source": "Beincrypto",
+   "time": "1:00 AM",
+   "age_min": 62,
+   "topic": "Fed and rates",
    "tone": "neutral",
+   "outlets": [
+    "Beincrypto",
+    "Stocktwits"
+   ],
+   "score": 3.32
+  },
+  {
+   "title": "Stock futures fall as release of Fed\u2019s preferred inflation gauge looms",
+   "url": "https://www.cnbc.com/2026/12/22/stock-market-today-live-updates.html",
+   "source": "CNBC",
+   "time": "11:36 PM",
+   "age_min": 146,
+   "topic": "Fed and rates",
+   "tone": "bearish",
    "outlets": [
     "CNBC"
    ],
-   "score": 3.4
+   "score": 2.91
   },
   {
-   "title": "U.S. Stocks Fall as AI, War Worries Return",
-   "url": "https://www.wsj.com/finance/stocks/u-s-stocks-fall-as-ai-war-worries-return-fe9a0384?mod=rss_markets_main",
+   "title": "Moderna Is on Track for the Biggest S&P 500 Stock Gain Since Tesla\u2019s 743% Rally in 2020, Says Market Commentator: Here\u2019s What\u2019s Driving It",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/moderna-track-biggest-p-500-044214025.html?.tsrc=rss",
+   "source": "Yahoo Finance",
+   "time": "10:42 PM",
+   "age_min": 200,
+   "topic": "Megacap earnings",
+   "tone": "bullish",
+   "outlets": [
+    "CNBC",
+    "Stocktwits",
+    "Yahoo Finance"
+   ],
+   "score": 2.58
+  },
+  {
+   "title": "Asian Stocks Mixed as Trump Expresses Skepticism on Chip Restrictions",
+   "url": "https://www.wsj.com/finance/stocks/asian-stocks-mixed-as-trump-expresses-skepticism-on-chip-restrictions-2bdadd9d?mod=rss_markets_main",
    "source": "WSJ",
-   "time": "3:25 PM",
-   "age_min": 5,
-   "topic": "Geopolitics",
+   "time": "10:55 PM",
+   "age_min": 187,
+   "topic": "Growth",
    "tone": "bearish",
    "outlets": [
     "WSJ"
    ],
-   "score": 3.1
-  },
-  {
-   "title": "What happens if Jensen Huang gets \u2018hit by a bus\u2019? Nvidia now has a partial answer on succession.",
-   "url": "https://www.marketwatch.com/story/what-happens-if-jensen-huang-gets-hit-by-a-bus-nvidia-now-has-a-partial-answer-on-succession-0938d70b?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "time": "3:18 PM",
-   "age_min": 12,
-   "topic": "Megacap earnings",
-   "tone": "bullish",
-   "outlets": [
-    "MarketWatch"
-   ],
-   "score": 2.46
-  },
-  {
-   "title": "Moderna is leading the S&P 500 this year. Here\u2019s what next for its personalized cancer vaccine.",
-   "url": "https://www.marketwatch.com/story/moderna-is-this-years-top-stock-heres-what-next-for-its-personalized-cancer-vaccine-08fabd3c?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "time": "2:19 PM",
-   "age_min": 71,
-   "topic": "Market moves",
-   "tone": "bearish",
-   "outlets": [
-    "CNBC",
-    "MarketWatch"
-   ],
-   "score": 2.44
-  },
-  {
-   "title": "Israel's Eisenkot lands in Florida for first meeting with Trump",
-   "url": "https://www.cnbc.com/2026/12/22/israel-eisenkot-trump.html",
-   "source": "CNBC",
-   "time": "3:22 PM",
-   "age_min": 7,
-   "topic": "Geopolitics",
-   "tone": "neutral",
-   "outlets": [
-    "CNBC"
-   ],
-   "score": 2.36
-  },
-  {
-   "title": "SpaceX achieves its \u2018holy grail\u2019 \u2014 and Wall Street should pay attention",
-   "url": "https://www.marketwatch.com/story/spacex-achieves-its-holy-grail-and-wall-street-should-pay-attention-cdfa384f?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "time": "3:00 PM",
-   "age_min": 30,
-   "topic": "Market moves",
-   "tone": "neutral",
-   "outlets": [
-    "MarketWatch",
-    "ZeroHedge"
-   ],
    "score": 2.34
   },
   {
-   "title": "This Nvidia ETF is up about 40% in the quarter. Think twice before you hop in",
-   "url": "https://www.cnbc.com/2026/12/22/nvidia-inverse-etf-performance-and-risks.html",
+   "title": "Stocks Fall on Concern Over Chip Curbs, Oil Drops: Markets Wrap",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-22/stock-market-today-dow-s-p-live-updates",
+   "source": "Bloomberg",
+   "time": "1:02 AM",
+   "age_min": 60,
+   "topic": "Oil and energy",
+   "tone": "bearish",
+   "outlets": [
+    "Bloomberg"
+   ],
+   "score": 1.93
+  },
+  {
+   "title": "Nvidia\u2019s $70 billion investment spree in 2026 deepens AI companies\u2019 reliance on chipmaker",
+   "url": "https://www.cnbc.com/2026/12/23/nvidia-investment-spree-2026.html",
    "source": "CNBC",
-   "time": "2:56 PM",
-   "age_min": 33,
+   "time": "12:00 AM",
+   "age_min": 122,
    "topic": "Megacap earnings",
    "tone": "neutral",
    "outlets": [
     "CNBC"
    ],
-   "score": 2.24
+   "score": 1.86
   },
   {
-   "title": "\"Practically Everything\" About Trump's War Narratives Are Wrong, Warns Rickards",
-   "url": "https://www.zerohedge.com/markets/practically-everything-about-trumps-war-narratives-are-wrong-warns-rickards",
-   "source": "ZeroHedge",
-   "time": "3:20 PM",
-   "age_min": 10,
-   "topic": "Geopolitics",
-   "tone": "bearish",
-   "outlets": [
-    "ZeroHedge"
-   ],
-   "score": 2.12
-  },
-  {
-   "title": "Wall Street weighs the fallout from new AI chip restrictions",
-   "url": "https://finance.yahoo.com/video/wall-street-weighs-the-fallout-from-new-ai-chip-restrictions-211934313.html?.tsrc=rss",
-   "source": "Yahoo Finance",
-   "time": "3:19 PM",
-   "age_min": 10,
+   "title": "Stocks stumble as sweeping US chip curbs revive AI doubts",
+   "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-23/",
+   "source": "Reuters",
+   "time": "12:42 AM",
+   "age_min": 80,
    "topic": "Market moves",
    "tone": "neutral",
    "outlets": [
-    "Reuters",
-    "Yahoo Finance"
+    "Reuters"
    ],
-   "score": 1.98
+   "score": 1.67
+  },
+  {
+   "title": "Wall Street Is Betting On A Big 2027 For Stocks \u2013 Mike McGlone Says Bitcoin Is Sending A Warning",
+   "url": "https://stocktwits.com/news-articles/markets/cryptocurrency/wall-street-is-betting-on-stocks-rally-2027-mike-bitcoin-is-sending-a-warning/cNdKQ42RaIw?.tsrc=rss",
+   "source": "Stocktwits",
+   "time": "12:07 AM",
+   "age_min": 114,
+   "topic": "Market moves",
+   "tone": "bearish",
+   "outlets": [
+    "Stocktwits",
+    "WSJ"
+   ],
+   "score": 1.56
   }
  ],
- "news_pool": 197
+ "news_pool": 205
 }
