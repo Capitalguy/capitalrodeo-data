@@ -1,6 +1,6 @@
 {
- "asof": "2026-12-23T06:00-06:00",
- "asof_label": "6:00 AM CT",
+ "asof": "2026-12-23T06:15-06:00",
+ "asof_label": "6:15 AM CT",
  "calendar": {
   "days": [
    {
@@ -102,6 +102,18 @@
      {
       "time": "7:30 AM",
       "ts": "2026-12-23T07:30:00-06:00",
+      "event": "Continuing Jobless Claims",
+      "impact": "High",
+      "actual": "",
+      "consensus": "",
+      "previous": "1683K",
+      "tone": null,
+      "surprise": null,
+      "released": false
+     },
+     {
+      "time": "7:30 AM",
+      "ts": "2026-12-23T07:30:00-06:00",
       "event": "Core PCE Price Index MoM",
       "impact": "High",
       "actual": "",
@@ -117,7 +129,7 @@
       "event": "Core PCE Price Index YoY",
       "impact": "High",
       "actual": "",
-      "consensus": "3.3%",
+      "consensus": "3.4%",
       "previous": "3.3%",
       "tone": null,
       "surprise": null,
@@ -153,7 +165,7 @@
       "event": "Durable Goods Orders Ex Transp MoM",
       "impact": "Medium",
       "actual": "",
-      "consensus": "0.4%",
+      "consensus": "0.5%",
       "previous": "0.5%",
       "tone": null,
       "surprise": null,
@@ -165,7 +177,7 @@
       "event": "Durable Goods Orders MoM",
       "impact": "Medium",
       "actual": "",
-      "consensus": "-0.5%",
+      "consensus": "-0.6%",
       "previous": "0.2%",
       "tone": null,
       "surprise": null,
@@ -210,10 +222,22 @@
      {
       "time": "7:30 AM",
       "ts": "2026-12-23T07:30:00-06:00",
+      "event": "Initial Jobless Claims",
+      "impact": "High",
+      "actual": "",
+      "consensus": "190K",
+      "previous": "181K",
+      "tone": null,
+      "surprise": null,
+      "released": false
+     },
+     {
+      "time": "7:30 AM",
+      "ts": "2026-12-23T07:30:00-06:00",
       "event": "PCE Price Index MoM",
       "impact": "High",
       "actual": "",
-      "consensus": "0%",
+      "consensus": "0.1%",
       "previous": "0.3%",
       "tone": null,
       "surprise": null,
@@ -225,7 +249,7 @@
       "event": "PCE Price Index YoY",
       "impact": "High",
       "actual": "",
-      "consensus": "",
+      "consensus": "3.7%",
       "previous": "3.8%",
       "tone": null,
       "surprise": null,
@@ -285,7 +309,7 @@
       "event": "New Home Sales",
       "impact": "Medium",
       "actual": "",
-      "consensus": "0.66M",
+      "consensus": "0.652M",
       "previous": "0.701M",
       "tone": null,
       "surprise": null,
@@ -321,8 +345,20 @@
       "event": "EIA Crude Oil Stocks Change",
       "impact": "Medium",
       "actual": "",
-      "consensus": "",
+      "consensus": "-0.3M",
       "previous": "-2.074M",
+      "tone": null,
+      "surprise": null,
+      "released": false
+     },
+     {
+      "time": "11:00 AM",
+      "ts": "2026-12-23T11:00:00-06:00",
+      "event": "EIA Natural Gas Stocks Change",
+      "impact": "Medium",
+      "actual": "",
+      "consensus": "-100Bcf",
+      "previous": "-55Bcf",
       "tone": null,
       "surprise": null,
       "released": false
@@ -337,30 +373,6 @@
     "ok": true,
     "events": [
      {
-      "time": "7:30 AM",
-      "ts": "2026-12-24T07:30:00-06:00",
-      "event": "Continuing Jobless Claims",
-      "impact": "High",
-      "actual": "",
-      "consensus": "",
-      "previous": "1683K",
-      "tone": null,
-      "surprise": null,
-      "released": false
-     },
-     {
-      "time": "7:30 AM",
-      "ts": "2026-12-24T07:30:00-06:00",
-      "event": "Initial Jobless Claims",
-      "impact": "High",
-      "actual": "",
-      "consensus": "190K",
-      "previous": "181K",
-      "tone": null,
-      "surprise": null,
-      "released": false
-     },
-     {
       "time": "8:30 AM",
       "ts": "2026-12-24T08:30:00-06:00",
       "event": "Fed Cook Speech",
@@ -368,18 +380,6 @@
       "actual": "",
       "consensus": "",
       "previous": "",
-      "tone": null,
-      "surprise": null,
-      "released": false
-     },
-     {
-      "time": "11:00 AM",
-      "ts": "2026-12-24T11:00:00-06:00",
-      "event": "EIA Natural Gas Stocks Change",
-      "impact": "Medium",
-      "actual": "",
-      "consensus": "",
-      "previous": "-55Bcf",
       "tone": null,
       "surprise": null,
       "released": false
@@ -533,11 +533,11 @@
   "next_high": {
    "time": "7:30 AM",
    "ts": "2026-12-23T07:30:00-06:00",
-   "event": "Core PCE Price Index MoM",
+   "event": "Continuing Jobless Claims",
    "impact": "High",
    "actual": "",
-   "consensus": "0.2%",
-   "previous": "0.3%",
+   "consensus": "",
+   "previous": "1683K",
    "tone": null,
    "surprise": null,
    "released": false
@@ -549,7 +549,7 @@
    "url": "https://www.reuters.com/business/us-stock-futures-steady-before-inflation-data-ai-worries-focus-2026-12-23/",
    "source": "Reuters",
    "time": "4:51 AM",
-   "age_min": 69,
+   "age_min": 84,
    "topic": "Inflation",
    "tone": "bearish",
    "outlets": [
@@ -557,14 +557,14 @@
     "Stocktwits",
     "WSJ"
    ],
-   "score": 6.34
+   "score": 6.15
   },
   {
    "title": "Global shares rise ahead of US inflation data as AI doubts linger",
    "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-23/",
    "source": "Reuters",
    "time": "4:19 AM",
-   "age_min": 101,
+   "age_min": 116,
    "topic": "Inflation",
    "tone": "bullish",
    "outlets": [
@@ -572,14 +572,14 @@
     "Reuters",
     "Yahoo Finance"
    ],
-   "score": 5.7
+   "score": 5.53
   },
   {
    "title": "Trump warns a unanimous chip-export bill could spark a \u2018large-scale trade war.\u2019 Here\u2019s how he could still derail it.",
    "url": "https://www.marketwatch.com/story/trump-warns-a-unanimous-chip-export-bill-could-spark-a-large-scale-trade-war-heres-how-he-could-still-derail-it-a6cd43d8?mod=mw_rss_topstories",
    "source": "MarketWatch",
    "time": "5:19 AM",
-   "age_min": 41,
+   "age_min": 56,
    "topic": "Trade and tariffs",
    "tone": "neutral",
    "outlets": [
@@ -589,100 +589,100 @@
     "WSJ",
     "Yahoo Finance"
    ],
-   "score": 5.52
+   "score": 5.35
   },
   {
    "title": "Excluding Fed decision days, the S&P 500 would be 55% lower \u2014 and that\u2019s just one of Goldman Sachs\u2019s wildest market stats",
    "url": "https://www.marketwatch.com/story/the-s-p-500-would-be-trading-at-3-290-if-you-take-out-all-fed-decision-days-e3fc11cc?mod=mw_rss_topstories",
    "source": "MarketWatch",
    "time": "5:16 AM",
-   "age_min": 44,
+   "age_min": 59,
    "topic": "Fed and rates",
    "tone": "bearish",
    "outlets": [
     "MarketWatch",
     "Reuters"
    ],
-   "score": 4.76
+   "score": 4.61
   },
   {
    "title": "US Stock Futures Edge Up Ahead of Inflation Report: Markets Wrap",
    "url": "https://www.bloomberg.com/news/articles/2026-12-22/stock-market-today-dow-s-p-live-updates",
    "source": "Bloomberg",
    "time": "5:27 AM",
-   "age_min": 33,
+   "age_min": 48,
    "topic": "Inflation",
    "tone": "neutral",
    "outlets": [
     "Bloomberg"
    ],
-   "score": 3.64
+   "score": 3.53
   },
   {
    "title": "Great Investing Expectations Are Boosting America\u2019s Economy",
    "url": "https://www.wsj.com/finance/stocks/great-investing-expectations-are-boosting-americas-economy-2ea2b26c?mod=rss_markets_main",
    "source": "WSJ",
    "time": "5:31 AM",
-   "age_min": 29,
+   "age_min": 44,
    "topic": "Growth",
    "tone": "bullish",
    "outlets": [
     "WSJ"
    ],
-   "score": 3.64
+   "score": 3.52
   },
   {
    "title": "Stock futures rise as release of Fed\u2019s preferred inflation gauge looms",
    "url": "https://www.cnbc.com/2026/12/22/stock-market-today-live-updates.html",
    "source": "CNBC",
    "time": "5:52 AM",
-   "age_min": 8,
+   "age_min": 23,
    "topic": "Fed and rates",
    "tone": "neutral",
    "outlets": [
     "CNBC"
    ],
-   "score": 3.63
+   "score": 3.52
+  },
+  {
+   "title": "AI enters its voice era as OpenAI, Anthropic and Meta vie to win users",
+   "url": "https://www.cnbc.com/2026/12/23/openai-anthropic-meta-expand-ai-voice-tools.html",
+   "source": "CNBC",
+   "time": "6:00 AM",
+   "age_min": 15,
+   "topic": "Megacap earnings",
+   "tone": "bullish",
+   "outlets": [
+    "CNBC"
+   ],
+   "score": 2.67
   },
   {
    "title": "Idealism, Capitalism and the Law Firm That Cut a Deal With Trump",
    "url": "https://www.nytimes.com/2026/12/23/podcasts/the-daily/paul-weiss-trump.html",
    "source": "NYT",
    "time": "5:00 AM",
-   "age_min": 60,
+   "age_min": 75,
    "topic": "Growth",
    "tone": "neutral",
    "outlets": [
     "NYT"
    ],
-   "score": 2.63
+   "score": 2.55
   },
   {
    "title": "U.S. Economic Sanctions Haven\u2019t Fazed Its Global Adversaries",
    "url": "https://www.wsj.com/finance/investing/u-s-economic-sanctions-havent-fazed-its-global-adversaries-77221f1f?mod=rss_markets_main",
    "source": "WSJ",
    "time": "5:36 AM",
-   "age_min": 24,
+   "age_min": 39,
    "topic": "Geopolitics",
    "tone": "bearish",
    "outlets": [
     "WSJ"
    ],
-   "score": 2.63
-  },
-  {
-   "title": "European Defense Stocks Regain Momentum as Russia Threats Escalate",
-   "url": "https://www.wsj.com/finance/european-defense-stocks-regain-momentum-as-russia-threats-escalate-38b76019?mod=rss_markets_main",
-   "source": "WSJ",
-   "time": "4:30 AM",
-   "age_min": 90,
-   "topic": "Geopolitics",
-   "tone": "bearish",
-   "outlets": [
-    "WSJ"
-   ],
-   "score": 2.33
+   "score": 2.55
   }
  ],
- "news_pool": 211
+ "news_pool": 212
 }
