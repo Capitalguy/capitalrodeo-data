@@ -1,6 +1,6 @@
 {
- "asof": "2026-12-23T07:30-06:00",
- "asof_label": "7:30 AM CT",
+ "asof": "2026-12-23T07:45-06:00",
+ "asof_label": "7:45 AM CT",
  "calendar": {
   "days": [
    {
@@ -128,12 +128,12 @@
       "ts": "2026-12-23T07:30:00-06:00",
       "event": "Core PCE Price Index YoY",
       "impact": "High",
-      "actual": "",
+      "actual": "3.4%",
       "consensus": "3.4%",
       "previous": "3.3%",
-      "tone": null,
-      "surprise": null,
-      "released": false
+      "tone": "in line",
+      "surprise": 0.0,
+      "released": true
      },
      {
       "time": "7:30 AM",
@@ -248,12 +248,12 @@
       "ts": "2026-12-23T07:30:00-06:00",
       "event": "PCE Price Index YoY",
       "impact": "High",
-      "actual": "",
+      "actual": "3.8%",
       "consensus": "3.7%",
       "previous": "3.8%",
-      "tone": null,
-      "surprise": null,
-      "released": false
+      "tone": "bearish",
+      "surprise": 0.1,
+      "released": true
      },
      {
       "time": "7:30 AM",
@@ -545,143 +545,142 @@
  },
  "news": [
   {
-   "title": "Treasuries Steady as Traders Await Release of PCE Inflation Data",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-23/treasuries-steady-as-traders-await-release-of-pce-inflation-data",
-   "source": "Bloomberg",
-   "time": "5:33 AM",
-   "age_min": 117,
-   "topic": "Inflation",
-   "tone": "bullish",
-   "outlets": [
-    "Bloomberg",
-    "CNBC",
-    "Reuters",
-    "WSJ",
-    "Yahoo Finance"
-   ],
-   "score": 7.91
-  },
-  {
    "title": "US Stock Futures Edge Up Ahead of Inflation Report: Markets Wrap",
    "url": "https://www.bloomberg.com/news/articles/2026-12-22/stock-market-today-dow-s-p-live-updates",
    "source": "Bloomberg",
-   "time": "5:27 AM",
-   "age_min": 123,
+   "time": "7:37 AM",
+   "age_min": 8,
    "topic": "Inflation",
    "tone": "neutral",
    "outlets": [
     "Bloomberg",
+    "WSJ",
     "Yahoo Finance",
     "ZeroHedge"
    ],
-   "score": 5.13
+   "score": 7.86
+  },
+  {
+   "title": "Treasuries Steady as Traders Await Release of PCE Inflation Data",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-23/treasuries-steady-as-traders-await-release-of-pce-inflation-data",
+   "source": "Bloomberg",
+   "time": "5:33 AM",
+   "age_min": 132,
+   "topic": "Inflation",
+   "tone": "bullish",
+   "outlets": [
+    "Bloomberg",
+    "Reuters",
+    "Yahoo Finance"
+   ],
+   "score": 5.43
+  },
+  {
+   "title": "Mexico Inflation Soars to Two-Year High in Test for Banxico",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-23/mexico-s-inflation-soars-more-than-expected-in-test-for-banxico",
+   "source": "Bloomberg",
+   "time": "6:17 AM",
+   "age_min": 88,
+   "topic": "Inflation",
+   "tone": "bullish",
+   "outlets": [
+    "Bloomberg",
+    "ZeroHedge"
+   ],
+   "score": 4.92
+  },
+  {
+   "title": "Dow, S&P 500 and Nasdaq climb after latest inflation report",
+   "url": "https://www.marketwatch.com/livecoverage/stock-market-today-dow-s-p-500-nasdaq-latest-round-inflation-data-pce-price-index",
+   "source": "MarketWatch",
+   "time": "7:36 AM",
+   "age_min": 9,
+   "topic": "Inflation",
+   "tone": "neutral",
+   "outlets": [
+    "MarketWatch",
+    "Reuters"
+   ],
+   "score": 4.77
+  },
+  {
+   "title": "10-year Treasury yield rises above 5.02% as inflation remains elevated",
+   "url": "https://www.cnbc.com/2026/12/23/treasury-yields-bonds-fed.html",
+   "source": "CNBC",
+   "time": "7:41 AM",
+   "age_min": 3,
+   "topic": "Inflation",
+   "tone": "bullish",
+   "outlets": [
+    "CNBC"
+   ],
+   "score": 3.95
   },
   {
    "title": "Brazil annual inflation tops 5% in mid-December as food prices climb",
    "url": "https://www.reuters.com/world/americas/brazil-annual-inflation-tops-5-mid-december-food-prices-climb-2026-12-23/",
    "source": "Reuters",
    "time": "6:52 AM",
-   "age_min": 38,
+   "age_min": 53,
    "topic": "Inflation",
    "tone": "bullish",
    "outlets": [
     "Reuters"
    ],
-   "score": 4.06
+   "score": 3.94
+  },
+  {
+   "title": "Cheaper gas took the edge off inflation in November, but price pressures still bedevil the economy",
+   "url": "https://www.marketwatch.com/story/cheaper-gas-took-the-edge-off-inflation-in-november-but-price-pressures-still-bedevil-the-economy-96e96df3?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "time": "7:36 AM",
+   "age_min": 9,
+   "topic": "Inflation",
+   "tone": "bearish",
+   "outlets": [
+    "MarketWatch"
+   ],
+   "score": 3.93
+  },
+  {
+   "title": "Fed's preferred inflation gauge was 3.8% in November, higher than expected, adding to pressure on Fed",
+   "url": "https://www.cnbc.com/2026/12/23/pce-inflation-november.html",
+   "source": "CNBC",
+   "time": "7:37 AM",
+   "age_min": 7,
+   "topic": "Fed and rates",
+   "tone": "bearish",
+   "outlets": [
+    "CNBC"
+   ],
+   "score": 3.8
   },
   {
    "title": "GDP, (Third Estimate), Industries, Corporate Profits, State GDP, and State Personal Income, 3rd Quarter 2026",
    "url": "https://www.bea.gov/news/2026/gdp-third-estimate-industries-corporate-profits-state-gdp-and-state-personal-income-3rd",
    "source": "BEA",
    "time": "7:30 AM",
-   "age_min": 0,
+   "age_min": 15,
    "topic": "Growth",
    "tone": "bullish",
    "outlets": [
     "BEA"
    ],
-   "score": 3.88
+   "score": 3.76
   },
   {
    "title": "Economic calendar: GDP, inflation data, new-home sales",
    "url": "https://www.marketwatch.com/bulletins/redirect/go?g=9c1b4842-5b6f-4c50-8d4d-86d5eafd71d4&mod=mw_rss_bulletins",
    "source": "MarketWatch",
    "time": "6:15 AM",
-   "age_min": 74,
+   "age_min": 89,
    "topic": "Inflation",
    "tone": "neutral",
    "outlets": [
     "MarketWatch"
    ],
-   "score": 3.08
-  },
-  {
-   "title": "Great Investing Expectations Are Boosting America\u2019s Economy",
-   "url": "https://www.wsj.com/finance/stocks/great-investing-expectations-are-boosting-americas-economy-2ea2b26c?mod=rss_markets_main",
-   "source": "WSJ",
-   "time": "5:31 AM",
-   "age_min": 119,
-   "topic": "Growth",
-   "tone": "bullish",
-   "outlets": [
-    "WSJ"
-   ],
-   "score": 3.01
-  },
-  {
-   "title": "Stock futures rise as release of Fed\u2019s preferred inflation gauge looms",
-   "url": "https://www.cnbc.com/2026/12/22/stock-market-today-live-updates.html",
-   "source": "CNBC",
-   "time": "5:52 AM",
-   "age_min": 98,
-   "topic": "Fed and rates",
-   "tone": "neutral",
-   "outlets": [
-    "CNBC"
-   ],
-   "score": 3.01
-  },
-  {
-   "title": "US Equity Futures Edge Upward, Oil Declines Following Trump Comments on Chip Rules, Iran War",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/us-equity-futures-edge-upward-130228083.html?.tsrc=rss",
-   "source": "Yahoo Finance",
-   "time": "7:02 AM",
-   "age_min": 27,
-   "topic": "Geopolitics",
-   "tone": "bearish",
-   "outlets": [
-    "WSJ",
-    "Yahoo Finance"
-   ],
-   "score": 2.93
-  },
-  {
-   "title": "Republicans are losing faith in the economy under Trump, surveys show",
-   "url": "https://www.cnbc.com/2026/12/23/republicans-economy-confidence-trump.html",
-   "source": "CNBC",
-   "time": "7:00 AM",
-   "age_min": 30,
-   "topic": "Growth",
-   "tone": "neutral",
-   "outlets": [
-    "CNBC"
-   ],
-   "score": 2.85
-  },
-  {
-   "title": "European Stocks Extend Gains as Oil\u2019s Pullback Boosts Cyclicals",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-23/european-stocks-rise-for-a-fifth-day-with-boost-from-lower-oil",
-   "source": "Bloomberg",
-   "time": "6:52 AM",
-   "age_min": 38,
-   "topic": "Oil and energy",
-   "tone": "bullish",
-   "outlets": [
-    "Bloomberg",
-    "WSJ"
-   ],
-   "score": 2.82
+   "score": 2.99
   }
  ],
- "news_pool": 211
+ "news_pool": 213
 }
