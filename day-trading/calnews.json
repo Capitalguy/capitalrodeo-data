@@ -1,6 +1,6 @@
 {
- "asof": "2026-12-23T09:15-06:00",
- "asof_label": "9:15 AM CT",
+ "asof": "2026-12-23T09:30-06:00",
+ "asof_label": "9:30 AM CT",
  "calendar": {
   "days": [
    {
@@ -332,24 +332,24 @@
       "ts": "2026-12-23T09:30:00-06:00",
       "event": "EIA Crude Oil Imports Change",
       "impact": "Medium",
-      "actual": "",
+      "actual": "1.276M",
       "consensus": "",
-      "previous": "-1.69M",
+      "previous": "-1.690M",
       "tone": null,
       "surprise": null,
-      "released": false
+      "released": true
      },
      {
       "time": "9:30 AM",
       "ts": "2026-12-23T09:30:00-06:00",
       "event": "EIA Crude Oil Stocks Change",
       "impact": "Medium",
-      "actual": "",
+      "actual": "0.828M",
       "consensus": "-0.3M",
       "previous": "-2.074M",
-      "tone": null,
-      "surprise": null,
-      "released": false
+      "tone": "bullish",
+      "surprise": 1128000.0,
+      "released": true
      },
      {
       "time": "11:00 AM",
@@ -549,7 +549,7 @@
    "url": "https://www.wsj.com/finance/stocks/stock-futures-largely-steady-ahead-of-u-s-inflation-data-4beba572?mod=rss_markets_main",
    "source": "WSJ",
    "time": "8:49 AM",
-   "age_min": 26,
+   "age_min": 41,
    "topic": "Inflation",
    "tone": "bearish",
    "outlets": [
@@ -557,14 +557,14 @@
     "WSJ",
     "Yahoo Finance"
    ],
-   "score": 7.05
+   "score": 6.83
   },
   {
    "title": "Dow climbs 200 points, Nasdaq and S&P 500 rise as investors digest inflation and economic data",
    "url": "https://www.marketwatch.com/livecoverage/stock-market-today-dow-s-p-500-nasdaq-latest-round-inflation-data-pce-price-index",
    "source": "MarketWatch",
    "time": "8:48 AM",
-   "age_min": 27,
+   "age_min": 42,
    "topic": "Inflation",
    "tone": "bullish",
    "outlets": [
@@ -572,28 +572,42 @@
     "MarketWatch",
     "Reuters"
    ],
-   "score": 6.14
+   "score": 5.95
+  },
+  {
+   "title": "Core inflation accelerated to a three-year high, Fed\u2019s preferred measure shows",
+   "url": "https://www.cnbc.com/2026/12/23/pce-inflation-november.html",
+   "source": "CNBC",
+   "time": "9:16 AM",
+   "age_min": 14,
+   "topic": "Fed and rates",
+   "tone": "neutral",
+   "outlets": [
+    "Bloomberg",
+    "CNBC"
+   ],
+   "score": 4.72
   },
   {
    "title": "S&P 500 gains, shaking off a hot inflation report, as markets look to continue year-end rebound",
    "url": "https://www.cnbc.com/2026/12/22/stock-market-today-live-updates.html",
    "source": "CNBC",
    "time": "8:46 AM",
-   "age_min": 29,
+   "age_min": 44,
    "topic": "Inflation",
    "tone": "neutral",
    "outlets": [
     "CNBC",
     "MarketWatch"
    ],
-   "score": 4.66
+   "score": 4.52
   },
   {
    "title": "Treasuries Steady as Traders Await Release of PCE Inflation Data",
    "url": "https://www.bloomberg.com/news/articles/2026-12-23/treasuries-steady-as-traders-await-release-of-pce-inflation-data",
    "source": "Bloomberg",
    "time": "5:33 AM",
-   "age_min": 222,
+   "age_min": 237,
    "topic": "Inflation",
    "tone": "bullish",
    "outlets": [
@@ -601,87 +615,73 @@
     "Reuters",
     "Yahoo Finance"
    ],
-   "score": 4.5
+   "score": 4.37
   },
   {
-   "title": "Core inflation accelerated to a three-year high, Fed\u2019s preferred measure shows",
-   "url": "https://www.cnbc.com/2026/12/23/pce-inflation-november.html",
-   "source": "CNBC",
-   "time": "8:20 AM",
-   "age_min": 55,
+   "title": "Margin Costs to Tumble on Fed-Rate Bets in US Clearing Revamp",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-23/margin-costs-to-tumble-on-fed-rate-bets-in-us-clearing-revamp",
+   "source": "Bloomberg",
+   "time": "9:00 AM",
+   "age_min": 30,
    "topic": "Fed and rates",
-   "tone": "neutral",
+   "tone": "bearish",
    "outlets": [
-    "Bloomberg",
-    "CNBC"
+    "Bloomberg"
    ],
-   "score": 4.33
+   "score": 4.08
   },
   {
    "title": "Treasury, European Bond Yields Climb After U.S. PCE Data",
    "url": "https://www.wsj.com/economy/trade/treasurys-steady-european-bond-yields-mostly-higher-ahead-of-u-s-data-367be91a?mod=rss_markets_main",
    "source": "WSJ",
    "time": "9:03 AM",
-   "age_min": 12,
+   "age_min": 27,
    "topic": "Inflation",
    "tone": "bullish",
    "outlets": [
     "WSJ"
    ],
-   "score": 3.99
+   "score": 3.87
   },
   {
    "title": "Dollar Rises After U.S. Inflation Data",
    "url": "https://www.wsj.com/finance/currencies/asian-currencies-consolidate-ahead-of-major-u-s-data-bb279c9a?mod=rss_markets_main",
    "source": "WSJ",
    "time": "8:34 AM",
-   "age_min": 41,
+   "age_min": 56,
    "topic": "Inflation",
    "tone": "bullish",
    "outlets": [
     "WSJ"
    ],
-   "score": 3.8
+   "score": 3.68
   },
   {
    "title": "US Stocks Edge Higher Following Inflation Report: Markets Wrap",
    "url": "https://www.bloomberg.com/news/articles/2026-12-22/stock-market-today-dow-s-p-live-updates",
    "source": "Bloomberg",
    "time": "8:52 AM",
-   "age_min": 23,
+   "age_min": 38,
    "topic": "Inflation",
    "tone": "neutral",
    "outlets": [
     "Bloomberg"
    ],
-   "score": 3.71
+   "score": 3.6
   },
   {
    "title": "Cheaper gas took the edge off inflation in November, but price pressures still bedevil the economy",
    "url": "https://www.marketwatch.com/story/cheaper-gas-took-the-edge-off-inflation-in-november-but-price-pressures-still-bedevil-the-economy-96e96df3?mod=mw_rss_topstories",
    "source": "MarketWatch",
    "time": "8:25 AM",
-   "age_min": 50,
+   "age_min": 65,
    "topic": "Inflation",
    "tone": "bearish",
    "outlets": [
     "MarketWatch"
    ],
-   "score": 3.61
-  },
-  {
-   "title": "10-year Treasury yield rises above 5.02% as inflation remains elevated",
-   "url": "https://www.cnbc.com/2026/12/23/treasury-yields-bonds-fed.html",
-   "source": "CNBC",
-   "time": "8:23 AM",
-   "age_min": 51,
-   "topic": "Inflation",
-   "tone": "bullish",
-   "outlets": [
-    "CNBC"
-   ],
-   "score": 3.57
+   "score": 3.49
   }
  ],
- "news_pool": 217
+ "news_pool": 219
 }
