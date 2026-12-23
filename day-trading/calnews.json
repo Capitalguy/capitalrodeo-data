@@ -1,6 +1,6 @@
 {
- "asof": "2026-12-23T08:45-06:00",
- "asof_label": "8:45 AM CT",
+ "asof": "2026-12-23T09:00-06:00",
+ "asof_label": "9:00 AM CT",
  "calendar": {
   "days": [
    {
@@ -308,11 +308,11 @@
       "ts": "2026-12-23T09:00:00-06:00",
       "event": "New Home Sales",
       "impact": "Medium",
-      "actual": "655K",
+      "actual": "562K",
       "consensus": "0.652M",
-      "previous": "701K",
-      "tone": "bullish",
-      "surprise": 3000.0,
+      "previous": "632K",
+      "tone": "bearish",
+      "surprise": -90000.0,
       "released": true
      },
      {
@@ -320,12 +320,12 @@
       "ts": "2026-12-23T09:00:00-06:00",
       "event": "New Home Sales MoM",
       "impact": "Medium",
-      "actual": "",
+      "actual": "-11.1%",
       "consensus": "",
-      "previous": "14.2%",
+      "previous": "2.8%",
       "tone": null,
       "surprise": null,
-      "released": false
+      "released": true
      },
      {
       "time": "9:30 AM",
@@ -545,11 +545,11 @@
  },
  "news": [
   {
-   "title": "Stock Market Today: Nasdaq Slips After Hot Inflation Reading as Trump Casts Uncertainty Over Chip Bill",
-   "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-23-2026",
+   "title": "Nasdaq Slips After Hot Inflation Reading as Trump Casts Uncertainty Over Chip Bill",
+   "url": "https://www.wsj.com/finance/stocks/stock-futures-largely-steady-ahead-of-u-s-inflation-data-4beba572?mod=rss_markets_main",
    "source": "WSJ",
-   "time": "8:36 AM",
-   "age_min": 9,
+   "time": "8:49 AM",
+   "age_min": 11,
    "topic": "Inflation",
    "tone": "bearish",
    "outlets": [
@@ -557,129 +557,127 @@
     "WSJ",
     "Yahoo Finance"
    ],
-   "score": 7.31
+   "score": 7.27
   },
   {
-   "title": "Core inflation accelerated to a three-year high, Fed\u2019s preferred measure shows",
-   "url": "https://www.cnbc.com/2026/12/23/pce-inflation-november.html",
+   "title": "Dow climbs 200 points, Nasdaq and S&P 500 rise as investors digest inflation and economic data",
+   "url": "https://www.marketwatch.com/livecoverage/stock-market-today-dow-s-p-500-nasdaq-latest-round-inflation-data-pce-price-index",
+   "source": "MarketWatch",
+   "time": "8:48 AM",
+   "age_min": 12,
+   "topic": "Inflation",
+   "tone": "bullish",
+   "outlets": [
+    "MarketWatch",
+    "Reuters"
+   ],
+   "score": 5.03
+  },
+  {
+   "title": "S&P 500 gains, shaking off a hot inflation report, as markets look to continue year-end rebound",
+   "url": "https://www.cnbc.com/2026/12/22/stock-market-today-live-updates.html",
    "source": "CNBC",
-   "time": "8:20 AM",
-   "age_min": 25,
-   "topic": "Fed and rates",
+   "time": "8:46 AM",
+   "age_min": 14,
+   "topic": "Inflation",
    "tone": "neutral",
    "outlets": [
-    "Bloomberg",
     "CNBC",
-    "ZeroHedge"
+    "MarketWatch"
    ],
-   "score": 5.81
+   "score": 4.81
   },
   {
    "title": "Treasuries Steady as Traders Await Release of PCE Inflation Data",
    "url": "https://www.bloomberg.com/news/articles/2026-12-23/treasuries-steady-as-traders-await-release-of-pce-inflation-data",
    "source": "Bloomberg",
    "time": "5:33 AM",
-   "age_min": 192,
+   "age_min": 207,
    "topic": "Inflation",
    "tone": "bullish",
    "outlets": [
     "Bloomberg",
     "Reuters",
-    "WSJ",
     "Yahoo Finance"
    ],
-   "score": 5.78
+   "score": 4.65
   },
   {
-   "title": "Nasdaq, S&P 500 open lower, Dow higher after latest inflation report",
-   "url": "https://www.marketwatch.com/livecoverage/stock-market-today-dow-s-p-500-nasdaq-latest-round-inflation-data-pce-price-index",
-   "source": "MarketWatch",
-   "time": "8:33 AM",
-   "age_min": 12,
-   "topic": "Inflation",
-   "tone": "bearish",
+   "title": "Core inflation accelerated to a three-year high, Fed\u2019s preferred measure shows",
+   "url": "https://www.cnbc.com/2026/12/23/pce-inflation-november.html",
+   "source": "CNBC",
+   "time": "8:20 AM",
+   "age_min": 40,
+   "topic": "Fed and rates",
+   "tone": "neutral",
    "outlets": [
-    "MarketWatch",
-    "Reuters"
+    "Bloomberg",
+    "CNBC"
    ],
-   "score": 5.09
+   "score": 4.47
   },
   {
    "title": "Dollar Rises After U.S. Inflation Data",
    "url": "https://www.wsj.com/finance/currencies/asian-currencies-consolidate-ahead-of-major-u-s-data-bb279c9a?mod=rss_markets_main",
    "source": "WSJ",
    "time": "8:34 AM",
-   "age_min": 11,
+   "age_min": 26,
    "topic": "Inflation",
    "tone": "bullish",
    "outlets": [
     "WSJ"
    ],
-   "score": 4.05
+   "score": 3.92
   },
   {
-   "title": "US Stock Futures Pare Gains After Inflation Report: Markets Wrap",
+   "title": "US Stocks Edge Higher Following Inflation Report: Markets Wrap",
    "url": "https://www.bloomberg.com/news/articles/2026-12-22/stock-market-today-dow-s-p-live-updates",
    "source": "Bloomberg",
-   "time": "8:18 AM",
-   "age_min": 27,
+   "time": "8:52 AM",
+   "age_min": 8,
    "topic": "Inflation",
-   "tone": "bullish",
+   "tone": "neutral",
    "outlets": [
     "Bloomberg"
    ],
-   "score": 3.96
+   "score": 3.83
   },
   {
    "title": "Cheaper gas took the edge off inflation in November, but price pressures still bedevil the economy",
    "url": "https://www.marketwatch.com/story/cheaper-gas-took-the-edge-off-inflation-in-november-but-price-pressures-still-bedevil-the-economy-96e96df3?mod=mw_rss_topstories",
    "source": "MarketWatch",
    "time": "8:25 AM",
-   "age_min": 20,
+   "age_min": 35,
    "topic": "Inflation",
    "tone": "bearish",
    "outlets": [
     "MarketWatch"
    ],
-   "score": 3.84
+   "score": 3.72
   },
   {
    "title": "10-year Treasury yield rises above 5.02% as inflation remains elevated",
    "url": "https://www.cnbc.com/2026/12/23/treasury-yields-bonds-fed.html",
    "source": "CNBC",
    "time": "8:23 AM",
-   "age_min": 21,
+   "age_min": 36,
    "topic": "Inflation",
    "tone": "bullish",
    "outlets": [
     "CNBC"
    ],
-   "score": 3.8
+   "score": 3.69
   },
   {
    "title": "Gold Slips as PCE Inflation Lands Above Expectations",
    "url": "https://www.wsj.com/finance/commodities-futures/gold-ticks-higher-as-key-u-s-data-loom-bcade0ae?mod=rss_markets_main",
    "source": "WSJ",
    "time": "8:25 AM",
-   "age_min": 20,
+   "age_min": 35,
    "topic": "Inflation",
    "tone": "neutral",
    "outlets": [
     "WSJ"
-   ],
-   "score": 3.74
-  },
-  {
-   "title": "Fed's favored inflation gauge remained elevated in November",
-   "url": "https://foxbusiness.com/economy/november-2026-pce-inflation-report",
-   "source": "Fox Business",
-   "time": "7:54 AM",
-   "age_min": 51,
-   "topic": "Fed and rates",
-   "tone": "bullish",
-   "outlets": [
-    "Fox Business",
-    "NYT"
    ],
    "score": 3.62
   }
