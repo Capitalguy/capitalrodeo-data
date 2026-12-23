@@ -1,6 +1,6 @@
 {
- "asof": "2026-12-23T06:45-06:00",
- "asof_label": "6:45 AM CT",
+ "asof": "2026-12-23T07:00-06:00",
+ "asof_label": "7:00 AM CT",
  "calendar": {
   "days": [
    {
@@ -80,24 +80,24 @@
       "ts": "2026-12-23T07:00:00-06:00",
       "event": "Building Permits Final",
       "impact": "Medium",
-      "actual": "",
+      "actual": "1.214M",
       "consensus": "1.191M",
-      "previous": "1.297M",
-      "tone": null,
-      "surprise": null,
-      "released": false
+      "previous": "1.191M",
+      "tone": "bullish",
+      "surprise": 23000.0,
+      "released": true
      },
      {
       "time": "7:00 AM",
       "ts": "2026-12-23T07:00:00-06:00",
       "event": "Building Permits MoM Final",
       "impact": "Medium",
-      "actual": "",
+      "actual": "-6.4%",
       "consensus": "-8.2%",
-      "previous": "-7.2%",
-      "tone": null,
-      "surprise": null,
-      "released": false
+      "previous": "-8.2%",
+      "tone": "bullish",
+      "surprise": 1.8,
+      "released": true
      },
      {
       "time": "7:30 AM",
@@ -549,7 +549,7 @@
    "url": "https://www.bloomberg.com/news/articles/2026-12-23/treasuries-steady-as-traders-await-release-of-pce-inflation-data",
    "source": "Bloomberg",
    "time": "5:33 AM",
-   "age_min": 72,
+   "age_min": 87,
    "topic": "Inflation",
    "tone": "bullish",
    "outlets": [
@@ -559,14 +559,14 @@
     "WSJ",
     "Yahoo Finance"
    ],
-   "score": 8.69
+   "score": 8.42
   },
   {
    "title": "Trump warns a unanimous chip-export bill could spark a \u2018large-scale trade war.\u2019 Here\u2019s how he could still derail it.",
    "url": "https://www.marketwatch.com/story/trump-warns-a-unanimous-chip-export-bill-could-spark-a-large-scale-trade-war-heres-how-he-could-still-derail-it-a6cd43d8?mod=mw_rss_topstories",
    "source": "MarketWatch",
    "time": "5:19 AM",
-   "age_min": 86,
+   "age_min": 101,
    "topic": "Trade and tariffs",
    "tone": "neutral",
    "outlets": [
@@ -577,115 +577,115 @@
     "WSJ",
     "Yahoo Finance"
    ],
-   "score": 5.76
+   "score": 5.58
   },
   {
    "title": "US Stock Futures Edge Up Ahead of Inflation Report: Markets Wrap",
    "url": "https://www.bloomberg.com/news/articles/2026-12-22/stock-market-today-dow-s-p-live-updates",
    "source": "Bloomberg",
    "time": "5:27 AM",
-   "age_min": 78,
+   "age_min": 93,
    "topic": "Inflation",
    "tone": "neutral",
    "outlets": [
     "Bloomberg",
     "Stocktwits"
    ],
-   "score": 4.47
+   "score": 4.33
+  },
+  {
+   "title": "Brazil annual inflation tops 5% in mid-December as food prices climb",
+   "url": "https://www.reuters.com/world/americas/brazil-annual-inflation-tops-5-mid-december-food-prices-climb-2026-12-23/",
+   "source": "Reuters",
+   "time": "6:52 AM",
+   "age_min": 8,
+   "topic": "Inflation",
+   "tone": "bullish",
+   "outlets": [
+    "Reuters"
+   ],
+   "score": 4.32
   },
   {
    "title": "Excluding Fed decision days, the S&P 500 would be 55% lower \u2014 and that\u2019s just one of Goldman Sachs\u2019s wildest market stats",
    "url": "https://www.marketwatch.com/story/the-s-p-500-would-be-trading-at-3-290-if-you-take-out-all-fed-decision-days-e3fc11cc?mod=mw_rss_topstories",
    "source": "MarketWatch",
    "time": "5:16 AM",
-   "age_min": 89,
+   "age_min": 104,
    "topic": "Fed and rates",
    "tone": "bearish",
    "outlets": [
     "MarketWatch",
     "Reuters"
    ],
-   "score": 4.33
+   "score": 4.2
   },
   {
    "title": "Economic calendar: GDP, inflation data, new-home sales",
    "url": "https://www.marketwatch.com/bulletins/redirect/go?g=9c1b4842-5b6f-4c50-8d4d-86d5eafd71d4&mod=mw_rss_bulletins",
    "source": "MarketWatch",
    "time": "6:15 AM",
-   "age_min": 29,
+   "age_min": 44,
    "topic": "Inflation",
    "tone": "neutral",
    "outlets": [
     "MarketWatch"
    ],
-   "score": 3.38
+   "score": 3.28
   },
   {
    "title": "Great Investing Expectations Are Boosting America\u2019s Economy",
    "url": "https://www.wsj.com/finance/stocks/great-investing-expectations-are-boosting-americas-economy-2ea2b26c?mod=rss_markets_main",
    "source": "WSJ",
    "time": "5:31 AM",
-   "age_min": 74,
+   "age_min": 89,
    "topic": "Growth",
    "tone": "bullish",
    "outlets": [
     "WSJ"
    ],
-   "score": 3.31
+   "score": 3.21
   },
   {
    "title": "Stock futures rise as release of Fed\u2019s preferred inflation gauge looms",
    "url": "https://www.cnbc.com/2026/12/22/stock-market-today-live-updates.html",
    "source": "CNBC",
    "time": "5:52 AM",
-   "age_min": 53,
+   "age_min": 68,
    "topic": "Fed and rates",
    "tone": "neutral",
    "outlets": [
     "CNBC"
    ],
-   "score": 3.3
+   "score": 3.2
+  },
+  {
+   "title": "European Stocks Extend Gains as Oil\u2019s Pullback Boosts Cyclicals",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-23/european-stocks-rise-for-a-fifth-day-with-boost-from-lower-oil",
+   "source": "Bloomberg",
+   "time": "6:52 AM",
+   "age_min": 8,
+   "topic": "Oil and energy",
+   "tone": "bullish",
+   "outlets": [
+    "Bloomberg",
+    "WSJ"
+   ],
+   "score": 3.0
   },
   {
    "title": "Global shares rise ahead of US inflation data as AI doubts linger",
    "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-23/",
    "source": "Reuters",
    "time": "4:19 AM",
-   "age_min": 146,
+   "age_min": 161,
    "topic": "Inflation",
    "tone": "bullish",
    "outlets": [
     "Reuters"
    ],
-   "score": 3.05
-  },
-  {
-   "title": "Moderna is leading the S&P 500 this year. Here\u2019s what next for its personalized cancer vaccine.",
-   "url": "https://www.marketwatch.com/story/moderna-is-this-years-top-stock-heres-what-next-for-its-personalized-cancer-vaccine-08fabd3c?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "time": "6:31 AM",
-   "age_min": 14,
-   "topic": "Market moves",
-   "tone": "bearish",
-   "outlets": [
-    "CNBC",
-    "MarketWatch"
-   ],
-   "score": 2.75
-  },
-  {
-   "title": "Elon Musk\u2019s SpaceX is reportedly buying $250 billion of Nvidia chips. Wall Street isn\u2019t celebrating yet.",
-   "url": "https://www.marketwatch.com/story/elon-musks-spacex-is-reportedly-buying-250-billion-of-nvidia-chips-wall-street-isnt-celebrating-yet-72a75639?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "time": "6:20 AM",
-   "age_min": 25,
-   "topic": "Megacap earnings",
-   "tone": "bullish",
-   "outlets": [
-    "MarketWatch"
-   ],
-   "score": 2.6
+   "score": 2.96
   }
  ],
- "news_pool": 211
+ "news_pool": 210
 }
