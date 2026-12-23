@@ -1,8 +1,8 @@
 {
  "session": "pre",
  "session_label": "Premarket \u00b7 options open 8:30 AM CT",
- "asof": "2026-12-23T05:15-06:00",
- "asof_label": "5:15 AM CT",
+ "asof": "2026-12-23T05:30-06:00",
+ "asof_label": "5:30 AM CT",
  "session_date": "2026-12-22",
  "regime": {
   "head": "Normal \u00b7 options leaning cheap",
@@ -68,7 +68,7 @@
    "sym": "SPY",
    "name": "S&P 500",
    "src": "VIX",
-   "price": 729.84,
+   "price": 729.23,
    "iv": 14.1,
    "iv90": 16.0,
    "hv": 20.8,
@@ -103,21 +103,21 @@
      0.89
     ],
     "w": [
-     14.5,
+     14.48,
      1.99
     ],
     "m": [
-     29.71,
+     29.68,
      4.07
     ]
    },
-   "week": 14.5
+   "week": 14.48
   },
   {
    "sym": "QQQ",
    "name": "Nasdaq-100",
    "src": "VXN",
-   "price": 669.5,
+   "price": 668.98,
    "iv": 20.3,
    "iv90": 22.8,
    "hv": 30.3,
@@ -148,25 +148,25 @@
    "signal": "Neutral",
    "moves": {
     "d": [
-     8.56,
+     8.55,
      1.28
     ],
     "w": [
-     19.14,
+     19.13,
      2.86
     ],
     "m": [
-     39.23,
+     39.2,
      5.86
     ]
    },
-   "week": 19.14
+   "week": 19.13
   },
   {
    "sym": "IWM",
    "name": "Russell 2000",
    "src": "option chain",
-   "price": 266.25,
+   "price": 266.32,
    "iv": 16.3,
    "iv90": 18.7,
    "hv": 19.6,
@@ -257,7 +257,7 @@
    "sym": "GLD",
    "name": "Gold",
    "src": "GVZ",
-   "price": 330.27,
+   "price": 330.35,
    "iv": 25.4,
    "iv90": 25.3,
    "hv": 26.5,
@@ -288,7 +288,7 @@
    "signal": "Sell premium",
    "moves": {
     "d": [
-     5.28,
+     5.29,
      1.6
     ],
     "w": [
@@ -711,6 +711,6 @@
   "vix_now": 17.21,
   "vix_close": 17.27,
   "factor": 0.9965,
-  "spy_pre": 729.84
+  "spy_pre": 729.23
  }
 }
