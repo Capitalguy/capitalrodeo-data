@@ -1,13 +1,13 @@
 {
- "asof": "2026-12-24T02:15-06:00",
- "asof_label": "2:15 AM CT",
+ "asof": "2026-12-24T02:30-06:00",
+ "asof_label": "2:30 AM CT",
  "session_date": "2026-12-24",
  "prior_session": "2026-12-23",
  "instruments": {
   "SPY": {
    "rating": 5.5,
    "raw_rating": 6.1,
-   "mood": 7.0,
+   "mood": 6.9,
    "mood_label": "Leaning bullish",
    "split": false,
    "pulled": true,
@@ -24,9 +24,9 @@
    "agreement": 0,
    "groups": {
     "asia": 6.4,
-    "europe": 8.1,
+    "europe": 7.6,
     "futures": 6.0,
-    "cross": 5.8,
+    "cross": 5.9,
     "yesterday": 8.4
    },
    "yday": {
@@ -57,7 +57,7 @@
   "QQQ": {
    "rating": 5.5,
    "raw_rating": 5.2,
-   "mood": 6.9,
+   "mood": 6.8,
    "mood_label": "Leaning bullish",
    "split": false,
    "pulled": true,
@@ -74,9 +74,9 @@
    "agreement": 0,
    "groups": {
     "asia": 6.4,
-    "europe": 8.1,
+    "europe": 7.6,
     "futures": 5.3,
-    "cross": 5.8,
+    "cross": 5.9,
     "yesterday": 8.5
    },
    "yday": {
@@ -125,10 +125,10 @@
    "key": "europe",
    "name": "Europe",
    "dot": "live",
-   "detail": "DAX +1.4%, Euro Stoxx 50 +1.1%, FTSE +0.2%, CAC +1.1%",
+   "detail": "DAX +1.4%, Euro Stoxx 50 +1.1%, FTSE +0.3%, CAC +0.2%",
    "ratings": {
-    "SPY": 8.1,
-    "QQQ": 8.1
+    "SPY": 7.6,
+    "QQQ": 7.6
    }
   },
   {
@@ -145,10 +145,10 @@
    "key": "cross",
    "name": "Cross-asset",
    "dot": "live",
-   "detail": "VIX -0.3%, Dollar -0.1%, 10-yr note +0.0%, Oil -0.7%, Gold +0.5%, Bitcoin +1.8%",
+   "detail": "VIX -0.3%, Dollar -0.1%, 10-yr note +0.0%, Oil -0.7%, Gold +0.5%, Bitcoin +2.1%",
    "ratings": {
-    "SPY": 5.8,
-    "QQQ": 5.8
+    "SPY": 5.9,
+    "QQQ": 5.9
    }
   },
   {
@@ -166,10 +166,10 @@
    "name": "Headlines (B)",
    "dot": "live",
    "ratings": {
-    "SPY": 8.1,
-    "QQQ": 8.1
+    "SPY": 7.8,
+    "QQQ": 7.8
    },
-   "detail": "45 headlines \u00b7 19 positive, 11 negative \u00b7 themes: Tech and AI, Trade and tariffs, Geopolitics",
+   "detail": "43 headlines \u00b7 17 positive, 11 negative \u00b7 themes: Tech and AI, Trade and tariffs, Geopolitics",
    "in_score": false
   },
   {
@@ -182,11 +182,11 @@
   }
  ],
  "news": {
-  "n": 45,
-  "pos": 19,
+  "n": 43,
+  "pos": 17,
   "neg": 11,
-  "net": 0.098,
-  "rating": 8.1,
+  "net": 0.084,
+  "rating": 7.8,
   "themes": [
    "Tech and AI",
    "Trade and tariffs",
@@ -194,18 +194,18 @@
   ],
   "feeds": 6
  },
- "vix": 15.68,
+ "vix": 15.67,
  "raw": {
   "^GDAXI": 1.37,
   "^STOXX50E": 1.099,
-  "^FTSE": 0.196,
-  "^FCHI": 1.074,
+  "^FTSE": 0.291,
+  "^FCHI": 0.224,
   "^VIX": -0.318,
   "DX-Y.NYB": -0.07,
-  "JPY=X": 0.08,
+  "JPY=X": 0.058,
   "CL=F": -0.664,
   "GC=F": 0.486,
-  "BTC-USD": 1.789,
+  "BTC-USD": 2.135,
   "ZN=F": 0.044,
   "ES=F": 0.151,
   "NQ=F": -0.018,
