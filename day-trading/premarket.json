@@ -1,6 +1,6 @@
 {
- "asof": "2026-12-24T03:00-06:00",
- "asof_label": "3:00 AM CT",
+ "asof": "2026-12-24T03:15-06:00",
+ "asof_label": "3:15 AM CT",
  "session_date": "2026-12-24",
  "prior_session": "2026-12-23",
  "instruments": {
@@ -24,7 +24,7 @@
    "agreement": 0,
    "groups": {
     "asia": 6.4,
-    "europe": 7.6,
+    "europe": 7.8,
     "futures": 6.0,
     "cross": 6.0,
     "yesterday": 8.4
@@ -74,7 +74,7 @@
    "agreement": 0,
    "groups": {
     "asia": 6.4,
-    "europe": 7.6,
+    "europe": 7.8,
     "futures": 5.3,
     "cross": 6.0,
     "yesterday": 8.5
@@ -125,10 +125,10 @@
    "key": "europe",
    "name": "Europe",
    "dot": "live",
-   "detail": "DAX +1.4%, Euro Stoxx 50 +1.1%, FTSE +0.3%, CAC +0.2%",
+   "detail": "DAX +1.4%, Euro Stoxx 50 +1.1%, FTSE +0.4%, CAC +0.3%",
    "ratings": {
-    "SPY": 7.6,
-    "QQQ": 7.6
+    "SPY": 7.8,
+    "QQQ": 7.8
    }
   },
   {
@@ -145,7 +145,7 @@
    "key": "cross",
    "name": "Cross-asset",
    "dot": "live",
-   "detail": "VIX -0.8%, Dollar -0.1%, 10-yr note +0.0%, Oil -0.7%, Gold +0.5%, Bitcoin +2.1%",
+   "detail": "VIX -0.8%, Dollar -0.1%, 10-yr note +0.0%, Oil -0.7%, Gold +0.5%, Bitcoin +2.2%",
    "ratings": {
     "SPY": 6.0,
     "QQQ": 6.0
@@ -166,10 +166,10 @@
    "name": "Headlines (B)",
    "dot": "live",
    "ratings": {
-    "SPY": 7.6,
-    "QQQ": 7.6
+    "SPY": 7.7,
+    "QQQ": 7.7
    },
-   "detail": "43 headlines \u00b7 16 positive, 11 negative \u00b7 themes: Tech and AI, Trade and tariffs, Geopolitics",
+   "detail": "42 headlines \u00b7 16 positive, 10 negative \u00b7 themes: Tech and AI, Trade and tariffs, Geopolitics",
    "in_score": false
   },
   {
@@ -182,11 +182,11 @@
   }
  ],
  "news": {
-  "n": 43,
+  "n": 42,
   "pos": 16,
-  "neg": 11,
-  "net": 0.077,
-  "rating": 7.6,
+  "neg": 10,
+  "net": 0.081,
+  "rating": 7.7,
   "themes": [
    "Tech and AI",
    "Trade and tariffs",
@@ -198,14 +198,14 @@
  "raw": {
   "^GDAXI": 1.37,
   "^STOXX50E": 1.099,
-  "^FTSE": 0.343,
-  "^FCHI": 0.213,
-  "^VIX": -0.763,
+  "^FTSE": 0.401,
+  "^FCHI": 0.316,
+  "^VIX": -0.826,
   "DX-Y.NYB": -0.07,
-  "JPY=X": 0.081,
+  "JPY=X": 0.072,
   "CL=F": -0.664,
   "GC=F": 0.486,
-  "BTC-USD": 2.084,
+  "BTC-USD": 2.21,
   "ZN=F": 0.044,
   "ES=F": 0.151,
   "NQ=F": -0.018,
