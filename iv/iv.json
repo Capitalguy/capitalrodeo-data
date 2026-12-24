@@ -1,15 +1,15 @@
 {
  "session": "pre",
  "session_label": "Premarket \u00b7 options open 8:30 AM CT",
- "asof": "2026-12-24T08:15-06:00",
- "asof_label": "8:15 AM CT",
+ "asof": "2026-12-24T08:30-06:00",
+ "asof_label": "8:30 AM CT",
  "session_date": "2026-12-23",
  "regime": {
-  "head": "Normal \u00b7 options leaning cheap",
-  "text": "VIX at 15.4 is normal and the curve is in contango. The last month moved more than options now price (gauge 1), but the forecast expects 12.1 for next month, so options charge about 3 points more than expected movement (gauge 2). No strong edge either way. Before the open ETF IVs are estimates; confirm after 8:45 AM CT."
+  "head": "Normal \u00b7 options fairly priced",
+  "text": "VIX at 15.4 is normal and the curve is in contango. The last month moved more than options now price (gauge 1), but the forecast expects 11.5 for next month, so options charge about 4 points more than expected movement (gauge 2). No strong edge either way. Before the open ETF IVs are estimates; confirm after 8:45 AM CT."
  },
  "market": {
-  "vix": 15.45,
+  "vix": 15.43,
   "vix_prev": 15.77,
   "vix_rank": 6,
   "vix_pctl": 16,
@@ -28,12 +28,12 @@
    2.6,
    5.6
   ],
-  "hv20": 20.9,
-  "vix": 15.45,
-  "forecast": 12.1,
-  "g2": 3.4,
-  "g2_pctl": 24,
-  "g2_score": 3.1,
+  "hv20": 20.8,
+  "vix": 15.43,
+  "forecast": 11.5,
+  "g2": 3.9,
+  "g2_pctl": 40,
+  "g2_score": 4.6,
   "g2_band": "Fair",
   "basis": "VIX"
  },
@@ -68,7 +68,7 @@
    "sym": "SPY",
    "name": "S&P 500",
    "src": "VIX",
-   "price": 734.47,
+   "price": 736.57,
    "iv": 12.4,
    "iv90": 15.3,
    "hv": 20.8,
@@ -86,12 +86,12 @@
      2.6,
      5.6
     ],
-    "hv20": 20.9,
-    "vix": 15.45,
-    "forecast": 12.1,
-    "g2": 3.4,
-    "g2_pctl": 24,
-    "g2_score": 3.1,
+    "hv20": 20.8,
+    "vix": 15.43,
+    "forecast": 11.5,
+    "g2": 3.9,
+    "g2_pctl": 40,
+    "g2_score": 4.6,
     "g2_band": "Fair",
     "basis": "VIX"
    },
@@ -99,25 +99,25 @@
    "signal": "Neutral",
    "moves": {
     "d": [
-     5.74,
+     5.75,
      0.78
     ],
     "w": [
-     12.83,
+     12.87,
      1.75
     ],
     "m": [
-     26.29,
+     26.37,
      3.58
     ]
    },
-   "week": 12.83
+   "week": 12.87
   },
   {
    "sym": "QQQ",
    "name": "Nasdaq-100",
    "src": "VXN",
-   "price": 676.08,
+   "price": 679.21,
    "iv": 17.6,
    "iv90": 21.5,
    "hv": 29.8,
@@ -136,7 +136,7 @@
      5.8
     ],
     "hv20": 29.4,
-    "vix": 20.82,
+    "vix": 20.79,
     "forecast": 17.6,
     "g2": 3.2,
     "g2_pctl": 18,
@@ -148,25 +148,25 @@
    "signal": "Buy premium",
    "moves": {
     "d": [
-     7.5,
+     7.53,
      1.11
     ],
     "w": [
-     16.76,
+     16.84,
      2.48
     ],
     "m": [
-     34.35,
+     34.51,
      5.08
     ]
    },
-   "week": 16.76
+   "week": 16.84
   },
   {
    "sym": "IWM",
    "name": "Russell 2000",
    "src": "option chain",
-   "price": 267.04,
+   "price": 267.11,
    "iv": 14.7,
    "iv90": 18.0,
    "hv": 19.5,
@@ -208,7 +208,7 @@
    "sym": "TLT",
    "name": "20y+ Treasuries",
    "src": "VXTLT",
-   "price": 79.88,
+   "price": 79.86,
    "iv": 10.4,
    "iv90": 11.6,
    "hv": 12.3,
@@ -257,7 +257,7 @@
    "sym": "GLD",
    "name": "Gold",
    "src": "GVZ",
-   "price": 330.65,
+   "price": 332.84,
    "iv": 24.3,
    "iv90": 24.6,
    "hv": 26.5,
@@ -288,25 +288,25 @@
    "signal": "Sell premium",
    "moves": {
     "d": [
-     5.06,
+     5.09,
      1.53
     ],
     "w": [
-     11.32,
+     11.39,
      3.42
     ],
     "m": [
-     23.19,
+     23.35,
      7.01
     ]
    },
-   "week": 11.32
+   "week": 11.39
   },
   {
    "sym": "XLF",
    "name": "Financials",
    "src": "option chain",
-   "price": 55.57,
+   "price": 55.74,
    "iv": 15.5,
    "iv90": 16.7,
    "hv": 17.7,
@@ -334,7 +334,7 @@
      0.98
     ],
     "w": [
-     1.21,
+     1.22,
      2.18
     ],
     "m": [
@@ -342,7 +342,7 @@
      4.47
     ]
    },
-   "week": 1.21
+   "week": 1.22
   }
  ],
  "ivhv": [
@@ -700,9 +700,9 @@
   }
  ],
  "pre": {
-  "vix_now": 15.45,
+  "vix_now": 15.43,
   "vix_close": 15.77,
-  "factor": 0.9797,
-  "spy_pre": 734.47
+  "factor": 0.9784,
+  "spy_pre": 736.57
  }
 }
