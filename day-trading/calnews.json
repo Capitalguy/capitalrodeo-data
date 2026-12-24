@@ -1,16 +1,8 @@
 {
- "asof": "2026-12-23T15:30-06:00",
- "asof_label": "3:30 PM CT",
+ "asof": "2026-12-24T02:03-06:00",
+ "asof_label": "2:03 AM CT",
  "calendar": {
   "days": [
-   {
-    "date": "2026-12-21",
-    "label": "Mon Dec 21",
-    "today": false,
-    "past": true,
-    "ok": true,
-    "events": []
-   },
    {
     "date": "2026-12-22",
     "label": "Tue Dec 22",
@@ -71,8 +63,8 @@
    {
     "date": "2026-12-23",
     "label": "Wed Dec 23",
-    "today": true,
-    "past": false,
+    "today": false,
+    "past": true,
     "ok": true,
     "events": [
      {
@@ -368,7 +360,7 @@
    {
     "date": "2026-12-24",
     "label": "Thu Dec 24",
-    "today": false,
+    "today": true,
     "past": false,
     "ok": true,
     "events": [
@@ -528,6 +520,51 @@
       "released": false
      }
     ]
+   },
+   {
+    "date": "2026-12-31",
+    "label": "Thu Dec 31",
+    "today": false,
+    "past": false,
+    "ok": true,
+    "events": [
+     {
+      "time": "7:30 AM",
+      "ts": "2026-12-31T07:30:00-06:00",
+      "event": "Continuing Jobless Claims",
+      "impact": "High",
+      "actual": "",
+      "consensus": "",
+      "previous": "",
+      "tone": null,
+      "surprise": null,
+      "released": false
+     },
+     {
+      "time": "7:30 AM",
+      "ts": "2026-12-31T07:30:00-06:00",
+      "event": "Initial Jobless Claims",
+      "impact": "High",
+      "actual": "",
+      "consensus": "",
+      "previous": "",
+      "tone": null,
+      "surprise": null,
+      "released": false
+     },
+     {
+      "time": "9:30 AM",
+      "ts": "2026-12-31T09:30:00-06:00",
+      "event": "EIA Natural Gas Stocks Change",
+      "impact": "Medium",
+      "actual": "",
+      "consensus": "",
+      "previous": "",
+      "tone": null,
+      "surprise": null,
+      "released": false
+     }
+    ]
    }
   ],
   "next_high": {
@@ -545,141 +582,150 @@
  },
  "news": [
   {
-   "title": "U.S., China extend trade truce by six months as Trump weighs AI chip export bill",
-   "url": "https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html",
-   "source": "CNBC",
-   "time": "3:27 PM",
-   "age_min": 2,
+   "title": "Trump extends China trade truce by 6 months as he weighs chip export curbs",
+   "url": "https://foxbusiness.com/politics/trump-extends-china-trade-truce-chip-export-curbs",
+   "source": "Fox Business",
+   "time": "11:12 PM",
+   "age_min": 171,
    "topic": "Trade and tariffs",
    "tone": "neutral",
    "outlets": [
+    "Bbc",
+    "Bloomberg",
     "CNBC",
+    "Fox Business",
     "MarketWatch",
+    "NYT",
+    "Reuters",
     "WSJ",
+    "Yahoo Finance",
+    "ZeroHedge"
+   ],
+   "score": 5.4
+  },
+  {
+   "title": "Asian Currencies Consolidate, But Fed-Rate Hike Prospects May Weigh",
+   "url": "https://www.wsj.com/finance/currencies/asian-currencies-consolidate-but-fed-rate-hike-prospects-may-weigh-88f7c4f2?mod=rss_markets_main",
+   "source": "WSJ",
+   "time": "7:07 PM",
+   "age_min": 416,
+   "topic": "Fed and rates",
+   "tone": "bullish",
+   "outlets": [
+    "Reuters",
+    "WSJ"
+   ],
+   "score": 2.45
+  },
+  {
+   "title": "Asian Stocks Gain on Trade Truce, Oil Declines: Markets Wrap",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-23/stock-market-today-dow-s-p-live-updates",
+   "source": "Bloomberg",
+   "time": "12:02 AM",
+   "age_min": 121,
+   "topic": "Oil and energy",
+   "tone": "bullish",
+   "outlets": [
+    "Bloomberg",
     "Yahoo Finance"
    ],
-   "score": 5.11
+   "score": 2.2
+  },
+  {
+   "title": "AI is getting smarter than people, Sam Altman warns \u2014\u00a0as he pitches new federal guardrails",
+   "url": "https://www.marketwatch.com/story/ai-is-getting-smarter-than-people-sam-altman-warns-as-he-pitches-new-federal-guardrails-7d327936?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "time": "8:52 PM",
+   "age_min": 311,
+   "topic": "Fed and rates",
+   "tone": "bullish",
+   "outlets": [
+    "MarketWatch"
+   ],
+   "score": 2.06
+  },
+  {
+   "title": "Poland's President Vetoes Bill Letting Minister Silence Outlets By Freezing Their Payroll",
+   "url": "https://www.zerohedge.com/geopolitical/polands-president-vetoes-bill-letting-minister-silence-outlets-freezing-their-payroll",
+   "source": "ZeroHedge",
+   "time": "12:00 AM",
+   "age_min": 123,
+   "topic": "Jobs",
+   "tone": "neutral",
+   "outlets": [
+    "ZeroHedge"
+   ],
+   "score": 1.79
   },
   {
    "title": "Bitcoin's four-year cycle faces a major test in 2027 as rate hikes, quantum concerns challenge institutional demand",
    "url": "https://www.cnbc.com/2026/12/23/bitcoin-four-year-cycle-2027-outlook.html",
    "source": "CNBC",
    "time": "3:02 PM",
-   "age_min": 28,
-   "topic": "Fed and rates",
-   "tone": "neutral",
-   "outlets": [
-    "CNBC",
-    "Reuters"
-   ],
-   "score": 4.64
-  },
-  {
-   "title": "10-year Treasury yield rises to 5.02% as inflation remains elevated",
-   "url": "https://www.cnbc.com/2026/12/23/treasury-yields-bonds-fed.html",
-   "source": "CNBC",
-   "time": "3:10 PM",
-   "age_min": 19,
-   "topic": "Inflation",
-   "tone": "bullish",
-   "outlets": [
-    "CNBC"
-   ],
-   "score": 3.82
-  },
-  {
-   "title": "U.S. Stocks Rise as AI Optimism Returns",
-   "url": "https://www.wsj.com/finance/stocks/u-s-stocks-rise-as-ai-optimism-returns-ab1765dd?mod=rss_markets_main",
-   "source": "WSJ",
-   "time": "3:20 PM",
-   "age_min": 10,
-   "topic": "Growth",
-   "tone": "bullish",
-   "outlets": [
-    "WSJ"
-   ],
-   "score": 3.71
-  },
-  {
-   "title": "Dow closes above 50,000 as year-end rally gains steam, U.S.-China trade truce extended",
-   "url": "https://www.cnbc.com/2026/12/22/stock-market-today-live-updates.html",
-   "source": "CNBC",
-   "time": "3:04 PM",
-   "age_min": 26,
-   "topic": "Trade and tariffs",
-   "tone": "bullish",
-   "outlets": [
-    "CNBC",
-    "MarketWatch"
-   ],
-   "score": 3.54
-  },
-  {
-   "title": "Gold Futures Edge Up After PCE-Induced Dip",
-   "url": "https://www.wsj.com/finance/commodities-futures/gold-ticks-higher-as-key-u-s-data-loom-bcade0ae?mod=rss_markets_main",
-   "source": "WSJ",
-   "time": "1:06 PM",
-   "age_min": 144,
-   "topic": "Inflation",
-   "tone": "neutral",
-   "outlets": [
-    "WSJ"
-   ],
-   "score": 2.89
-  },
-  {
-   "title": "Markets Shake Off Higher-Than-Expected Inflation Gauge. Stocks Climb.",
-   "url": "https://www.ibtimes.com/us-stocks-rise-despite-inflation-chipmakers-recover-3811277?.tsrc=rss",
-   "source": "Ibtimes",
-   "time": "3:03 PM",
-   "age_min": 27,
-   "topic": "Inflation",
-   "tone": "neutral",
-   "outlets": [
-    "Ibtimes"
-   ],
-   "score": 2.67
-  },
-  {
-   "title": "Altimeter\u2019s Gerstner got back into buying Nvidia and CoreWeave after stocks got \u2018too cheap to ignore\u2019",
-   "url": "https://www.cnbc.com/2026/12/23/nvidia-and-coreweave-too-cheap-to-ignore-says-altimeters-gerstner.html",
-   "source": "CNBC",
-   "time": "3:17 PM",
-   "age_min": 12,
-   "topic": "Megacap earnings",
-   "tone": "neutral",
-   "outlets": [
-    "CNBC"
-   ],
-   "score": 2.34
-  },
-  {
-   "title": "Core inflation accelerated to a three-year high, Fed\u2019s preferred measure shows",
-   "url": "https://www.cnbc.com/2026/12/23/pce-inflation-november.html",
-   "source": "CNBC",
-   "time": "9:16 AM",
-   "age_min": 374,
+   "age_min": 661,
    "topic": "Fed and rates",
    "tone": "neutral",
    "outlets": [
     "Bloomberg",
-    "CNBC"
+    "CNBC",
+    "Reuters"
    ],
-   "score": 2.23
+   "score": 1.56
   },
   {
-   "title": "Ending Middle East conflict is key to inflation relief, ex-Treasury official says",
-   "url": "https://www.foxbusiness.com/video/6410101067112",
-   "source": "Fox Business",
-   "time": "1:11 PM",
-   "age_min": 139,
-   "topic": "Inflation",
+   "title": "The controversial Rosebank oil field in Britain highlights a global energy tension",
+   "url": "https://www.cnbc.com/2026/12/24/rosebank-oil-field-uk-approval-north-sea.html",
+   "source": "CNBC",
+   "time": "12:07 AM",
+   "age_min": 115,
+   "topic": "Oil and energy",
+   "tone": "bearish",
+   "outlets": [
+    "CNBC"
+   ],
+   "score": 1.5
+  },
+  {
+   "title": "Gold Falls; Prices May Remain Weighed by Elevated Yields",
+   "url": "https://www.wsj.com/finance/commodities-futures/gold-falls-prices-may-remain-weighed-by-elevated-yields-caa2030b?mod=rss_markets_main",
+   "source": "WSJ",
+   "time": "8:29 PM",
+   "age_min": 334,
+   "topic": "Bonds and yields",
+   "tone": "bearish",
+   "outlets": [
+    "WSJ"
+   ],
+   "score": 1.38
+  },
+  {
+   "title": "Imperial Brands Signals Support for Altria, Japan Tobacco\u2019s $38.5 Billion Bid Proposal",
+   "url": "https://www.wsj.com/business/imperial-brands-signals-support-for-altria-japan-tobaccos-38-5-billion-bid-proposal-2cf83c7e?mod=rss_markets_main",
+   "source": "WSJ",
+   "time": "1:32 AM",
+   "age_min": 31,
+   "topic": "Markets",
    "tone": "bullish",
    "outlets": [
-    "Fox Business"
+    "Bloomberg",
+    "Reuters",
+    "WSJ"
    ],
-   "score": 2.12
+   "score": 1.37
+  },
+  {
+   "title": "Oil Mixed as U.S. Signals No Immediate Action on Iran",
+   "url": "https://www.wsj.com/finance/commodities-futures/oil-mixed-as-u-s-signals-no-immediate-action-on-iran-a5928132?mod=rss_markets_main",
+   "source": "WSJ",
+   "time": "7:58 PM",
+   "age_min": 365,
+   "topic": "Geopolitics",
+   "tone": "bearish",
+   "outlets": [
+    "WSJ"
+   ],
+   "score": 1.3
   }
  ],
- "news_pool": 203
+ "news_pool": 202
 }
