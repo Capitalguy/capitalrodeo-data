@@ -1,15 +1,15 @@
 {
  "session": "pre",
  "session_label": "Premarket \u00b7 options open 8:30 AM CT",
- "asof": "2026-12-24T06:30-06:00",
- "asof_label": "6:30 AM CT",
+ "asof": "2026-12-24T06:45-06:00",
+ "asof_label": "6:45 AM CT",
  "session_date": "2026-12-23",
  "regime": {
   "head": "Normal \u00b7 options leaning cheap",
-  "text": "VIX at 15.6 is normal and the curve is in contango. The last month moved more than options now price (gauge 1), but the forecast expects 12.2 for next month, so options charge about 3 points more than expected movement (gauge 2). No strong edge either way. Before the open ETF IVs are estimates; confirm after 8:45 AM CT."
+  "text": "VIX at 15.6 is normal and the curve is in contango. The last month moved more than options now price (gauge 1), but the forecast expects 12.1 for next month, so options charge about 3 points more than expected movement (gauge 2). No strong edge either way. Before the open ETF IVs are estimates; confirm after 8:45 AM CT."
  },
  "market": {
-  "vix": 15.59,
+  "vix": 15.56,
   "vix_prev": 15.77,
   "vix_rank": 6,
   "vix_pctl": 18,
@@ -29,8 +29,8 @@
    5.6
   ],
   "hv20": 20.9,
-  "vix": 15.59,
-  "forecast": 12.2,
+  "vix": 15.56,
+  "forecast": 12.1,
   "g2": 3.4,
   "g2_pctl": 24,
   "g2_score": 3.2,
@@ -69,7 +69,7 @@
    "name": "S&P 500",
    "src": "VIX",
    "price": 734.47,
-   "iv": 12.6,
+   "iv": 12.5,
    "iv90": 15.3,
    "hv": 20.8,
    "tag": "est.",
@@ -78,7 +78,7 @@
    "rank": 6,
    "pctl": 18,
    "rank_src": "VIX 1y",
-   "spread": -8.2,
+   "spread": -8.3,
    "g": {
     "g1": -5.3,
     "g1_band": "Low",
@@ -87,8 +87,8 @@
      5.6
     ],
     "hv20": 20.9,
-    "vix": 15.59,
-    "forecast": 12.2,
+    "vix": 15.56,
+    "forecast": 12.1,
     "g2": 3.4,
     "g2_pctl": 24,
     "g2_score": 3.2,
@@ -99,19 +99,19 @@
    "signal": "Neutral",
    "moves": {
     "d": [
-     5.83,
+     5.78,
      0.79
     ],
     "w": [
-     13.04,
-     1.77
+     12.93,
+     1.76
     ],
     "m": [
-     26.71,
-     3.64
+     26.5,
+     3.61
     ]
    },
-   "week": 13.04
+   "week": 12.93
   },
   {
    "sym": "QQQ",
@@ -124,23 +124,23 @@
    "tag": "est.",
    "curve": "Contango",
    "idx": 21.25,
-   "rank": 14,
-   "pctl": 15,
+   "rank": 13,
+   "pctl": 14,
    "rank_src": "VXN 1y",
    "spread": -12.0,
    "g": {
-    "g1": -8.4,
+    "g1": -8.5,
     "g1_band": "Low",
     "g1_cuts": [
      1.4,
      5.8
     ],
     "hv20": 29.4,
-    "vix": 21.01,
+    "vix": 20.97,
     "forecast": 17.8,
     "g2": 3.2,
     "g2_pctl": 19,
-    "g2_score": 2.8,
+    "g2_score": 2.7,
     "g2_band": "Cheap",
     "basis": "VXN"
    },
@@ -700,9 +700,9 @@
   }
  ],
  "pre": {
-  "vix_now": 15.59,
+  "vix_now": 15.56,
   "vix_close": 15.77,
-  "factor": 0.9886,
+  "factor": 0.9867,
   "spy_pre": 734.47
  }
 }
