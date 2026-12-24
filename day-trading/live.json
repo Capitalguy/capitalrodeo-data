@@ -1,12 +1,12 @@
 {
- "asof": "2026-12-24T12:20-06:00",
- "asof_label": "12:20 PM CT",
+ "asof": "2026-12-24T12:25-06:00",
+ "asof_label": "12:25 PM CT",
  "session_date": "2026-12-24",
  "minutes": 215,
  "instruments": {
   "SPY": {
-   "rating": 8.4,
-   "change": -0.2,
+   "rating": 8.3,
+   "change": -0.1,
    "day_type": "Trend day up",
    "call": 5.5,
    "follow": null,
@@ -24,16 +24,16 @@
     "or": 0.85,
     "breadth": 1.0,
     "lead": 0.368,
-    "risk": -0.286,
-    "fear": 0.446,
+    "risk": -0.296,
+    "fear": 0.415,
     "volume": -0.652,
-    "rates": -0.002,
+    "rates": 0.018,
     "morning": 0.72
    }
   },
   "QQQ": {
-   "rating": 6.2,
-   "change": 0.0,
+   "rating": 6.1,
+   "change": -0.1,
    "day_type": "Choppy",
    "call": 5.5,
    "follow": null,
@@ -51,10 +51,10 @@
     "or": -0.015,
     "breadth": 1.0,
     "lead": -0.179,
-    "risk": -0.286,
-    "fear": 0.446,
+    "risk": -0.296,
+    "fear": 0.415,
     "volume": 0.207,
-    "rates": -0.002,
+    "rates": 0.018,
     "morning": 0.373
    }
   }
@@ -108,17 +108,17 @@
     "SPY": 4.2,
     "QQQ": 4.2
    },
-   "detail": "Tech, financials, discretionary +0.30% vs utilities, staples, health care +0.64% since open"
+   "detail": "Tech, financials, discretionary +0.26% vs utilities, staples, health care +0.61% since open"
   },
   {
    "key": "fear",
    "name": "Fear",
    "dot": "live",
    "ratings": {
-    "SPY": 7.5,
-    "QQQ": 7.5
+    "SPY": 7.4,
+    "QQQ": 7.4
    },
-   "detail": "VIX 14.84, -5.4% since open"
+   "detail": "VIX 14.90, -5.0% since open"
   },
   {
    "key": "volume",
@@ -135,10 +135,10 @@
    "name": "Rates and dollar",
    "dot": "live",
    "ratings": {
-    "SPY": 5.5,
-    "QQQ": 5.5
+    "SPY": 5.6,
+    "QQQ": 5.6
    },
-   "detail": "10-yr +0.6 bp, dollar -0.03% since open"
+   "detail": "10-yr +0.2 bp, dollar -0.03% since open"
   },
   {
    "key": "morning",
@@ -151,5 +151,5 @@
    "detail": "SPY: Premarket call 5.5 \u00b7 no clear morning lean \u00b7 +0.43% since open \u00b7 QQQ +0.22%"
   }
  ],
- "next_update": "12:25 PM CT"
+ "next_update": "12:30 PM CT"
 }
