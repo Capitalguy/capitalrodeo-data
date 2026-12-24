@@ -1,13 +1,13 @@
 {
- "asof": "2026-12-24T08:15-06:00",
- "asof_label": "8:15 AM CT",
+ "asof": "2026-12-24T08:30-06:00",
+ "asof_label": "8:30 AM CT",
  "session_date": "2026-12-24",
  "prior_session": "2026-12-23",
  "instruments": {
   "SPY": {
    "rating": 5.5,
    "raw_rating": 6.1,
-   "mood": 7.1,
+   "mood": 7.0,
    "mood_label": "Leaning bullish",
    "split": false,
    "pulled": true,
@@ -19,14 +19,14 @@
    "exp_open": 735.49,
    "range_pct": 1.12,
    "range_lo": 731.38,
-   "range_hi": 739.61,
+   "range_hi": 739.6,
    "gap_fill": 0.761,
    "agreement": 0,
    "groups": {
     "asia": 6.4,
     "europe": 7.7,
     "futures": 6.0,
-    "cross": 6.4,
+    "cross": 6.2,
     "yesterday": 8.4
    },
    "yday": {
@@ -57,7 +57,7 @@
   "QQQ": {
    "rating": 5.5,
    "raw_rating": 5.3,
-   "mood": 7.0,
+   "mood": 6.9,
    "mood_label": "Leaning bullish",
    "split": false,
    "pulled": true,
@@ -67,16 +67,16 @@
    "prev_close": 677.26,
    "exp_gap_pct": -0.02,
    "exp_open": 677.15,
-   "range_pct": 1.68,
+   "range_pct": 1.67,
    "range_lo": 671.48,
-   "range_hi": 682.83,
+   "range_hi": 682.82,
    "gap_fill": 0.942,
    "agreement": 0,
    "groups": {
     "asia": 6.4,
     "europe": 7.7,
     "futures": 5.3,
-    "cross": 6.4,
+    "cross": 6.2,
     "yesterday": 8.5
    },
    "yday": {
@@ -145,10 +145,10 @@
    "key": "cross",
    "name": "Cross-asset",
    "dot": "live",
-   "detail": "VIX -1.7%, Dollar -0.1%, 10-yr note +0.0%, Oil -0.7%, Gold +0.5%, Bitcoin +3.2%",
+   "detail": "VIX -1.9%, Dollar -0.1%, 10-yr note +0.0%, Oil -0.7%, Gold +0.5%, Bitcoin +2.7%",
    "ratings": {
-    "SPY": 6.4,
-    "QQQ": 6.4
+    "SPY": 6.2,
+    "QQQ": 6.2
    }
   },
   {
@@ -166,10 +166,10 @@
    "name": "Headlines (B)",
    "dot": "live",
    "ratings": {
-    "SPY": 7.0,
-    "QQQ": 7.0
+    "SPY": 7.3,
+    "QQQ": 7.3
    },
-   "detail": "39 headlines \u00b7 9 positive, 7 negative \u00b7 themes: Tech and AI, Trade and tariffs, Fed and rates",
+   "detail": "38 headlines \u00b7 9 positive, 6 negative \u00b7 themes: Tech and AI, Trade and tariffs, Geopolitics",
    "in_score": false
   },
   {
@@ -182,30 +182,30 @@
   }
  ],
  "news": {
-  "n": 39,
+  "n": 38,
   "pos": 9,
-  "neg": 7,
-  "net": 0.052,
-  "rating": 7.0,
+  "neg": 6,
+  "net": 0.064,
+  "rating": 7.3,
   "themes": [
    "Tech and AI",
    "Trade and tariffs",
-   "Fed and rates"
+   "Geopolitics"
   ],
   "feeds": 6
  },
- "vix": 15.46,
+ "vix": 15.43,
  "raw": {
   "^GDAXI": 1.37,
   "^STOXX50E": 1.099,
   "^FTSE": 0.368,
   "^FCHI": 0.335,
-  "^VIX": -1.716,
+  "^VIX": -1.907,
   "DX-Y.NYB": -0.07,
-  "JPY=X": 0.048,
+  "JPY=X": 0.022,
   "CL=F": -0.664,
   "GC=F": 0.486,
-  "BTC-USD": 3.207,
+  "BTC-USD": 2.721,
   "ZN=F": 0.044,
   "ES=F": 0.151,
   "NQ=F": -0.017,
@@ -215,5 +215,6 @@
   "000001.SS": 0.142,
   "^KS11": 0.44
  },
- "frozen": false
+ "frozen": true,
+ "frozen_label": "Call frozen at the open"
 }
