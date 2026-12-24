@@ -1,11 +1,11 @@
 {
- "asof": "2026-12-24T12:05-06:00",
- "asof_label": "12:05 PM CT",
+ "asof": "2026-12-24T12:10-06:00",
+ "asof_label": "12:10 PM CT",
  "session_date": "2026-12-24",
  "minutes": 215,
  "instruments": {
   "SPY": {
-   "rating": 8.5,
+   "rating": 8.4,
    "change": -0.1,
    "day_type": "Trend day up",
    "call": 5.5,
@@ -24,16 +24,16 @@
     "or": 0.844,
     "breadth": 1.0,
     "lead": 0.284,
-    "risk": -0.209,
-    "fear": 0.388,
+    "risk": -0.296,
+    "fear": 0.42,
     "volume": -0.332,
-    "rates": -0.017,
+    "rates": 0.006,
     "morning": 0.715
    }
   },
   "QQQ": {
    "rating": 6.2,
-   "change": -0.1,
+   "change": 0.0,
    "day_type": "Choppy",
    "call": 5.5,
    "follow": null,
@@ -51,10 +51,10 @@
     "or": -0.015,
     "breadth": 1.0,
     "lead": -0.172,
-    "risk": -0.209,
-    "fear": 0.388,
+    "risk": -0.296,
+    "fear": 0.42,
     "volume": 0.207,
-    "rates": -0.017,
+    "rates": 0.006,
     "morning": 0.373
    }
   }
@@ -105,20 +105,20 @@
    "name": "Risk appetite",
    "dot": "live",
    "ratings": {
-    "SPY": 4.6,
-    "QQQ": 4.6
+    "SPY": 4.2,
+    "QQQ": 4.2
    },
-   "detail": "Tech, financials, discretionary +0.30% vs utilities, staples, health care +0.55% since open"
+   "detail": "Tech, financials, discretionary +0.30% vs utilities, staples, health care +0.65% since open"
   },
   {
    "key": "fear",
    "name": "Fear",
    "dot": "live",
    "ratings": {
-    "SPY": 7.2,
-    "QQQ": 7.2
+    "SPY": 7.4,
+    "QQQ": 7.4
    },
-   "detail": "VIX 14.95, -4.7% since open"
+   "detail": "VIX 14.89, -5.0% since open"
   },
   {
    "key": "volume",
@@ -135,10 +135,10 @@
    "name": "Rates and dollar",
    "dot": "live",
    "ratings": {
-    "SPY": 5.4,
-    "QQQ": 5.4
+    "SPY": 5.5,
+    "QQQ": 5.5
    },
-   "detail": "10-yr +0.6 bp, dollar -0.02% since open"
+   "detail": "10-yr +0.2 bp, dollar -0.02% since open"
   },
   {
    "key": "morning",
@@ -151,5 +151,5 @@
    "detail": "SPY: Premarket call 5.5 \u00b7 no clear morning lean \u00b7 +0.43% since open \u00b7 QQQ +0.22%"
   }
  ],
- "next_update": "12:10 PM CT"
+ "next_update": "12:15 PM CT"
 }
