@@ -1,37 +1,37 @@
 {
- "asof": "2026-12-24T08:30-06:00",
- "asof_label": "8:30 AM CT",
- "session_date": "2026-12-24",
- "prior_session": "2026-12-23",
+ "asof": "2026-12-28T02:44-06:00",
+ "asof_label": "2:44 AM CT",
+ "session_date": "2026-12-28",
+ "prior_session": "2026-12-24",
  "instruments": {
   "SPY": {
-   "rating": 5.5,
-   "raw_rating": 6.1,
-   "mood": 7.0,
-   "mood_label": "Leaning bullish",
+   "rating": 4.0,
+   "raw_rating": 2.8,
+   "mood": 5.5,
+   "mood_label": "Neutral",
    "split": false,
    "pulled": true,
-   "driver": "No clear lean: futures are flat",
-   "label": "Neutral",
-   "z": 0.0,
-   "prev_close": 734.44,
-   "exp_gap_pct": 0.14,
-   "exp_open": 735.49,
-   "range_pct": 1.12,
-   "range_lo": 731.38,
-   "range_hi": 739.6,
-   "gap_fill": 0.761,
-   "agreement": 0,
+   "driver": "Futures-driven: Europe, Cross-asset and Yesterday disagree",
+   "label": "Leaning bearish",
+   "z": -0.41,
+   "prev_close": 740.23,
+   "exp_gap_pct": -0.52,
+   "exp_open": 736.41,
+   "range_pct": 1.15,
+   "range_lo": 732.18,
+   "range_hi": 740.64,
+   "gap_fill": 0.453,
+   "agreement": 2,
    "groups": {
-    "asia": 6.4,
-    "europe": 7.7,
-    "futures": 6.0,
-    "cross": 6.2,
+    "asia": 3.4,
+    "europe": 6.4,
+    "futures": 3.3,
+    "cross": 6.0,
     "yesterday": 8.4
    },
    "yday": {
     "cc_pct": 0.79,
-    "pos": 0.95
+    "pos": 0.94
    },
    "hit": {
     "all": 0.686,
@@ -52,36 +52,36 @@
      ]
     }
    },
-   "confidence": "Neutral"
+   "confidence": "Low"
   },
   "QQQ": {
-   "rating": 5.5,
-   "raw_rating": 5.3,
-   "mood": 6.9,
-   "mood_label": "Leaning bullish",
+   "rating": 3.5,
+   "raw_rating": 2.2,
+   "mood": 4.7,
+   "mood_label": "Neutral",
    "split": false,
    "pulled": true,
-   "driver": "No clear lean: futures are flat",
-   "label": "Neutral",
-   "z": 0.0,
-   "prev_close": 677.26,
-   "exp_gap_pct": -0.02,
-   "exp_open": 677.15,
-   "range_pct": 1.67,
-   "range_lo": 671.48,
-   "range_hi": 682.82,
-   "gap_fill": 0.942,
-   "agreement": 0,
+   "driver": "Futures-driven: Europe, Cross-asset and Yesterday disagree",
+   "label": "Leaning bearish",
+   "z": -0.57,
+   "prev_close": 680.84,
+   "exp_gap_pct": -1.05,
+   "exp_open": 673.72,
+   "range_pct": 1.62,
+   "range_lo": 668.26,
+   "range_hi": 679.19,
+   "gap_fill": 0.409,
+   "agreement": 2,
    "groups": {
-    "asia": 6.4,
-    "europe": 7.7,
-    "futures": 5.3,
-    "cross": 6.2,
-    "yesterday": 8.5
+    "asia": 3.4,
+    "europe": 6.4,
+    "futures": 2.6,
+    "cross": 6.0,
+    "yesterday": 5.5
    },
    "yday": {
-    "cc_pct": 1.21,
-    "pos": 0.96
+    "cc_pct": 0.53,
+    "pos": 0.46
    },
    "hit": {
     "all": 0.727,
@@ -102,11 +102,11 @@
      ]
     }
    },
-   "confidence": "Neutral"
+   "confidence": "Low"
   }
  },
  "confidence": "Low",
- "confidence_why": "no group agrees",
+ "confidence_why": "2 or fewer groups agree",
  "event_risk": "NONE",
  "next_event": null,
  "events": [],
@@ -115,50 +115,50 @@
    "key": "asia",
    "name": "Asia (closed)",
    "dot": "closed",
-   "detail": "Nikkei +0.7%, Hang Seng +0.5%, Shanghai +0.1%, KOSPI +0.4%",
+   "detail": "Nikkei -0.5%, Hang Seng -1.4%, Shanghai -0.1%, KOSPI -2.0%",
    "ratings": {
-    "SPY": 6.4,
-    "QQQ": 6.4
+    "SPY": 3.4,
+    "QQQ": 3.4
    }
   },
   {
    "key": "europe",
    "name": "Europe",
    "dot": "live",
-   "detail": "DAX +1.4%, Euro Stoxx 50 +1.1%, FTSE +0.4%, CAC +0.3%",
+   "detail": "DAX +0.4%, Euro Stoxx 50 +0.3%, FTSE +0.4%, CAC +0.2%",
    "ratings": {
-    "SPY": 7.7,
-    "QQQ": 7.7
+    "SPY": 6.4,
+    "QQQ": 6.4
    }
   },
   {
    "key": "futures",
    "name": "US futures",
    "dot": "live",
-   "detail": "ES +0.15%, NQ -0.02%, RTY +0.15% vs the Dec 23 close",
+   "detail": "ES -0.54%, NQ -1.09%, RTY -0.42% vs the Dec 24 close",
    "ratings": {
-    "SPY": 6.0,
-    "QQQ": 5.3
+    "SPY": 3.3,
+    "QQQ": 2.6
    }
   },
   {
    "key": "cross",
    "name": "Cross-asset",
    "dot": "live",
-   "detail": "VIX -1.9%, Dollar -0.1%, 10-yr note +0.0%, Oil -0.7%, Gold +0.5%, Bitcoin +2.7%",
+   "detail": "VIX +15.5%, Dollar +0.3%, 10-yr note +0.0%, Oil +0.5%, Gold -1.0%, Bitcoin -0.8%",
    "ratings": {
-    "SPY": 6.2,
-    "QQQ": 6.2
+    "SPY": 6.0,
+    "QQQ": 6.0
    }
   },
   {
    "key": "yesterday",
    "name": "Yesterday",
    "dot": "closed",
-   "detail": "SPY +0.79%, QQQ +1.21%; SPY closed at 95% of its range",
+   "detail": "SPY +0.79%, QQQ +0.53%; SPY closed at 94% of its range",
    "ratings": {
     "SPY": 8.4,
-    "QQQ": 8.5
+    "QQQ": 5.5
    }
   },
   {
@@ -166,10 +166,10 @@
    "name": "Headlines (B)",
    "dot": "live",
    "ratings": {
-    "SPY": 7.3,
-    "QQQ": 7.3
+    "SPY": 6.3,
+    "QQQ": 6.3
    },
-   "detail": "38 headlines \u00b7 9 positive, 6 negative \u00b7 themes: Tech and AI, Trade and tariffs, Geopolitics",
+   "detail": "37 headlines \u00b7 14 positive, 13 negative \u00b7 themes: Tech and AI, Trade and tariffs, Geopolitics",
    "in_score": false
   },
   {
@@ -182,11 +182,11 @@
   }
  ],
  "news": {
-  "n": 38,
-  "pos": 9,
-  "neg": 6,
-  "net": 0.064,
-  "rating": 7.3,
+  "n": 37,
+  "pos": 14,
+  "neg": 13,
+  "net": 0.026,
+  "rating": 6.3,
   "themes": [
    "Tech and AI",
    "Trade and tariffs",
@@ -194,27 +194,26 @@
   ],
   "feeds": 6
  },
- "vix": 15.43,
+ "vix": 17.12,
  "raw": {
-  "^GDAXI": 1.37,
-  "^STOXX50E": 1.099,
+  "^GDAXI": 0.389,
+  "^STOXX50E": 0.307,
   "^FTSE": 0.368,
-  "^FCHI": 0.335,
-  "^VIX": -1.907,
-  "DX-Y.NYB": -0.07,
-  "JPY=X": 0.022,
-  "CL=F": -0.664,
-  "GC=F": 0.486,
-  "BTC-USD": 2.721,
-  "ZN=F": 0.044,
-  "ES=F": 0.151,
-  "NQ=F": -0.017,
-  "RTY=F": 0.151,
-  "^N225": 0.696,
-  "^HSI": 0.46,
-  "000001.SS": 0.142,
-  "^KS11": 0.44
+  "^FCHI": 0.204,
+  "^VIX": 15.52,
+  "DX-Y.NYB": 0.347,
+  "JPY=X": 0.584,
+  "CL=F": 0.534,
+  "GC=F": -0.957,
+  "BTC-USD": -0.803,
+  "ZN=F": 0.03,
+  "ES=F": -0.537,
+  "NQ=F": -1.094,
+  "RTY=F": -0.419,
+  "^N225": -0.494,
+  "^HSI": -1.383,
+  "000001.SS": -0.114,
+  "^KS11": -2.046
  },
- "frozen": true,
- "frozen_label": "Call frozen at the open"
+ "frozen": false
 }
