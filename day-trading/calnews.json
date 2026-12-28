@@ -1,6 +1,6 @@
 {
- "asof": "2026-12-28T07:15-06:00",
- "asof_label": "7:15 AM CT",
+ "asof": "2026-12-28T07:30-06:00",
+ "asof_label": "7:30 AM CT",
  "calendar": {
   "days": [
    {
@@ -44,24 +44,24 @@
       "ts": "2026-12-28T07:30:00-06:00",
       "event": "Goods Trade Balance Adv",
       "impact": "Medium",
-      "actual": "",
-      "consensus": "-$146.0B",
-      "previous": "-$149.7B",
+      "actual": "-162.70B",
+      "consensus": "$-146.0B",
+      "previous": "-149.68B",
       "tone": null,
       "surprise": null,
-      "released": false
+      "released": true
      },
      {
       "time": "7:30 AM",
       "ts": "2026-12-28T07:30:00-06:00",
       "event": "Wholesale Inventories MoM Adv",
       "impact": "Medium",
-      "actual": "",
+      "actual": "0.2%",
       "consensus": "0.5%",
-      "previous": "1%",
-      "tone": null,
-      "surprise": null,
-      "released": false
+      "previous": "1.1%",
+      "tone": "bullish",
+      "surprise": -0.3,
+      "released": true
      },
      {
       "time": "9:30 AM",
@@ -257,143 +257,147 @@
  },
  "news": [
   {
-   "title": "US Futures Fall as China Chip Curbs, Cuba Strike Hit Sentiment",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-28/us-stock-futures-drop-as-china-curbs-cuba-strike-hit-sentiment",
-   "source": "Bloomberg",
-   "time": "6:37 AM",
-   "age_min": 38,
-   "topic": "Trade and tariffs",
+   "title": "US Strike On Cuba, Chip Export Curbs Cloud Market\u2019s Santa Rally As Fed Minutes Loom: 3 Charts To Watch This Week",
+   "url": "https://stocktwits.com/news-articles/markets/equity/us-strike-on-cuba-chip-export-curbs-cloud-market-santa-rally-as-fed-minutes-loom-3-charts-to-watch-this-week/cNdMNCzRa9w?.tsrc=rss",
+   "source": "Stocktwits",
+   "time": "7:02 AM",
+   "age_min": 28,
+   "topic": "Fed and rates",
+   "tone": "neutral",
+   "outlets": [
+    "Bloomberg",
+    "Reuters",
+    "Stocktwits",
+    "WSJ"
+   ],
+   "score": 5.35
+  },
+  {
+   "title": "Stock Futures Fall After Trump Says U.S. Struck Cuba",
+   "url": "https://www.wsj.com/finance/stocks/stock-futures-fall-after-trump-says-u-s-struck-cuba-22d7a905?mod=rss_markets_main",
+   "source": "WSJ",
+   "time": "6:03 AM",
+   "age_min": 87,
+   "topic": "Market moves",
    "tone": "bearish",
    "outlets": [
     "Bloomberg",
     "CNBC",
-    "Reuters",
     "WSJ",
     "Yahoo Finance"
    ],
-   "score": 6.28
+   "score": 3.71
   },
   {
    "title": "Stocks dip on chip worries; US attack on Cuba boosts dollar",
    "url": "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-28/",
    "source": "Reuters",
    "time": "7:13 AM",
-   "age_min": 2,
+   "age_min": 17,
    "topic": "Market moves",
    "tone": "bearish",
    "outlets": [
     "Reuters",
+    "WSJ",
+    "ZeroHedge"
+   ],
+   "score": 3.64
+  },
+  {
+   "title": "4 S&P 500 Financial Dividend Stocks That Struggled in 2026 and Can Rebound in 2027",
+   "url": "https://247wallst.com/investing/2026/12/28/4-sp-500-financial-dividend-stocks-that-struggled-in-2026-and-can-rebound-in-2027/?.tsrc=rss",
+   "source": "247wallst",
+   "time": "7:23 AM",
+   "age_min": 7,
+   "topic": "Market moves",
+   "tone": "bearish",
+   "outlets": [
+    "247wallst",
+    "Motley Fool",
+    "NYT",
+    "Yahoo Finance"
+   ],
+   "score": 2.96
+  },
+  {
+   "title": "Treasury Yields Fall After U.S. Attacks Cuba",
+   "url": "https://www.wsj.com/finance/jgbs-consolidate-amid-year-end-holiday-thinned-trade-a2044180?mod=rss_markets_main",
+   "source": "WSJ",
+   "time": "7:24 AM",
+   "age_min": 6,
+   "topic": "Bonds and yields",
+   "tone": "bearish",
+   "outlets": [
     "WSJ"
    ],
-   "score": 2.98
+   "score": 2.87
   },
   {
    "title": "U.S. Attacks Cuba, Says It Targeted Drone and Missile Programs",
    "url": "https://www.wsj.com/livecoverage/us-cuba-conflict-latest-news",
    "source": "WSJ",
-   "time": "7:05 AM",
-   "age_min": 10,
+   "time": "7:25 AM",
+   "age_min": 5,
    "topic": "Geopolitics",
    "tone": "bearish",
    "outlets": [
     "WSJ"
    ],
-   "score": 2.82
+   "score": 2.85
+  },
+  {
+   "title": "Trump could hike tariffs on Canadian vehicles and auto parts to 50% on Jan. 1",
+   "url": "https://www.cnbc.com/2026/12/28/trump-canada-auto-tariffs-jan-1.html",
+   "source": "CNBC",
+   "time": "7:00 AM",
+   "age_min": 29,
+   "topic": "Trade and tariffs",
+   "tone": "bearish",
+   "outlets": [
+    "CNBC"
+   ],
+   "score": 2.37
+  },
+  {
+   "title": "US Stock Market Today: S&P 500 Futures Slip As Higher Yields Temper Risk Appetite",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/us-stock-market-today-p-130732748.html?.tsrc=rss",
+   "source": "Yahoo Finance",
+   "time": "7:07 AM",
+   "age_min": 22,
+   "topic": "Bonds and yields",
+   "tone": "bearish",
+   "outlets": [
+    "Yahoo Finance"
+   ],
+   "score": 2.19
+  },
+  {
+   "title": "Stock Market Today: Stock Futures Drop After U.S. Strikes Cuba",
+   "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-28-2026",
+   "source": "WSJ",
+   "time": "7:21 AM",
+   "age_min": 9,
+   "topic": "Market moves",
+   "tone": "bearish",
+   "outlets": [
+    "WSJ"
+   ],
+   "score": 2.19
   },
   {
    "title": "US Military Attack on Cuba Weighs on Equity Futures Pre-Bell",
    "url": "https://finance.yahoo.com/markets/stocks/articles/us-military-attack-cuba-weighs-130212601.html?.tsrc=rss",
    "source": "Yahoo Finance",
    "time": "7:02 AM",
-   "age_min": 13,
+   "age_min": 28,
    "topic": "Market moves",
    "tone": "bearish",
    "outlets": [
     "WSJ",
     "Yahoo Finance"
    ],
-   "score": 2.21
-  },
-  {
-   "title": "Google just pulled off a surprising AI comeback. Here\u2019s how.",
-   "url": "https://www.marketwatch.com/story/google-just-pulled-off-a-surprising-ai-comeback-heres-how-67907b40?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "time": "6:00 AM",
-   "age_min": 75,
-   "topic": "Megacap earnings",
-   "tone": "bullish",
-   "outlets": [
-    "MarketWatch"
-   ],
-   "score": 2.19
-  },
-  {
-   "title": "Dell Is the 3rd Best-Performing S&P 500 Stock in 2026. Can It Repeat in 2027?",
-   "url": "https://www.fool.com/investing/2026/12/28/dell-is-the-3rd-best-performing-s-and-p-500-stock-in-2026-can-it-repeat-in-2027/?.tsrc=rss",
-   "source": "Motley Fool",
-   "time": "6:50 AM",
-   "age_min": 25,
-   "topic": "Market moves",
-   "tone": "neutral",
-   "outlets": [
-    "Motley Fool",
-    "NYT",
-    "Yahoo Finance"
-   ],
-   "score": 2.18
-  },
-  {
-   "title": "Stock Market Today: Stock Futures Drop After U.S. Strikes Cuba",
-   "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-28-2026",
-   "source": "WSJ",
-   "time": "6:57 AM",
-   "age_min": 18,
-   "topic": "Market moves",
-   "tone": "bearish",
-   "outlets": [
-    "WSJ"
-   ],
-   "score": 2.15
-  },
-  {
-   "title": "Premarket movers:  Nvidia, Micron fall; USA Rare Earth jumps",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/premarket-movers-nvidia-micron-fall-125729311.html?.tsrc=rss",
-   "source": "Yahoo Finance",
-   "time": "6:57 AM",
-   "age_min": 17,
-   "topic": "Megacap earnings",
-   "tone": "neutral",
-   "outlets": [
-    "Yahoo Finance"
-   ],
-   "score": 1.98
-  },
-  {
-   "title": "U.S. strikes Cuba. Tech stocks were already falling.",
-   "url": "https://www.marketwatch.com/story/u-s-strikes-cuba-why-tech-stocks-were-already-falling-04261818",
-   "source": "MarketWatch",
-   "time": "6:44 AM",
-   "age_min": 31,
-   "topic": "Market moves",
-   "tone": "bearish",
-   "outlets": [
-    "MarketWatch"
-   ],
-   "score": 1.89
-  },
-  {
-   "title": "S&P 500 Earnings Calls: About 1,200 Records, Few Regrets",
-   "url": "https://www.trefis.com/stock/spy/articles/638208/490-earnings-calls-1-516-records-and-1-we-have-been-wrong/2026-12-28?.tsrc=rss",
-   "source": "Trefis",
-   "time": "6:46 AM",
-   "age_min": 28,
-   "topic": "Megacap earnings",
-   "tone": "bearish",
-   "outlets": [
-    "Trefis"
-   ],
-   "score": 1.85
+   "score": 2.14
   }
  ],
- "news_pool": 157
+ "news_pool": 160
 }
