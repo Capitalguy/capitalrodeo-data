@@ -1,6 +1,6 @@
 {
- "asof": "2026-12-28T09:30-06:00",
- "asof_label": "9:30 AM CT",
+ "asof": "2026-12-28T09:45-06:00",
+ "asof_label": "9:45 AM CT",
  "calendar": {
   "days": [
    {
@@ -68,12 +68,12 @@
       "ts": "2026-12-28T09:30:00-06:00",
       "event": "Dallas Fed Manufacturing Index",
       "impact": "Medium",
-      "actual": "",
+      "actual": "-1.9",
       "consensus": "",
       "previous": "6.8",
       "tone": null,
       "surprise": null,
-      "released": false
+      "released": true
      }
     ]
    },
@@ -257,57 +257,56 @@
  },
  "news": [
   {
-   "title": "Wall St opens lower as China chips bill, Cuba strikes weigh",
+   "title": "Wall St drops on China bill jitters, Cuba strikes; chipmakers fall",
    "url": "https://www.reuters.com/business/us-stock-futures-fall-cuba-strikes-looming-chip-curbs-sap-risk-appetite-2026-12-28/",
    "source": "Reuters",
-   "time": "9:01 AM",
-   "age_min": 29,
-   "topic": "Trade and tariffs",
-   "tone": "bearish",
-   "outlets": [
-    "Euronews",
-    "MarketWatch",
-    "Reuters",
-    "WSJ"
-   ],
-   "score": 5.73
-  },
-  {
-   "title": "US Futures Fall as China Chip Curbs, Cuba Strike Hit Sentiment",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-28/us-stock-futures-drop-as-china-curbs-cuba-strike-hit-sentiment",
-   "source": "Bloomberg",
-   "time": "7:37 AM",
-   "age_min": 113,
+   "time": "9:37 AM",
+   "age_min": 8,
    "topic": "Trade and tariffs",
    "tone": "bearish",
    "outlets": [
     "Bloomberg",
-    "Stocktwits",
+    "CNBC",
+    "Euronews",
+    "Reuters"
+   ],
+   "score": 6.14
+  },
+  {
+   "title": "Stocks decline as tech stocks are hit by fears of chip-export curbs and as strikes on Cuba weigh on investor mood",
+   "url": "https://www.marketwatch.com/livecoverage/stock-market-today-dow-s-p-500-and-nasdaq-poised-for-weaker-start-in-last-trading-week-of-2027",
+   "source": "MarketWatch",
+   "time": "9:39 AM",
+   "age_min": 6,
+   "topic": "Market moves",
+   "tone": "bearish",
+   "outlets": [
+    "Bloomberg",
+    "MarketWatch",
     "WSJ",
-    "Yahoo Finance",
     "ZeroHedge"
    ],
-   "score": 5.37
+   "score": 4.23
   },
   {
    "title": "Two Fed hikes, then a surprise cut? Here\u2019s Goldman Sachs\u2019s new 2027 playbook.",
    "url": "https://www.marketwatch.com/story/two-fed-hikes-then-a-surprise-cut-heres-goldman-sachss-new-2027-playbook-06ca0f1c?mod=mw_rss_topstories",
    "source": "MarketWatch",
    "time": "9:01 AM",
-   "age_min": 29,
+   "age_min": 44,
    "topic": "Fed and rates",
    "tone": "neutral",
    "outlets": [
     "MarketWatch"
    ],
-   "score": 3.39
+   "score": 3.28
   },
   {
    "title": "Megacharged, For Real: Singapore Ties Megaspeed To $162 Million In Nvidia Servers, And The Trail Looks Familiar",
    "url": "https://www.zerohedge.com/technology/megacharged-real-singapore-ties-megaspeed-162-million-nvidia-servers-and-trail-looks",
    "source": "ZeroHedge",
    "time": "8:30 AM",
-   "age_min": 60,
+   "age_min": 75,
    "topic": "Megacap earnings",
    "tone": "neutral",
    "outlets": [
@@ -316,87 +315,89 @@
     "NYT",
     "ZeroHedge"
    ],
-   "score": 3.25
+   "score": 3.15
+  },
+  {
+   "title": "Did Inflation Build UnitedHealth? Mostly Not",
+   "url": "https://www.trefis.com/stock/unh/articles/631202/unitedhealth-s-sales-grew-from-94-billion-to-448-billion-in-15-years-how-much-was-inflatio/2026-12-28?.tsrc=rss",
+   "source": "Trefis",
+   "time": "9:20 AM",
+   "age_min": 25,
+   "topic": "Inflation",
+   "tone": "neutral",
+   "outlets": [
+    "Trefis"
+   ],
+   "score": 2.56
   },
   {
    "title": "U.S. Treasury Yields Higher as Investors Seek Safer Assets",
    "url": "https://www.wsj.com/finance/jgbs-consolidate-amid-year-end-holiday-thinned-trade-a2044180?mod=rss_markets_main",
    "source": "WSJ",
    "time": "8:15 AM",
-   "age_min": 75,
+   "age_min": 90,
    "topic": "Bonds and yields",
    "tone": "bullish",
    "outlets": [
     "WSJ"
    ],
-   "score": 2.58
+   "score": 2.5
   },
   {
    "title": "Stocks Slip, Dollar Strengthens After U.S. Strikes Cuba",
    "url": "https://www.wsj.com/finance/stocks/stock-futures-fall-after-trump-says-u-s-struck-cuba-22d7a905?mod=rss_markets_main",
    "source": "WSJ",
    "time": "8:45 AM",
-   "age_min": 45,
+   "age_min": 60,
    "topic": "Market moves",
    "tone": "neutral",
    "outlets": [
     "Bloomberg",
     "WSJ"
    ],
-   "score": 2.47
+   "score": 2.4
+  },
+  {
+   "title": "US Stocks Fall In Morning Trade \u2013  NVDA, INTC, USAR, CRML Shares In Focus Amid Chip Export Control, Cuba Strike",
+   "url": "https://stocktwits.com/news-articles/markets/equity/us-stocks-fall-in-morning-trade-nvda-intc-usar-crml-shares-in-focus-amid-chip-export-control-cuba-strike/cNdMYLERaa2?.tsrc=rss",
+   "source": "Stocktwits",
+   "time": "9:11 AM",
+   "age_min": 33,
+   "topic": "Market moves",
+   "tone": "neutral",
+   "outlets": [
+    "Stocktwits",
+    "WSJ",
+    "Yahoo Finance"
+   ],
+   "score": 2.18
   },
   {
    "title": "These are the surprising, affordable places with strong job markets that young families are moving to as living costs climb",
    "url": "https://www.marketwatch.com/story/these-are-the-surprising-affordable-places-with-strong-job-markets-that-young-families-are-moving-to-as-living-costs-climb-7584188d?mod=mw_rss_topstories",
    "source": "MarketWatch",
    "time": "9:15 AM",
-   "age_min": 15,
+   "age_min": 30,
    "topic": "Market moves",
    "tone": "bullish",
    "outlets": [
     "MarketWatch"
    ],
-   "score": 2.03
+   "score": 1.97
   },
   {
-   "title": "Korybko: Trump Attacked Cuba For Five Reasons, And Iran Is One Of Them",
-   "url": "https://www.zerohedge.com/geopolitical/korybko-trump-attacked-cuba-five-reasons-and-iran-one-them",
-   "source": "ZeroHedge",
-   "time": "9:15 AM",
-   "age_min": 15,
-   "topic": "Geopolitics",
+   "title": "Markets face two new threats as a wild year draws to a close",
+   "url": "https://www.marketwatch.com/story/markets-face-two-new-threats-as-a-wild-year-draws-to-a-close-6f5c72ff?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "time": "9:39 AM",
+   "age_min": 6,
+   "topic": "Market moves",
    "tone": "bearish",
    "outlets": [
-    "ZeroHedge"
+    "MarketWatch"
    ],
-   "score": 1.94
-  },
-  {
-   "title": "What if 10-year yields stay above 5%? Key stock sectors to watch",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/10-yields-stay-above-5-150242912.html?.tsrc=rss",
-   "source": "Yahoo Finance",
-   "time": "9:02 AM",
-   "age_min": 27,
-   "topic": "Bonds and yields",
-   "tone": "neutral",
-   "outlets": [
-    "Yahoo Finance"
-   ],
-   "score": 1.89
-  },
-  {
-   "title": "U.S. Natural Gas Futures Fall on Warmer Weather Forecasts",
-   "url": "https://www.wsj.com/finance/commodities-futures/u-s-natural-gas-futures-fall-on-warmer-weather-forecasts-4a8aef25?mod=rss_markets_main",
-   "source": "WSJ",
-   "time": "8:28 AM",
-   "age_min": 62,
-   "topic": "Oil and energy",
-   "tone": "bullish",
-   "outlets": [
-    "WSJ"
-   ],
-   "score": 1.88
+   "score": 1.96
   }
  ],
- "news_pool": 167
+ "news_pool": 169
 }
