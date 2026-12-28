@@ -1,8 +1,8 @@
 {
  "session": "pre",
  "session_label": "Premarket \u00b7 options open 8:30 AM CT",
- "asof": "2026-12-28T04:45-06:00",
- "asof_label": "4:45 AM CT",
+ "asof": "2026-12-28T05:00-06:00",
+ "asof_label": "5:00 AM CT",
  "session_date": "2026-12-24",
  "regime": {
   "head": "Normal \u00b7 options fairly priced",
@@ -68,7 +68,7 @@
    "sym": "SPY",
    "name": "S&P 500",
    "src": "VIX",
-   "price": 736.18,
+   "price": 736.32,
    "iv": 13.8,
    "iv90": 14.7,
    "hv": 21.0,
@@ -117,7 +117,7 @@
    "sym": "QQQ",
    "name": "Nasdaq-100",
    "src": "VXN",
-   "price": 673.55,
+   "price": 674.11,
    "iv": 19.9,
    "iv90": 21.1,
    "hv": 29.2,
@@ -148,25 +148,25 @@
    "signal": "Neutral",
    "moves": {
     "d": [
-     8.44,
+     8.45,
      1.25
     ],
     "w": [
-     18.88,
+     18.9,
      2.8
     ],
     "m": [
-     38.69,
+     38.73,
      5.74
     ]
    },
-   "week": 18.88
+   "week": 18.9
   },
   {
    "sym": "IWM",
    "name": "Russell 2000",
    "src": "option chain",
-   "price": 267.08,
+   "price": 267.12,
    "iv": 16.8,
    "iv90": 17.5,
    "hv": 19.5,
@@ -208,7 +208,7 @@
    "sym": "TLT",
    "name": "20y+ Treasuries",
    "src": "VXTLT",
-   "price": 79.55,
+   "price": 79.7,
    "iv": 9.8,
    "iv90": 11.2,
    "hv": 11.7,
@@ -257,7 +257,7 @@
    "sym": "GLD",
    "name": "Gold",
    "src": "GVZ",
-   "price": 329.49,
+   "price": 329.83,
    "iv": 23.5,
    "iv90": 24.0,
    "hv": 25.2,
@@ -292,21 +292,21 @@
      1.48
     ],
     "w": [
-     10.91,
+     10.92,
      3.31
     ],
     "m": [
-     22.35,
+     22.38,
      6.78
     ]
    },
-   "week": 10.91
+   "week": 10.92
   },
   {
    "sym": "XLF",
    "name": "Financials",
    "src": "option chain",
-   "price": 56.09,
+   "price": 56.08,
    "iv": 14.6,
    "iv90": 15.8,
    "hv": 17.5,
@@ -711,6 +711,6 @@
   "vix_now": 17.14,
   "vix_close": 14.82,
   "factor": 1.1565,
-  "spy_pre": 736.18
+  "spy_pre": 736.32
  }
 }
