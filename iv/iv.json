@@ -1,8 +1,8 @@
 {
  "session": "pre",
  "session_label": "Premarket \u00b7 options open 8:30 AM CT",
- "asof": "2026-12-28T03:30-06:00",
- "asof_label": "3:30 AM CT",
+ "asof": "2026-12-28T03:45-06:00",
+ "asof_label": "3:45 AM CT",
  "session_date": "2026-12-24",
  "regime": {
   "head": "Normal \u00b7 options fairly priced",
@@ -68,7 +68,7 @@
    "sym": "SPY",
    "name": "S&P 500",
    "src": "VIX",
-   "price": 736.24,
+   "price": 735.93,
    "iv": 13.8,
    "iv90": 14.7,
    "hv": 21.0,
@@ -107,7 +107,7 @@
      1.94
     ],
     "m": [
-     29.33,
+     29.32,
      3.98
     ]
    },
@@ -117,7 +117,7 @@
    "sym": "QQQ",
    "name": "Nasdaq-100",
    "src": "VXN",
-   "price": 673.83,
+   "price": 673.32,
    "iv": 19.9,
    "iv90": 21.1,
    "hv": 29.2,
@@ -148,25 +148,25 @@
    "signal": "Neutral",
    "moves": {
     "d": [
-     8.45,
+     8.44,
      1.25
     ],
     "w": [
-     18.89,
+     18.87,
      2.8
     ],
     "m": [
-     38.71,
+     38.68,
      5.74
     ]
    },
-   "week": 18.89
+   "week": 18.87
   },
   {
    "sym": "IWM",
    "name": "Russell 2000",
    "src": "option chain",
-   "price": 267.31,
+   "price": 267.19,
    "iv": 16.8,
    "iv90": 17.5,
    "hv": 19.5,
@@ -194,7 +194,7 @@
      1.06
     ],
     "w": [
-     6.33,
+     6.32,
      2.37
     ],
     "m": [
@@ -202,13 +202,13 @@
      4.85
     ]
    },
-   "week": 6.33
+   "week": 6.32
   },
   {
    "sym": "TLT",
    "name": "20y+ Treasuries",
    "src": "VXTLT",
-   "price": 79.59,
+   "price": 79.62,
    "iv": 9.8,
    "iv90": 11.2,
    "hv": 11.7,
@@ -257,7 +257,7 @@
    "sym": "GLD",
    "name": "Gold",
    "src": "GVZ",
-   "price": 329.84,
+   "price": 329.71,
    "iv": 23.5,
    "iv90": 24.0,
    "hv": 25.2,
@@ -292,21 +292,21 @@
      1.48
     ],
     "w": [
-     10.92,
+     10.91,
      3.31
     ],
     "m": [
-     22.38,
+     22.37,
      6.78
     ]
    },
-   "week": 10.92
+   "week": 10.91
   },
   {
    "sym": "XLF",
    "name": "Financials",
    "src": "option chain",
-   "price": 56.07,
+   "price": 56.16,
    "iv": 14.6,
    "iv90": 15.8,
    "hv": 17.5,
@@ -338,7 +338,7 @@
      2.06
     ],
     "m": [
-     2.36,
+     2.37,
      4.21
     ]
    },
@@ -711,6 +711,6 @@
   "vix_now": 17.14,
   "vix_close": 14.82,
   "factor": 1.1565,
-  "spy_pre": 736.24
+  "spy_pre": 735.93
  }
 }
