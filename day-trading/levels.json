@@ -1,6 +1,6 @@
 {
- "asof": "2026-12-28T04:45-06:00",
- "asof_label": "4:45 AM CT",
+ "asof": "2026-12-28T04:50-06:00",
+ "asof_label": "4:50 AM CT",
  "SPY": {
   "last": 736.18,
   "prev_close": 739.52,
@@ -69,58 +69,58 @@
   }
  },
  "QQQ": {
-  "last": 673.55,
+  "last": 673.84,
   "prev_close": 679.4,
-  "chg_pct": -0.86,
+  "chg_pct": -0.82,
   "levels": [
    {
     "key": "Yesterday high",
     "price": 683.49,
     "group": "prior",
-    "dist_pct": 1.48
+    "dist_pct": 1.43
    },
    {
     "key": "Overnight high",
     "price": 679.75,
     "group": "overnight",
-    "dist_pct": 0.92
+    "dist_pct": 0.88
    },
    {
     "key": "Yesterday close",
     "price": 679.4,
     "group": "prior",
-    "dist_pct": 0.87
+    "dist_pct": 0.83
    },
    {
     "key": "Yesterday low",
     "price": 678.54,
     "group": "prior",
-    "dist_pct": 0.74
+    "dist_pct": 0.7
    },
    {
     "key": "Premarket high",
     "price": 674.56,
     "group": "premarket",
-    "dist_pct": 0.15
+    "dist_pct": 0.11
    },
    {
     "key": "Overnight / premarket low",
     "price": 673.2,
     "group": "premarket",
-    "dist_pct": -0.05
+    "dist_pct": -0.09
    }
   ],
   "resistance": {
    "key": "Premarket high",
    "price": 674.56,
    "group": "premarket",
-   "dist_pct": 0.15
+   "dist_pct": 0.11
   },
   "support": {
    "key": "Overnight / premarket low",
    "price": 673.2,
    "group": "premarket",
-   "dist_pct": -0.05
+   "dist_pct": -0.09
   },
   "in_session": false,
   "implied": {
@@ -129,8 +129,8 @@
    "strike": 674.0,
    "straddle": 7.43,
    "move_pct": 1.1,
-   "low": 666.12,
-   "high": 680.98,
+   "low": 666.41,
+   "high": 681.27,
    "quotes": "last quotes from the prior session",
    "model_range_pct": 1.62
   }
@@ -138,14 +138,14 @@
  "vix_term": {
   "vix9d": 11.71,
   "vix9d_prev": 12.75,
-  "vix": 17.14,
+  "vix": 17.18,
   "vix_prev": 14.82,
   "vix3m": 18.71,
   "vix3m_prev": 19.16,
   "vix6m": 21.14,
   "vix6m_prev": 21.53,
-  "ratio_3m": 0.916,
-  "ratio_9d": 0.683,
+  "ratio_3m": 0.918,
+  "ratio_9d": 0.682,
   "rating": 5.6,
   "state": "Normal"
  },
@@ -154,15 +154,15 @@
    {
     "sym": "NVDA",
     "name": "Nvidia",
-    "last": 137.67,
-    "chg_pct": -2.93,
-    "spy_pts": -0.22,
-    "qqq_pts": -0.279
+    "last": 137.68,
+    "chg_pct": -2.92,
+    "spy_pts": -0.219,
+    "qqq_pts": -0.278
    },
    {
     "sym": "TSLA",
     "name": "Tesla",
-    "last": 384.62,
+    "last": 384.61,
     "chg_pct": -2.26,
     "spy_pts": -0.045,
     "qqq_pts": -0.075
@@ -170,54 +170,54 @@
    {
     "sym": "GOOGL",
     "name": "Alphabet",
-    "last": 287.99,
-    "chg_pct": -1.68,
-    "spy_pts": -0.071,
-    "qqq_pts": -0.109
+    "last": 288.07,
+    "chg_pct": -1.65,
+    "spy_pts": -0.069,
+    "qqq_pts": -0.107
    },
    {
     "sym": "META",
     "name": "Meta",
-    "last": 726.36,
-    "chg_pct": -1.43,
-    "spy_pts": -0.041,
-    "qqq_pts": -0.051
+    "last": 727.0,
+    "chg_pct": -1.34,
+    "spy_pts": -0.039,
+    "qqq_pts": -0.048
    },
    {
     "sym": "AVGO",
     "name": "Broadcom",
-    "last": 393.32,
-    "chg_pct": -1.27,
-    "spy_pts": -0.036,
-    "qqq_pts": -0.064
+    "last": 393.55,
+    "chg_pct": -1.21,
+    "spy_pts": -0.034,
+    "qqq_pts": -0.061
    },
    {
     "sym": "MSFT",
     "name": "Microsoft",
-    "last": 461.69,
-    "chg_pct": -1.06,
-    "spy_pts": -0.066,
-    "qqq_pts": -0.085
+    "last": 461.78,
+    "chg_pct": -1.04,
+    "spy_pts": -0.064,
+    "qqq_pts": -0.083
    },
    {
     "sym": "AMZN",
     "name": "Amazon",
-    "last": 271.5,
-    "chg_pct": -0.99,
-    "spy_pts": -0.04,
-    "qqq_pts": -0.054
+    "last": 271.43,
+    "chg_pct": -1.01,
+    "spy_pts": -0.041,
+    "qqq_pts": -0.056
    },
    {
     "sym": "AAPL",
     "name": "Apple",
-    "last": 346.79,
-    "chg_pct": 0.32,
-    "spy_pts": 0.021,
+    "last": 346.75,
+    "chg_pct": 0.31,
+    "spy_pts": 0.02,
     "qqq_pts": 0.027
    }
   ],
-  "spy_contrib": -0.5,
-  "qqq_contrib": -0.69,
+  "spy_contrib": -0.49,
+  "qqq_contrib": -0.68,
   "w_spy": 36.1,
   "w_qqq": 49.9
  }
