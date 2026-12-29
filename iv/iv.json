@@ -1,8 +1,8 @@
 {
  "session": "pre",
  "session_label": "Premarket \u00b7 options open 8:30 AM CT",
- "asof": "2026-12-29T04:45-06:00",
- "asof_label": "4:45 AM CT",
+ "asof": "2026-12-29T05:00-06:00",
+ "asof_label": "5:00 AM CT",
  "session_date": "2026-12-28",
  "regime": {
   "head": "Normal \u00b7 options fairly priced",
@@ -68,7 +68,7 @@
    "sym": "SPY",
    "name": "S&P 500",
    "src": "VIX",
-   "price": 737.79,
+   "price": 738.13,
    "iv": 13.1,
    "iv90": 14.6,
    "hv": 20.3,
@@ -103,21 +103,21 @@
      0.83
     ],
     "w": [
-     13.61,
+     13.62,
      1.85
     ],
     "m": [
-     27.9,
+     27.91,
      3.78
     ]
    },
-   "week": 13.61
+   "week": 13.62
   },
   {
    "sym": "QQQ",
    "name": "Nasdaq-100",
    "src": "VXN",
-   "price": 677.05,
+   "price": 677.37,
    "iv": 18.8,
    "iv90": 21.1,
    "hv": 28.0,
@@ -152,21 +152,21 @@
      1.18
     ],
     "w": [
-     17.93,
+     17.94,
      2.65
     ],
     "m": [
-     36.74,
+     36.76,
      5.43
     ]
    },
-   "week": 17.93
+   "week": 17.94
   },
   {
    "sym": "IWM",
    "name": "Russell 2000",
    "src": "option chain",
-   "price": 266.35,
+   "price": 266.39,
    "iv": 15.9,
    "iv90": 17.5,
    "hv": 18.3,
@@ -208,7 +208,7 @@
    "sym": "TLT",
    "name": "20y+ Treasuries",
    "src": "VXTLT",
-   "price": 78.86,
+   "price": 78.88,
    "iv": 10.8,
    "iv90": 11.5,
    "hv": 11.0,
@@ -257,7 +257,7 @@
    "sym": "GLD",
    "name": "Gold",
    "src": "GVZ",
-   "price": 328.7,
+   "price": 329.09,
    "iv": 24.7,
    "iv90": 24.4,
    "hv": 24.2,
@@ -288,19 +288,19 @@
    "signal": "Sell premium",
    "moves": {
     "d": [
-     5.11,
+     5.12,
      1.56
     ],
     "w": [
-     11.44,
+     11.45,
      3.48
     ],
     "m": [
-     23.44,
+     23.47,
      7.13
     ]
    },
-   "week": 11.44
+   "week": 11.45
   },
   {
    "sym": "XLF",
@@ -711,6 +711,6 @@
   "vix_now": 15.93,
   "vix_close": 15.46,
   "factor": 1.0304,
-  "spy_pre": 737.79
+  "spy_pre": 738.13
  }
 }
