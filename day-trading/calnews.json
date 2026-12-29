@@ -1,6 +1,6 @@
 {
- "asof": "2026-12-29T15:00-06:00",
- "asof_label": "3:00 PM CT",
+ "asof": "2026-12-29T15:15-06:00",
+ "asof_label": "3:15 PM CT",
  "calendar": {
   "days": [
    {
@@ -317,138 +317,141 @@
  },
  "news": [
   {
-   "title": "Gold Futures Fall As Market Awaits Fed Minutes",
-   "url": "https://www.wsj.com/finance/commodities-futures/gold-rises-market-attention-turns-to-fed-minutes-599f0e2f?mod=rss_markets_main",
-   "source": "WSJ",
-   "time": "1:19 PM",
-   "age_min": 101,
-   "topic": "Fed and rates",
-   "tone": "neutral",
+   "title": "S&P 500, Nasdaq end lower as AI worries, rising yields stir caution",
+   "url": "https://www.reuters.com/business/us-stock-futures-slip-ai-trade-cuba-jitters-persist-yields-jump-2026-12-29/",
+   "source": "Reuters",
+   "time": "3:04 PM",
+   "age_min": 11,
+   "topic": "Bonds and yields",
+   "tone": "bearish",
    "outlets": [
+    "CNBC",
+    "MarketWatch",
+    "Reuters"
+   ],
+   "score": 4.98
+  },
+  {
+   "title": "Treasury and European Yields Rise on Improved Risk Sentiment, Oil Gains",
+   "url": "https://www.wsj.com/finance/investing/treasury-and-european-bond-yields-climb-due-to-geopolitical-concerns-16b3a5d9?mod=rss_markets_main",
+   "source": "WSJ",
+   "time": "3:02 PM",
+   "age_min": 13,
+   "topic": "Bonds and yields",
+   "tone": "bullish",
+   "outlets": [
+    "Bloomberg",
     "WSJ"
    ],
-   "score": 3.3
+   "score": 4.03
   },
   {
    "title": "Google says attacker stole code of Gemini AI models in cyber breach",
    "url": "https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html",
    "source": "CNBC",
-   "time": "1:44 PM",
-   "age_min": 75,
+   "time": "3:08 PM",
+   "age_min": 6,
    "topic": "Megacap earnings",
    "tone": "bearish",
    "outlets": [
     "CNBC",
     "Fox Business"
    ],
-   "score": 3.16
+   "score": 3.65
+  },
+  {
+   "title": "Gold Futures Fall As Market Awaits Fed Minutes",
+   "url": "https://www.wsj.com/finance/commodities-futures/gold-rises-market-attention-turns-to-fed-minutes-599f0e2f?mod=rss_markets_main",
+   "source": "WSJ",
+   "time": "1:19 PM",
+   "age_min": 116,
+   "topic": "Fed and rates",
+   "tone": "neutral",
+   "outlets": [
+    "WSJ"
+   ],
+   "score": 3.2
   },
   {
    "title": "U.S. Stocks Slip as Treasury Yields Climb",
    "url": "https://www.wsj.com/finance/stocks/nasdaq-futures-follow-asia-europe-higher-72318904?mod=rss_markets_main",
    "source": "WSJ",
    "time": "1:21 PM",
-   "age_min": 99,
+   "age_min": 114,
    "topic": "Bonds and yields",
    "tone": "bullish",
    "outlets": [
     "WSJ",
     "Yahoo Finance"
    ],
-   "score": 3.0
+   "score": 2.91
   },
   {
    "title": "S&P 500 Sends \u2018Death Cross\u2019 Signal on AI Selloff: Markets Wrap",
    "url": "https://www.bloomberg.com/news/articles/2026-12-28/stock-market-today-dow-s-p-live-updates",
    "source": "Bloomberg",
    "time": "2:52 PM",
-   "age_min": 8,
+   "age_min": 23,
    "topic": "Market moves",
    "tone": "bearish",
    "outlets": [
     "Bloomberg",
     "MarketWatch"
    ],
-   "score": 2.91
+   "score": 2.82
   },
   {
    "title": "U.S. GDP could show no growth at the end of 2026 \u2014 but don\u2019t be fooled",
    "url": "https://www.marketwatch.com/bulletins/redirect/go?g=3a6dfe6d-cea5-4728-868e-732e3cdeabf8&mod=mw_rss_bulletins",
    "source": "MarketWatch",
    "time": "1:10 PM",
-   "age_min": 110,
+   "age_min": 125,
    "topic": "Growth",
    "tone": "bearish",
    "outlets": [
     "MarketWatch"
    ],
-   "score": 2.75
+   "score": 2.66
   },
   {
    "title": "Opinion | Should Credit-Card Interest Rates Be Capped?",
    "url": "https://www.wsj.com/opinion/should-credit-card-interest-rates-be-capped-1d27affe?mod=rss_markets_main",
    "source": "WSJ",
    "time": "10:07 AM",
-   "age_min": 293,
+   "age_min": 308,
    "topic": "Fed and rates",
    "tone": "bullish",
    "outlets": [
     "WSJ"
    ],
-   "score": 2.36
-  },
-  {
-   "title": "Wall St eases as AI worries, rising yields spur caution",
-   "url": "https://www.reuters.com/business/us-stock-futures-slip-ai-trade-cuba-jitters-persist-yields-jump-2026-12-29/",
-   "source": "Reuters",
-   "time": "1:52 PM",
-   "age_min": 68,
-   "topic": "Bonds and yields",
-   "tone": "neutral",
-   "outlets": [
-    "Reuters"
-   ],
-   "score": 2.33
+   "score": 2.29
   },
   {
    "title": "Trump Eyes Renewed Iran Strikes During Israel Talks, As Big Question Mark Hangs Over Cuba",
    "url": "https://www.zerohedge.com/geopolitical/trump-mulls-resumption-iran-strikes-meetings-israelis-question-mark-hangs-over-cuba",
    "source": "ZeroHedge",
    "time": "1:55 PM",
-   "age_min": 65,
+   "age_min": 80,
    "topic": "Geopolitics",
    "tone": "bearish",
    "outlets": [
     "CNBC",
     "ZeroHedge"
    ],
-   "score": 2.31
-  },
-  {
-   "title": "Stocks falter for a second day as longer-dated Treasury yields rise",
-   "url": "https://www.cnbc.com/2026/12/28/stock-market-today-live-updates.html",
-   "source": "CNBC",
-   "time": "1:12 PM",
-   "age_min": 108,
-   "topic": "Bonds and yields",
-   "tone": "bullish",
-   "outlets": [
-    "CNBC"
-   ],
-   "score": 2.12
+   "score": 2.24
   },
   {
    "title": "U.S. Natural Gas Futures Mixed as January Contract Expires",
    "url": "https://www.wsj.com/finance/commodities-futures/u-s-natural-gas-futures-steady-after-big-drop-6cf3d1c0?mod=rss_markets_main",
    "source": "WSJ",
    "time": "2:54 PM",
-   "age_min": 6,
+   "age_min": 21,
    "topic": "Oil and energy",
    "tone": "bullish",
    "outlets": [
     "WSJ"
    ],
-   "score": 2.1
+   "score": 2.03
   }
  ],
  "news_pool": 152
