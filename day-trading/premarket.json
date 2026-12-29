@@ -1,32 +1,32 @@
 {
- "asof": "2026-12-29T05:30-06:00",
- "asof_label": "5:30 AM CT",
+ "asof": "2026-12-29T05:45-06:00",
+ "asof_label": "5:45 AM CT",
  "session_date": "2026-12-29",
  "prior_session": "2026-12-28",
  "instruments": {
   "SPY": {
-   "rating": 4.9,
-   "raw_rating": 4.3,
+   "rating": 5.0,
+   "raw_rating": 4.5,
    "mood": 6.1,
    "mood_label": "Neutral",
    "split": false,
    "pulled": true,
    "driver": "No clear lean: the groups offset each other",
    "label": "Neutral",
-   "z": -0.16,
+   "z": -0.14,
    "prev_close": 738.58,
-   "exp_gap_pct": -0.18,
-   "exp_open": 737.27,
+   "exp_gap_pct": -0.15,
+   "exp_open": 737.48,
    "range_pct": 1.06,
-   "range_lo": 733.35,
-   "range_hi": 741.19,
+   "range_lo": 733.56,
+   "range_hi": 741.41,
    "gap_fill": 0.778,
    "agreement": 1,
    "groups": {
     "asia": 7.3,
-    "europe": 5.4,
-    "futures": 4.6,
-    "cross": 6.1,
+    "europe": 5.5,
+    "futures": 4.7,
+    "cross": 5.9,
     "yesterday": 6.9
    },
    "yday": {
@@ -55,28 +55,28 @@
    "confidence": "Low"
   },
   "QQQ": {
-   "rating": 4.7,
-   "raw_rating": 3.9,
+   "rating": 4.8,
+   "raw_rating": 4.0,
    "mood": 6.0,
    "mood_label": "Neutral",
    "split": false,
    "pulled": true,
    "driver": "Futures-driven: Asia, Europe, Cross-asset and Yesterday disagree",
    "label": "Neutral",
-   "z": -0.22,
+   "z": -0.2,
    "prev_close": 678.67,
-   "exp_gap_pct": -0.37,
-   "exp_open": 676.18,
+   "exp_gap_pct": -0.34,
+   "exp_open": 676.38,
    "range_pct": 1.52,
-   "range_lo": 671.04,
-   "range_hi": 681.31,
+   "range_lo": 671.24,
+   "range_hi": 681.53,
    "gap_fill": 0.678,
    "agreement": 1,
    "groups": {
     "asia": 7.3,
-    "europe": 5.4,
-    "futures": 4.2,
-    "cross": 6.1,
+    "europe": 5.5,
+    "futures": 4.3,
+    "cross": 5.9,
     "yesterday": 7.0
    },
    "yday": {
@@ -125,30 +125,30 @@
    "key": "europe",
    "name": "Europe",
    "dot": "live",
-   "detail": "DAX +0.0%, Euro Stoxx 50 +0.1%, FTSE -0.0%, CAC +0.0%",
+   "detail": "DAX +0.1%, Euro Stoxx 50 +0.1%, FTSE -0.0%, CAC +0.1%",
    "ratings": {
-    "SPY": 5.4,
-    "QQQ": 5.4
+    "SPY": 5.5,
+    "QQQ": 5.5
    }
   },
   {
    "key": "futures",
    "name": "US futures",
    "dot": "live",
-   "detail": "ES -0.18%, NQ -0.38%, RTY -0.47% vs the Dec 28 close",
+   "detail": "ES -0.15%, NQ -0.35%, RTY -0.43% vs the Dec 28 close",
    "ratings": {
-    "SPY": 4.6,
-    "QQQ": 4.2
+    "SPY": 4.7,
+    "QQQ": 4.3
    }
   },
   {
    "key": "cross",
    "name": "Cross-asset",
    "dot": "live",
-   "detail": "VIX +3.4%, Dollar -0.1%, 10-yr note -0.3%, Oil +0.0%, Gold -0.1%, Bitcoin -0.7%",
+   "detail": "VIX +3.6%, Dollar -0.1%, 10-yr note -0.3%, Oil -0.3%, Gold -0.0%, Bitcoin -0.6%",
    "ratings": {
-    "SPY": 6.1,
-    "QQQ": 6.1
+    "SPY": 5.9,
+    "QQQ": 5.9
    }
   },
   {
@@ -166,10 +166,10 @@
    "name": "Headlines (B)",
    "dot": "live",
    "ratings": {
-    "SPY": 4.5,
-    "QQQ": 4.5
+    "SPY": 5.2,
+    "QQQ": 5.2
    },
-   "detail": "39 headlines \u00b7 13 positive, 18 negative \u00b7 themes: Tech and AI, Inflation, Fed and rates",
+   "detail": "39 headlines \u00b7 14 positive, 16 negative \u00b7 themes: Tech and AI, Inflation, Fed and rates",
    "in_score": false
   },
   {
@@ -183,10 +183,10 @@
  ],
  "news": {
   "n": 39,
-  "pos": 13,
-  "neg": 18,
-  "net": -0.035,
-  "rating": 4.5,
+  "pos": 14,
+  "neg": 16,
+  "net": -0.009,
+  "rating": 5.2,
   "themes": [
    "Tech and AI",
    "Inflation",
@@ -194,22 +194,22 @@
   ],
   "feeds": 6
  },
- "vix": 15.99,
+ "vix": 16.02,
  "raw": {
-  "^GDAXI": 0.039,
-  "^STOXX50E": 0.105,
-  "^FTSE": -0.031,
-  "^FCHI": 0.004,
-  "^VIX": 3.364,
-  "DX-Y.NYB": -0.114,
-  "JPY=X": -0.014,
-  "CL=F": 0.05,
-  "GC=F": -0.116,
-  "BTC-USD": -0.701,
+  "^GDAXI": 0.094,
+  "^STOXX50E": 0.149,
+  "^FTSE": -0.017,
+  "^FCHI": 0.055,
+  "^VIX": 3.622,
+  "DX-Y.NYB": -0.121,
+  "JPY=X": 0.009,
+  "CL=F": -0.324,
+  "GC=F": -0.022,
+  "BTC-USD": -0.581,
   "ZN=F": -0.339,
-  "ES=F": -0.184,
-  "NQ=F": -0.385,
-  "RTY=F": -0.472,
+  "ES=F": -0.154,
+  "NQ=F": -0.353,
+  "RTY=F": -0.435,
   "^N225": 1.349,
   "^HSI": 0.503,
   "000001.SS": 0.249,
