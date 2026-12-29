@@ -1,37 +1,37 @@
 {
- "asof": "2026-12-28T08:31-06:00",
- "asof_label": "8:31 AM CT",
- "session_date": "2026-12-28",
- "prior_session": "2026-12-24",
+ "asof": "2026-12-29T08:30-06:00",
+ "asof_label": "8:30 AM CT",
+ "session_date": "2026-12-29",
+ "prior_session": "2026-12-28",
  "instruments": {
   "SPY": {
-   "rating": 4.3,
-   "raw_rating": 3.3,
-   "mood": 5.6,
+   "rating": 5.5,
+   "raw_rating": 5.0,
+   "mood": 6.1,
    "mood_label": "Neutral",
    "split": false,
    "pulled": true,
-   "driver": "Futures-driven: Europe, Cross-asset and Yesterday disagree",
-   "label": "Leaning bearish",
-   "z": -0.32,
-   "prev_close": 740.23,
-   "exp_gap_pct": -0.39,
-   "exp_open": 737.36,
-   "range_pct": 1.13,
-   "range_lo": 733.17,
-   "range_hi": 741.54,
-   "gap_fill": 0.653,
-   "agreement": 2,
+   "driver": "No clear lean: futures are flat",
+   "label": "Neutral",
+   "z": 0.0,
+   "prev_close": 738.58,
+   "exp_gap_pct": -0.06,
+   "exp_open": 738.17,
+   "range_pct": 1.05,
+   "range_lo": 734.31,
+   "range_hi": 742.03,
+   "gap_fill": 0.935,
+   "agreement": 0,
    "groups": {
-    "asia": 3.4,
-    "europe": 6.2,
-    "futures": 3.7,
-    "cross": 5.9,
-    "yesterday": 8.4
+    "asia": 7.3,
+    "europe": 5.3,
+    "futures": 5.1,
+    "cross": 5.8,
+    "yesterday": 6.9
    },
    "yday": {
-    "cc_pct": 0.79,
-    "pos": 0.94
+    "cc_pct": -0.22,
+    "pos": 0.88
    },
    "hit": {
     "all": 0.686,
@@ -52,36 +52,36 @@
      ]
     }
    },
-   "confidence": "Low"
+   "confidence": "Neutral"
   },
   "QQQ": {
-   "rating": 4.3,
-   "raw_rating": 3.2,
-   "mood": 4.9,
+   "rating": 5.0,
+   "raw_rating": 4.5,
+   "mood": 6.0,
    "mood_label": "Neutral",
    "split": false,
    "pulled": true,
-   "driver": "Futures-driven: Europe, Cross-asset and Yesterday disagree",
-   "label": "Leaning bearish",
-   "z": -0.34,
-   "prev_close": 680.84,
-   "exp_gap_pct": -0.6,
-   "exp_open": 676.77,
-   "range_pct": 1.61,
-   "range_lo": 671.32,
-   "range_hi": 682.22,
-   "gap_fill": 0.517,
-   "agreement": 2,
+   "driver": "No clear lean: the groups offset each other",
+   "label": "Neutral",
+   "z": -0.14,
+   "prev_close": 678.67,
+   "exp_gap_pct": -0.22,
+   "exp_open": 677.15,
+   "range_pct": 1.5,
+   "range_lo": 672.05,
+   "range_hi": 682.24,
+   "gap_fill": 0.824,
+   "agreement": 1,
    "groups": {
-    "asia": 3.4,
-    "europe": 6.2,
-    "futures": 3.6,
-    "cross": 5.9,
-    "yesterday": 5.5
+    "asia": 7.3,
+    "europe": 5.3,
+    "futures": 4.7,
+    "cross": 5.8,
+    "yesterday": 7.0
    },
    "yday": {
-    "cc_pct": 0.53,
-    "pos": 0.46
+    "cc_pct": -0.32,
+    "pos": 0.9
    },
    "hit": {
     "all": 0.727,
@@ -106,71 +106,59 @@
   }
  },
  "confidence": "Low",
- "confidence_why": "2 or fewer groups agree",
- "event_risk": "MEDIUM",
- "next_event": {
-  "time": "8:30 AM",
-  "ts": "2026-12-28T08:30:00-06:00",
-  "title": "President Trump Speaks",
-  "impact": "Medium"
- },
- "events": [
-  {
-   "time": "8:30 AM",
-   "ts": "2026-12-28T08:30:00-06:00",
-   "title": "President Trump Speaks",
-   "impact": "Medium"
-  }
- ],
+ "confidence_why": "no group agrees",
+ "event_risk": "NONE",
+ "next_event": null,
+ "events": [],
  "tiles": [
   {
    "key": "asia",
    "name": "Asia (closed)",
    "dot": "closed",
-   "detail": "Nikkei -0.5%, Hang Seng -1.4%, Shanghai -0.1%, KOSPI -2.0%",
+   "detail": "Nikkei +1.3%, Hang Seng +0.5%, Shanghai +0.2%, KOSPI +1.9%",
    "ratings": {
-    "SPY": 3.4,
-    "QQQ": 3.4
+    "SPY": 7.3,
+    "QQQ": 7.3
    }
   },
   {
    "key": "europe",
    "name": "Europe",
    "dot": "live",
-   "detail": "DAX +0.2%, Euro Stoxx 50 +0.3%, FTSE +0.4%, CAC +0.1%",
+   "detail": "DAX +0.1%, Euro Stoxx 50 +0.1%, FTSE -0.1%, CAC -0.0%",
    "ratings": {
-    "SPY": 6.2,
-    "QQQ": 6.2
+    "SPY": 5.3,
+    "QQQ": 5.3
    }
   },
   {
    "key": "futures",
    "name": "US futures",
    "dot": "live",
-   "detail": "ES -0.40%, NQ -0.63%, RTY -0.31% vs the Dec 24 close",
+   "detail": "ES -0.06%, NQ -0.23%, RTY -0.20% vs the Dec 28 close",
    "ratings": {
-    "SPY": 3.7,
-    "QQQ": 3.6
+    "SPY": 5.1,
+    "QQQ": 4.7
    }
   },
   {
    "key": "cross",
    "name": "Cross-asset",
    "dot": "live",
-   "detail": "VIX +13.8%, Dollar +0.3%, 10-yr note +0.1%, Oil +0.1%, Gold -1.0%, Bitcoin -0.0%",
+   "detail": "VIX +1.5%, Dollar -0.1%, 10-yr note -0.2%, Oil -0.4%, Gold -0.2%, Bitcoin -0.6%",
    "ratings": {
-    "SPY": 5.9,
-    "QQQ": 5.9
+    "SPY": 5.8,
+    "QQQ": 5.8
    }
   },
   {
    "key": "yesterday",
    "name": "Yesterday",
    "dot": "closed",
-   "detail": "SPY +0.79%, QQQ +0.53%; SPY closed at 94% of its range",
+   "detail": "SPY -0.22%, QQQ -0.32%; SPY closed at 88% of its range",
    "ratings": {
-    "SPY": 8.4,
-    "QQQ": 5.5
+    "SPY": 6.9,
+    "QQQ": 7.0
    }
   },
   {
@@ -178,54 +166,54 @@
    "name": "Headlines (B)",
    "dot": "live",
    "ratings": {
-    "SPY": 2.2,
-    "QQQ": 2.2
+    "SPY": 4.3,
+    "QQQ": 4.3
    },
-   "detail": "43 headlines \u00b7 10 positive, 21 negative \u00b7 themes: Tech and AI, Trade and tariffs, Geopolitics",
+   "detail": "42 headlines \u00b7 16 positive, 15 negative \u00b7 themes: Tech and AI, Fed and rates, Trade and tariffs",
    "in_score": false
   },
   {
    "key": "calendar",
    "name": "Event calendar (C)",
    "dot": "live",
-   "risk": "MEDIUM",
-   "detail": "President Trump Speaks at 8:30 AM CT",
+   "risk": "NONE",
+   "detail": "No medium or high-impact US releases today",
    "in_score": false
   }
  ],
  "news": {
-  "n": 43,
-  "pos": 10,
-  "neg": 21,
-  "net": -0.138,
-  "rating": 2.2,
+  "n": 42,
+  "pos": 16,
+  "neg": 15,
+  "net": -0.04,
+  "rating": 4.3,
   "themes": [
    "Tech and AI",
-   "Trade and tariffs",
-   "Geopolitics"
+   "Fed and rates",
+   "Trade and tariffs"
   ],
   "feeds": 6
  },
- "vix": 16.87,
+ "vix": 15.69,
  "raw": {
-  "^GDAXI": 0.229,
-  "^STOXX50E": 0.322,
-  "^FTSE": 0.368,
-  "^FCHI": 0.089,
-  "^VIX": 13.833,
-  "DX-Y.NYB": 0.311,
-  "JPY=X": 0.403,
-  "CL=F": 0.112,
-  "GC=F": -1.02,
-  "BTC-USD": -0.018,
-  "ZN=F": 0.059,
-  "ES=F": -0.404,
-  "NQ=F": -0.625,
-  "RTY=F": -0.305,
-  "^N225": -0.494,
-  "^HSI": -1.383,
-  "000001.SS": -0.114,
-  "^KS11": -2.046
+  "^GDAXI": 0.072,
+  "^STOXX50E": 0.109,
+  "^FTSE": -0.094,
+  "^FCHI": -0.005,
+  "^VIX": 1.488,
+  "DX-Y.NYB": -0.087,
+  "JPY=X": -0.014,
+  "CL=F": -0.399,
+  "GC=F": -0.202,
+  "BTC-USD": -0.642,
+  "ZN=F": -0.177,
+  "ES=F": -0.057,
+  "NQ=F": -0.235,
+  "RTY=F": -0.195,
+  "^N225": 1.349,
+  "^HSI": 0.503,
+  "000001.SS": 0.249,
+  "^KS11": 1.933
  },
  "frozen": true,
  "frozen_label": "Call frozen at the open"
