@@ -1,6 +1,6 @@
 {
- "asof": "2026-12-29T09:15-06:00",
- "asof_label": "9:15 AM CT",
+ "asof": "2026-12-29T09:30-06:00",
+ "asof_label": "9:30 AM CT",
  "calendar": {
   "days": [
    {
@@ -68,24 +68,24 @@
       "ts": "2026-12-29T09:30:00-06:00",
       "event": "Dallas Fed Services Index",
       "impact": "Medium",
-      "actual": "",
+      "actual": "-3.5",
       "consensus": "",
       "previous": "-2.1",
       "tone": null,
       "surprise": null,
-      "released": false
+      "released": true
      },
      {
       "time": "9:30 AM",
       "ts": "2026-12-29T09:30:00-06:00",
       "event": "Dallas Fed Services Revenues Index",
       "impact": "Medium",
-      "actual": "",
+      "actual": "3.0",
       "consensus": "",
       "previous": "4.5",
       "tone": null,
       "surprise": null,
-      "released": false
+      "released": true
      }
     ]
    },
@@ -317,51 +317,77 @@
  },
  "news": [
   {
-   "title": "Treasury yields rise, leaving 10-year yield above 5%, as investors look ahead to Fed minutes",
-   "url": "https://www.cnbc.com/2026/12/29/treasury-yields-holiday-week.html",
-   "source": "CNBC",
-   "time": "8:52 AM",
-   "age_min": 23,
-   "topic": "Fed and rates",
+   "title": "Stock Market Today: Treasury Yields Rise, Stocks Slip",
+   "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-29-2026",
+   "source": "WSJ",
+   "time": "9:21 AM",
+   "age_min": 9,
+   "topic": "Bonds and yields",
    "tone": "bullish",
    "outlets": [
     "CNBC",
-    "MarketWatch",
     "WSJ"
    ],
-   "score": 6.44
+   "score": 3.81
   },
   {
    "title": "Stocks Churn, Bonds Fall in Run-Up to Fed Minutes: Markets Wrap",
    "url": "https://www.bloomberg.com/news/articles/2026-12-28/stock-market-today-dow-s-p-live-updates",
    "source": "Bloomberg",
    "time": "8:42 AM",
-   "age_min": 33,
+   "age_min": 48,
    "topic": "Fed and rates",
    "tone": "bearish",
    "outlets": [
     "Bloomberg"
    ],
-   "score": 3.87
+   "score": 3.75
   },
   {
    "title": "Gold could bottom well before the Fed stops raising rates \u2014 if it hasn\u2019t already",
    "url": "https://www.marketwatch.com/story/gold-could-bottom-well-before-the-fed-stops-raising-rates-if-it-hasnt-already-b78d6126?mod=mw_rss_topstories",
    "source": "MarketWatch",
    "time": "8:41 AM",
-   "age_min": 34,
+   "age_min": 49,
    "topic": "Fed and rates",
    "tone": "neutral",
    "outlets": [
     "MarketWatch"
    ],
-   "score": 3.46
+   "score": 3.35
   },
   {
-   "title": "Dow industrials eke out a gain as investors weigh a rise in bond yields and a fresh decline in chip stocks",
+   "title": "Wall St opens lower as AI trade worries, rising yields hurt risk appetite",
+   "url": "https://www.reuters.com/business/us-stock-futures-slip-ai-trade-cuba-jitters-persist-yields-jump-2026-12-29/",
+   "source": "Reuters",
+   "time": "9:16 AM",
+   "age_min": 14,
+   "topic": "Bonds and yields",
+   "tone": "bearish",
+   "outlets": [
+    "Reuters"
+   ],
+   "score": 3.07
+  },
+  {
+   "title": "US Stocks Open Lower Amid AI Chip Tension, US Strikes on Cuba",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-29/us-stock-futures-dip-amid-ai-chip-tension-us-strikes-on-cuba",
+   "source": "Bloomberg",
+   "time": "9:17 AM",
+   "age_min": 13,
+   "topic": "Market moves",
+   "tone": "bearish",
+   "outlets": [
+    "Bloomberg",
+    "WSJ"
+   ],
+   "score": 3.02
+  },
+  {
+   "title": "Dow gain evaporates as investors weigh a rise in bond yields and a fresh decline in chip stocks",
    "url": "https://www.marketwatch.com/livecoverage/stock-market-today-dow-sp500-nasdaq-mixed-cautious-tech-rally-bond-yiields-jump",
    "source": "MarketWatch",
-   "time": "9:11 AM",
+   "time": "9:26 AM",
    "age_min": 4,
    "topic": "Bonds and yields",
    "tone": "bullish",
@@ -375,81 +401,54 @@
    "url": "https://www.bloomberg.com/news/articles/2026-12-29/oil-s-slide-pushes-some-russian-crude-prices-below-50-a-barrel",
    "source": "Bloomberg",
    "time": "5:57 AM",
-   "age_min": 198,
+   "age_min": 213,
    "topic": "Geopolitics",
    "tone": "bearish",
    "outlets": [
     "Bloomberg",
     "Reuters"
    ],
-   "score": 2.74
+   "score": 2.66
   },
   {
    "title": "Restaurant Franchise Owners Are Going Bankrupt Thanks to Inflation, Debt Costs",
    "url": "https://www.bloomberg.com/news/articles/2026-12-29/subway-wendy-s-outback-steakhouse-franchisees-file-for-bankruptcy-in-2026",
    "source": "Bloomberg",
    "time": "5:30 AM",
-   "age_min": 225,
+   "age_min": 240,
    "topic": "Inflation",
    "tone": "bearish",
    "outlets": [
     "Bloomberg"
    ],
-   "score": 2.74
+   "score": 2.66
   },
   {
-   "title": "US Stock Futures Dip Amid AI Chip Tension, US Strikes on Cuba",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-29/us-stock-futures-dip-amid-ai-chip-tension-us-strikes-on-cuba",
-   "source": "Bloomberg",
-   "time": "7:52 AM",
-   "age_min": 83,
-   "topic": "Market moves",
-   "tone": "bearish",
+   "title": "Tentative start for stocks as investors warily eye Treasury yields \u2014 follow live",
+   "url": "https://www.marketwatch.com/bulletins/redirect/go?g=b932ded4-f3f0-4b5b-a04c-6a3d936c9dd9&mod=mw_rss_bulletins",
+   "source": "MarketWatch",
+   "time": "8:36 AM",
+   "age_min": 54,
+   "topic": "Bonds and yields",
+   "tone": "bullish",
    "outlets": [
-    "Bloomberg",
-    "Reuters"
+    "MarketWatch"
    ],
-   "score": 2.54
+   "score": 2.25
   },
   {
    "title": "Technology Sector Could Rebound in Early 2027 Amid Strong Earnings Growth Expectations, D.A. Davidson Says",
    "url": "https://finance.yahoo.com/technology/articles/technology-sector-could-rebound-early-150510625.html?.tsrc=rss",
    "source": "Yahoo Finance",
    "time": "9:05 AM",
-   "age_min": 10,
+   "age_min": 25,
    "topic": "Megacap earnings",
    "tone": "bullish",
    "outlets": [
     "Yahoo Finance"
    ],
-   "score": 2.31
-  },
-  {
-   "title": "Google Hacked Over Christmas: Attacker Walks Off With Gemini 4 Code Using An Employee Credential",
-   "url": "https://www.zerohedge.com/technology/google-hacked-over-christmas-attacker-walks-gemini-4-code-using-employee-credential",
-   "source": "ZeroHedge",
-   "time": "9:10 AM",
-   "age_min": 5,
-   "topic": "Megacap earnings",
-   "tone": "bearish",
-   "outlets": [
-    "ZeroHedge"
-   ],
-   "score": 2.11
-  },
-  {
-   "title": "Treasury and European Bond Yields Climb Due to Geopolitical Concerns",
-   "url": "https://www.wsj.com/finance/investing/treasury-and-european-bond-yields-climb-due-to-geopolitical-concerns-16b3a5d9?mod=rss_markets_main",
-   "source": "WSJ",
-   "time": "7:07 AM",
-   "age_min": 128,
-   "topic": "Bonds and yields",
-   "tone": "bullish",
-   "outlets": [
-    "WSJ"
-   ],
-   "score": 2.09
+   "score": 2.23
   }
  ],
- "news_pool": 199
+ "news_pool": 198
 }
