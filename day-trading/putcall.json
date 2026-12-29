@@ -1,30 +1,25 @@
 {
  "cboe": {
-  "date": "2026-12-24",
+  "date": "2026-12-28",
   "ratios": {
-   "total": 0.61,
-   "equity": 0.44,
-   "index": 0.74,
-   "etp": 0.58,
-   "spx": 0.82
+   "total": 0.85,
+   "equity": 0.62,
+   "index": 0.95,
+   "etp": 0.96,
+   "spx": 0.93
   },
   "avg20": {
-   "total": 0.88,
-   "equity": 0.592,
-   "etp": 1.011
+   "total": 0.862,
+   "equity": 0.582,
+   "etp": 0.974
   },
   "ratings": {
-   "total": 6.2,
-   "equity": 6.9,
-   "etp": 8.1
+   "total": 5.8,
+   "equity": 5.5,
+   "etp": 5.8
   }
  },
  "cboe_hist": [
-  {
-   "date": "2026-11-27",
-   "etp": 0.81,
-   "equity": 0.58
-  },
   {
    "date": "2026-11-30",
    "etp": 1.02,
@@ -119,6 +114,11 @@
    "date": "2026-12-24",
    "etp": 0.58,
    "equity": 0.44
+  },
+  {
+   "date": "2026-12-28",
+   "etp": 0.96,
+   "equity": 0.62
   }
  ],
  "zones": {
@@ -127,19 +127,19 @@
   "etp_p50": 1.1
  },
  "oi": {
-  "asof": "2026-12-28T06:00-06:00",
+  "asof": "2026-12-29T06:00-06:00",
   "weeks": [
    {
     "week": "2027-01-01",
     "label": "Dec 31",
     "monthly": false,
     "quarterly": false,
-    "n_exp": 4,
-    "calls": 1398134.0,
-    "puts": 1419029.0,
-    "ratio": 1.015,
-    "norm": 0.855,
-    "lean": -0.188
+    "n_exp": 3,
+    "calls": 1364957.0,
+    "puts": 1420278.0,
+    "ratio": 1.041,
+    "norm": 0.879,
+    "lean": -0.184
    },
    {
     "week": "2027-01-08",
@@ -147,11 +147,11 @@
     "monthly": false,
     "quarterly": false,
     "n_exp": 5,
-    "calls": 645426.0,
-    "puts": 264709.0,
-    "ratio": 0.41,
-    "norm": 0.855,
-    "lean": 0.52
+    "calls": 689490.0,
+    "puts": 334294.0,
+    "ratio": 0.485,
+    "norm": 0.879,
+    "lean": 0.448
    },
    {
     "week": "2027-01-15",
@@ -159,11 +159,11 @@
     "monthly": true,
     "quarterly": false,
     "n_exp": 1,
-    "calls": 1036528.0,
-    "puts": 2074505.0,
-    "ratio": 2.001,
-    "norm": 2.239,
-    "lean": 0.106
+    "calls": 1046880.0,
+    "puts": 2083204.0,
+    "ratio": 1.99,
+    "norm": 2.227,
+    "lean": 0.107
    },
    {
     "week": "2027-01-22",
@@ -171,11 +171,11 @@
     "monthly": false,
     "quarterly": false,
     "n_exp": 1,
-    "calls": 209401.0,
-    "puts": 90766.0,
-    "ratio": 0.433,
-    "norm": 0.855,
-    "lean": 0.493
+    "calls": 216763.0,
+    "puts": 94269.0,
+    "ratio": 0.435,
+    "norm": 0.879,
+    "lean": 0.505
    },
    {
     "week": "2027-01-29",
@@ -183,11 +183,11 @@
     "monthly": false,
     "quarterly": false,
     "n_exp": 1,
-    "calls": 221706.0,
-    "puts": 258185.0,
-    "ratio": 1.165,
-    "norm": 0.855,
-    "lean": -0.363
+    "calls": 230210.0,
+    "puts": 283669.0,
+    "ratio": 1.232,
+    "norm": 0.879,
+    "lean": -0.401
    },
    {
     "week": "2027-02-05",
@@ -195,11 +195,11 @@
     "monthly": false,
     "quarterly": false,
     "n_exp": 1,
-    "calls": 946.0,
-    "puts": 699.0,
-    "ratio": 0.739,
-    "norm": 0.855,
-    "lean": 0.135
+    "calls": 7458.0,
+    "puts": 2869.0,
+    "ratio": 0.385,
+    "norm": 0.879,
+    "lean": 0.562
    },
    {
     "week": "2027-02-12",
@@ -210,7 +210,7 @@
     "calls": 0,
     "puts": 0,
     "ratio": null,
-    "norm": 0.855,
+    "norm": 0.879,
     "lean": null
    },
    {
@@ -219,11 +219,11 @@
     "monthly": true,
     "quarterly": false,
     "n_exp": 1,
-    "calls": 199030.0,
-    "puts": 963734.0,
-    "ratio": 4.842,
-    "norm": 2.239,
-    "lean": -1.163
+    "calls": 205445.0,
+    "puts": 981647.0,
+    "ratio": 4.778,
+    "norm": 2.227,
+    "lean": -1.145
    },
    {
     "week": "2027-02-26",
@@ -231,11 +231,11 @@
     "monthly": false,
     "quarterly": false,
     "n_exp": 1,
-    "calls": 161104.0,
-    "puts": 178077.0,
-    "ratio": 1.105,
-    "norm": 0.855,
-    "lean": -0.293
+    "calls": 164585.0,
+    "puts": 180445.0,
+    "ratio": 1.096,
+    "norm": 0.879,
+    "lean": -0.247
    },
    {
     "week": "2027-03-05",
@@ -246,7 +246,7 @@
     "calls": 0,
     "puts": 0,
     "ratio": null,
-    "norm": 0.855,
+    "norm": 0.879,
     "lean": null
    },
    {
@@ -258,7 +258,7 @@
     "calls": 0,
     "puts": 0,
     "ratio": null,
-    "norm": 0.855,
+    "norm": 0.879,
     "lean": null
    },
    {
@@ -267,11 +267,11 @@
     "monthly": true,
     "quarterly": true,
     "n_exp": 1,
-    "calls": 569259.0,
-    "puts": 1274905.0,
-    "ratio": 2.24,
-    "norm": 2.239,
-    "lean": -0.001
+    "calls": 577254.0,
+    "puts": 1279596.0,
+    "ratio": 2.217,
+    "norm": 2.227,
+    "lean": 0.005
    },
    {
     "week": "2027-03-26",
@@ -282,7 +282,7 @@
     "calls": 0,
     "puts": 0,
     "ratio": null,
-    "norm": 0.855,
+    "norm": 0.879,
     "lean": null
    },
    {
@@ -291,11 +291,11 @@
     "monthly": false,
     "quarterly": false,
     "n_exp": 1,
-    "calls": 131279.0,
-    "puts": 135857.0,
-    "ratio": 1.035,
-    "norm": 0.855,
-    "lean": -0.211
+    "calls": 133757.0,
+    "puts": 136684.0,
+    "ratio": 1.022,
+    "norm": 0.879,
+    "lean": -0.162
    },
    {
     "week": "2027-04-09",
@@ -306,7 +306,7 @@
     "calls": 0,
     "puts": 0,
     "ratio": null,
-    "norm": 0.855,
+    "norm": 0.879,
     "lean": null
    },
    {
@@ -315,11 +315,11 @@
     "monthly": true,
     "quarterly": false,
     "n_exp": 1,
-    "calls": 113989.0,
-    "puts": 444788.0,
-    "ratio": 3.902,
-    "norm": 2.239,
-    "lean": -0.743
+    "calls": 116288.0,
+    "puts": 445701.0,
+    "ratio": 3.833,
+    "norm": 2.227,
+    "lean": -0.721
    },
    {
     "week": "2027-04-23",
@@ -330,7 +330,7 @@
     "calls": 0,
     "puts": 0,
     "ratio": null,
-    "norm": 0.855,
+    "norm": 0.879,
     "lean": null
    },
    {
@@ -339,11 +339,11 @@
     "monthly": false,
     "quarterly": false,
     "n_exp": 1,
-    "calls": 41899.0,
-    "puts": 42006.0,
-    "ratio": 1.003,
-    "norm": 0.855,
-    "lean": -0.174
+    "calls": 42071.0,
+    "puts": 39937.0,
+    "ratio": 0.949,
+    "norm": 0.879,
+    "lean": -0.079
    },
    {
     "week": "2027-05-07",
@@ -354,7 +354,7 @@
     "calls": 0,
     "puts": 0,
     "ratio": null,
-    "norm": 0.855,
+    "norm": 0.879,
     "lean": null
    },
    {
@@ -366,7 +366,7 @@
     "calls": 0,
     "puts": 0,
     "ratio": null,
-    "norm": 0.855,
+    "norm": 0.879,
     "lean": null
    },
    {
@@ -375,11 +375,11 @@
     "monthly": true,
     "quarterly": false,
     "n_exp": 1,
-    "calls": 17758.0,
-    "puts": 24221.0,
-    "ratio": 1.364,
-    "norm": 2.239,
-    "lean": 0.391
+    "calls": 18178.0,
+    "puts": 24888.0,
+    "ratio": 1.369,
+    "norm": 2.227,
+    "lean": 0.385
    },
    {
     "week": "2027-05-28",
@@ -387,11 +387,11 @@
     "monthly": false,
     "quarterly": false,
     "n_exp": 1,
-    "calls": 29366.0,
-    "puts": 36938.0,
-    "ratio": 1.258,
-    "norm": 0.855,
-    "lean": -0.472
+    "calls": 29753.0,
+    "puts": 38671.0,
+    "ratio": 1.3,
+    "norm": 0.879,
+    "lean": -0.479
    },
    {
     "week": "2027-06-04",
@@ -402,7 +402,7 @@
     "calls": 0,
     "puts": 0,
     "ratio": null,
-    "norm": 0.855,
+    "norm": 0.879,
     "lean": null
    },
    {
@@ -414,7 +414,7 @@
     "calls": 0,
     "puts": 0,
     "ratio": null,
-    "norm": 0.855,
+    "norm": 0.879,
     "lean": null
    },
    {
@@ -423,11 +423,11 @@
     "monthly": true,
     "quarterly": true,
     "n_exp": 1,
-    "calls": 466842.0,
-    "puts": 598174.0,
-    "ratio": 1.281,
-    "norm": 2.239,
-    "lean": 0.428
+    "calls": 467620.0,
+    "puts": 601039.0,
+    "ratio": 1.285,
+    "norm": 2.227,
+    "lean": 0.423
    },
    {
     "week": "2027-06-25",
@@ -438,20 +438,20 @@
     "calls": 0,
     "puts": 0,
     "ratio": null,
-    "norm": 0.855,
+    "norm": 0.879,
     "lean": null
    }
   ],
-  "total_calls": 5242667.0,
-  "total_puts": 7806593.0,
-  "ratio": 1.489,
-  "norm_weekly": 0.855,
-  "norm_monthly": 2.239,
-  "norm_source": "provisional: average of the window itself until 60 days are logged (11/60)",
-  "lean": -0.096,
+  "total_calls": 5310709.0,
+  "total_puts": 7947191.0,
+  "ratio": 1.496,
+  "norm_weekly": 0.879,
+  "norm_monthly": 2.227,
+  "norm_source": "provisional: average of the window itself until 60 days are logged (12/60)",
+  "lean": -0.092,
   "rating": null,
-  "baseline_days": 11,
-  "put_heavy": 9,
+  "baseline_days": 12,
+  "put_heavy": 8,
   "with_exp": 15,
   "biggest": "Jan 15"
  },
