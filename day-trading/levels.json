@@ -1,6 +1,6 @@
 {
- "asof": "2026-12-30T04:05-06:00",
- "asof_label": "4:05 AM CT",
+ "asof": "2026-12-30T04:10-06:00",
+ "asof_label": "4:10 AM CT",
  "SPY": {
   "last": 736.57,
   "prev_close": 736.25,
@@ -69,58 +69,58 @@
   }
  },
  "QQQ": {
-  "last": 676.71,
+  "last": 676.64,
   "prev_close": 674.66,
-  "chg_pct": 0.3,
+  "chg_pct": 0.29,
   "levels": [
    {
     "key": "Yesterday high",
     "price": 679.33,
     "group": "prior",
-    "dist_pct": 0.39
+    "dist_pct": 0.4
    },
    {
     "key": "Overnight / premarket high",
     "price": 677.21,
     "group": "premarket",
-    "dist_pct": 0.07
+    "dist_pct": 0.08
    },
    {
     "key": "Premarket low",
     "price": 676.39,
     "group": "premarket",
-    "dist_pct": -0.05
+    "dist_pct": -0.04
    },
    {
     "key": "Yesterday close",
     "price": 674.66,
     "group": "prior",
-    "dist_pct": -0.3
+    "dist_pct": -0.29
    },
    {
     "key": "Overnight low",
     "price": 673.66,
     "group": "overnight",
-    "dist_pct": -0.45
+    "dist_pct": -0.44
    },
    {
     "key": "Yesterday low",
     "price": 673.29,
     "group": "prior",
-    "dist_pct": -0.5
+    "dist_pct": -0.49
    }
   ],
   "resistance": {
    "key": "Overnight / premarket high",
    "price": 677.21,
    "group": "premarket",
-   "dist_pct": 0.07
+   "dist_pct": 0.08
   },
   "support": {
    "key": "Premarket low",
    "price": 676.39,
    "group": "premarket",
-   "dist_pct": -0.05
+   "dist_pct": -0.04
   },
   "in_session": false,
   "implied": {
@@ -129,8 +129,8 @@
    "strike": 677.0,
    "straddle": 5.0,
    "move_pct": 0.74,
-   "low": 671.71,
-   "high": 681.71,
+   "low": 671.64,
+   "high": 681.64,
    "quotes": "last quotes from the prior session",
    "model_range_pct": 1.41
   }
@@ -138,15 +138,15 @@
  "vix_term": {
   "vix9d": 13.08,
   "vix9d_prev": 13.37,
-  "vix": 15.66,
+  "vix": 15.64,
   "vix_prev": 15.55,
   "vix3m": 18.45,
   "vix3m_prev": 18.25,
   "vix6m": 20.96,
   "vix6m_prev": 20.95,
-  "ratio_3m": 0.849,
-  "ratio_9d": 0.835,
-  "rating": 7.6,
+  "ratio_3m": 0.848,
+  "ratio_9d": 0.836,
+  "rating": 7.7,
   "state": "Contango: calm"
  },
  "megacaps": {
@@ -154,50 +154,50 @@
    {
     "sym": "AVGO",
     "name": "Broadcom",
-    "last": 401.75,
-    "chg_pct": 0.95,
+    "last": 401.8,
+    "chg_pct": 0.96,
     "spy_pts": 0.027,
-    "qqq_pts": 0.047
+    "qqq_pts": 0.048
    },
    {
     "sym": "META",
     "name": "Meta",
-    "last": 717.52,
-    "chg_pct": -0.63,
-    "spy_pts": -0.018,
-    "qqq_pts": -0.023
+    "last": 718.05,
+    "chg_pct": -0.56,
+    "spy_pts": -0.016,
+    "qqq_pts": -0.02
    },
    {
     "sym": "GOOGL",
     "name": "Alphabet",
-    "last": 284.38,
-    "chg_pct": -0.41,
-    "spy_pts": -0.017,
-    "qqq_pts": -0.027
+    "last": 284.46,
+    "chg_pct": -0.38,
+    "spy_pts": -0.016,
+    "qqq_pts": -0.025
    },
    {
     "sym": "TSLA",
     "name": "Tesla",
-    "last": 385.29,
-    "chg_pct": 0.27,
-    "spy_pts": 0.005,
+    "last": 385.3,
+    "chg_pct": 0.28,
+    "spy_pts": 0.006,
     "qqq_pts": 0.009
    },
    {
     "sym": "AAPL",
     "name": "Apple",
-    "last": 342.8,
-    "chg_pct": -0.18,
+    "last": 342.83,
+    "chg_pct": -0.17,
     "spy_pts": -0.011,
-    "qqq_pts": -0.015
+    "qqq_pts": -0.014
    },
    {
     "sym": "NVDA",
     "name": "Nvidia",
-    "last": 140.29,
-    "chg_pct": 0.13,
-    "spy_pts": 0.01,
-    "qqq_pts": 0.012
+    "last": 140.33,
+    "chg_pct": 0.16,
+    "spy_pts": 0.012,
+    "qqq_pts": 0.015
    },
    {
     "sym": "MSFT",
@@ -216,8 +216,8 @@
     "qqq_pts": -0.003
    }
   ],
-  "spy_contrib": -0.0,
-  "qqq_contrib": 0.01,
+  "spy_contrib": 0.01,
+  "qqq_contrib": 0.02,
   "w_spy": 36.1,
   "w_qqq": 49.9
  }
