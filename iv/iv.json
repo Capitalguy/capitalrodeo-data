@@ -1,18 +1,18 @@
 {
- "session": "close",
- "session_label": "Closing snapshot",
- "asof": "2026-12-29T15:15-06:00",
- "asof_label": "3:15 PM CT",
+ "session": "pre",
+ "session_label": "Premarket \u00b7 options open 8:30 AM CT",
+ "asof": "2026-12-30T03:00-06:00",
+ "asof_label": "3:00 AM CT",
  "session_date": "2026-12-29",
  "regime": {
   "head": "Normal \u00b7 options fairly priced",
-  "text": "VIX at 15.5 is normal and the curve is in contango. The last month moved more than options now price (gauge 1), but the forecast expects 11.6 for next month, so options charge about 4 points more than expected movement (gauge 2). No strong edge either way."
+  "text": "VIX at 15.8 is normal and the curve is in contango. The last month moved more than options now price (gauge 1), but the forecast expects 11.8 for next month, so options charge about 4 points more than expected movement (gauge 2). No strong edge either way. Before the open ETF IVs are estimates; confirm after 8:45 AM CT."
  },
  "market": {
-  "vix": 15.51,
-  "vix_prev": 15.43,
-  "vix_rank": 6,
-  "vix_pctl": 18,
+  "vix": 15.8,
+  "vix_prev": 15.51,
+  "vix_rank": 7,
+  "vix_pctl": 21,
   "ratio": 0.842,
   "skew": 153.7,
   "vvix": 80.9,
@@ -22,18 +22,18 @@
   "vix_rank_band": "Low"
  },
  "gauges": {
-  "g1": -4.7,
+  "g1": -4.4,
   "g1_band": "Low",
   "g1_cuts": [
    2.6,
    5.6
   ],
   "hv20": 20.2,
-  "vix": 15.51,
-  "forecast": 11.6,
-  "g2": 3.9,
-  "g2_pctl": 40,
-  "g2_score": 4.6,
+  "vix": 15.8,
+  "forecast": 11.8,
+  "g2": 4.0,
+  "g2_pctl": 43,
+  "g2_score": 4.8,
   "g2_band": "Fair",
   "basis": "VIX"
  },
@@ -68,30 +68,30 @@
    "sym": "SPY",
    "name": "S&P 500",
    "src": "VIX",
-   "price": 736.27,
-   "iv": 12.8,
+   "price": 736.44,
+   "iv": 13.0,
    "iv90": 14.6,
    "hv": 20.2,
-   "tag": "close",
+   "tag": "est.",
    "curve": "Contango",
    "idx": 15.51,
-   "rank": 6,
-   "pctl": 18,
+   "rank": 7,
+   "pctl": 21,
    "rank_src": "VIX 1y",
-   "spread": -7.4,
+   "spread": -7.2,
    "g": {
-    "g1": -4.7,
+    "g1": -4.4,
     "g1_band": "Low",
     "g1_cuts": [
      2.6,
      5.6
     ],
     "hv20": 20.2,
-    "vix": 15.51,
-    "forecast": 11.6,
-    "g2": 3.9,
-    "g2_pctl": 40,
-    "g2_score": 4.6,
+    "vix": 15.8,
+    "forecast": 11.8,
+    "g2": 4.0,
+    "g2_pctl": 43,
+    "g2_score": 4.8,
     "g2_band": "Fair",
     "basis": "VIX"
    },
@@ -99,85 +99,85 @@
    "signal": "Neutral",
    "moves": {
     "d": [
-     5.94,
-     0.81
+     6.03,
+     0.82
     ],
     "w": [
-     13.27,
-     1.8
+     13.49,
+     1.83
     ],
     "m": [
-     27.21,
-     3.7
+     27.64,
+     3.75
     ]
    },
-   "week": 13.27
+   "week": 13.49
   },
   {
    "sym": "QQQ",
    "name": "Nasdaq-100",
    "src": "VXN",
-   "price": 674.72,
-   "iv": 18.7,
+   "price": 675.37,
+   "iv": 19.0,
    "iv90": 21.3,
    "hv": 27.9,
-   "tag": "close",
+   "tag": "est.",
    "curve": "Contango",
    "idx": 21.64,
-   "rank": 15,
-   "pctl": 21,
+   "rank": 14,
+   "pctl": 25,
    "rank_src": "VXN 1y",
-   "spread": -9.2,
+   "spread": -8.9,
    "g": {
-    "g1": -6.3,
+    "g1": -5.9,
     "g1_band": "Low",
     "g1_cuts": [
      1.4,
      5.8
     ],
     "hv20": 27.9,
-    "vix": 21.64,
-    "forecast": 17.5,
-    "g2": 4.2,
-    "g2_pctl": 53,
-    "g2_score": 5.8,
+    "vix": 22.04,
+    "forecast": 17.8,
+    "g2": 4.3,
+    "g2_pctl": 57,
+    "g2_score": 6.1,
     "g2_band": "Fair",
     "basis": "VXN"
    },
-   "rank_band": "Neutral",
+   "rank_band": "Low",
    "signal": "Neutral",
    "moves": {
     "d": [
-     7.95,
-     1.18
+     8.08,
+     1.2
     ],
     "w": [
-     17.77,
-     2.63
+     18.08,
+     2.68
     ],
     "m": [
-     36.42,
-     5.4
+     37.04,
+     5.48
     ]
    },
-   "week": 17.77
+   "week": 18.08
   },
   {
    "sym": "IWM",
    "name": "Russell 2000",
    "src": "option chain",
-   "price": 266.58,
-   "iv": 15.7,
+   "price": 266.69,
+   "iv": 16.0,
    "iv90": 17.6,
    "hv": 18.3,
-   "tag": "close",
+   "tag": "est.",
    "curve": "Contango",
    "rank": null,
    "pctl": null,
    "rank_src": "building history 8/60",
-   "spread": -2.7,
+   "spread": -2.3,
    "g": {
-    "g1": -2.7,
+    "g1": -2.3,
     "g1_band": "Low",
     "g1_cuts": [
      2.5,
@@ -190,25 +190,25 @@
    "signal": "Neutral",
    "moves": {
     "d": [
-     2.64,
-     0.99
+     2.69,
+     1.01
     ],
     "w": [
-     5.9,
-     2.21
+     6.01,
+     2.25
     ],
     "m": [
-     12.08,
-     4.53
+     12.32,
+     4.62
     ]
    },
-   "week": 5.9
+   "week": 6.01
   },
   {
    "sym": "TLT",
    "name": "20y+ Treasuries",
    "src": "VXTLT",
-   "price": 79.45,
+   "price": 79.42,
    "iv": 10.7,
    "iv90": 11.4,
    "hv": 10.9,
@@ -257,7 +257,7 @@
    "sym": "GLD",
    "name": "Gold",
    "src": "GVZ",
-   "price": 324.24,
+   "price": 324.74,
    "iv": 25.3,
    "iv90": 24.7,
    "hv": 24.7,
@@ -288,25 +288,25 @@
    "signal": "Sell premium",
    "moves": {
     "d": [
-     5.17,
+     5.18,
      1.59
     ],
     "w": [
-     11.56,
+     11.57,
      3.56
     ],
     "m": [
-     23.68,
+     23.72,
      7.3
     ]
    },
-   "week": 11.56
+   "week": 11.57
   },
   {
    "sym": "XLF",
    "name": "Financials",
    "src": "option chain",
-   "price": 55.97,
+   "price": 55.91,
    "iv": 15.0,
    "iv90": 16.2,
    "hv": 16.9,
@@ -714,5 +714,11 @@
    "exp": "2027-02-05",
    "method": "event"
   }
- ]
+ ],
+ "pre": {
+  "vix_now": 15.8,
+  "vix_close": 15.51,
+  "factor": 1.0187,
+  "spy_pre": 736.44
+ }
 }
