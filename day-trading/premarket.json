@@ -1,37 +1,37 @@
 {
- "asof": "2026-12-29T08:30-06:00",
- "asof_label": "8:30 AM CT",
- "session_date": "2026-12-29",
- "prior_session": "2026-12-28",
+ "asof": "2026-12-30T02:05-06:00",
+ "asof_label": "2:05 AM CT",
+ "session_date": "2026-12-30",
+ "prior_session": "2026-12-29",
  "instruments": {
   "SPY": {
    "rating": 5.5,
-   "raw_rating": 5.0,
-   "mood": 6.1,
+   "raw_rating": 5.7,
+   "mood": 5.5,
    "mood_label": "Neutral",
    "split": false,
    "pulled": true,
    "driver": "No clear lean: futures are flat",
    "label": "Neutral",
    "z": 0.0,
-   "prev_close": 738.58,
-   "exp_gap_pct": -0.06,
-   "exp_open": 738.17,
-   "range_pct": 1.05,
-   "range_lo": 734.31,
-   "range_hi": 742.03,
-   "gap_fill": 0.935,
+   "prev_close": 736.27,
+   "exp_gap_pct": 0.06,
+   "exp_open": 736.73,
+   "range_pct": 1.0,
+   "range_lo": 733.06,
+   "range_hi": 740.4,
+   "gap_fill": 0.924,
    "agreement": 0,
    "groups": {
-    "asia": 7.3,
-    "europe": 5.3,
-    "futures": 5.1,
-    "cross": 5.8,
-    "yesterday": 6.9
+    "asia": 6.6,
+    "europe": 5.6,
+    "futures": 5.6,
+    "cross": 5.7,
+    "yesterday": 4.2
    },
    "yday": {
-    "cc_pct": -0.22,
-    "pos": 0.88
+    "cc_pct": -0.31,
+    "pos": 0.42
    },
    "hit": {
     "all": 0.686,
@@ -55,33 +55,33 @@
    "confidence": "Neutral"
   },
   "QQQ": {
-   "rating": 5.0,
-   "raw_rating": 4.5,
-   "mood": 6.0,
+   "rating": 5.5,
+   "raw_rating": 6.3,
+   "mood": 5.4,
    "mood_label": "Neutral",
    "split": false,
    "pulled": true,
-   "driver": "No clear lean: the groups offset each other",
+   "driver": "No clear lean: futures are flat",
    "label": "Neutral",
-   "z": -0.14,
-   "prev_close": 678.67,
-   "exp_gap_pct": -0.22,
-   "exp_open": 677.15,
-   "range_pct": 1.5,
-   "range_lo": 672.05,
-   "range_hi": 682.24,
-   "gap_fill": 0.824,
-   "agreement": 1,
+   "z": 0.0,
+   "prev_close": 674.72,
+   "exp_gap_pct": 0.25,
+   "exp_open": 676.41,
+   "range_pct": 1.41,
+   "range_lo": 671.65,
+   "range_hi": 681.17,
+   "gap_fill": 0.635,
+   "agreement": 0,
    "groups": {
-    "asia": 7.3,
-    "europe": 5.3,
-    "futures": 4.7,
-    "cross": 5.8,
-    "yesterday": 7.0
+    "asia": 6.6,
+    "europe": 5.6,
+    "futures": 6.1,
+    "cross": 5.7,
+    "yesterday": 3.2
    },
    "yday": {
-    "cc_pct": -0.32,
-    "pos": 0.9
+    "cc_pct": -0.58,
+    "pos": 0.24
    },
    "hit": {
     "all": 0.727,
@@ -102,63 +102,75 @@
      ]
     }
    },
-   "confidence": "Low"
+   "confidence": "Neutral"
   }
  },
  "confidence": "Low",
- "confidence_why": "no group agrees",
- "event_risk": "NONE",
- "next_event": null,
- "events": [],
+ "confidence_why": "no group agrees \u00b7 data day",
+ "event_risk": "HIGH",
+ "next_event": {
+  "time": "1:00 PM",
+  "ts": "2026-12-30T13:00:00-06:00",
+  "title": "FOMC Meeting Minutes",
+  "impact": "High"
+ },
+ "events": [
+  {
+   "time": "1:00 PM",
+   "ts": "2026-12-30T13:00:00-06:00",
+   "title": "FOMC Meeting Minutes",
+   "impact": "High"
+  }
+ ],
  "tiles": [
   {
    "key": "asia",
    "name": "Asia (closed)",
    "dot": "closed",
-   "detail": "Nikkei +1.3%, Hang Seng +0.5%, Shanghai +0.2%, KOSPI +1.9%",
+   "detail": "Nikkei +0.5%, Hang Seng +1.0%, Shanghai +0.6%, KOSPI -1.2%",
    "ratings": {
-    "SPY": 7.3,
-    "QQQ": 7.3
+    "SPY": 6.6,
+    "QQQ": 6.6
    }
   },
   {
    "key": "europe",
    "name": "Europe",
    "dot": "live",
-   "detail": "DAX +0.1%, Euro Stoxx 50 +0.1%, FTSE -0.1%, CAC -0.0%",
+   "detail": "DAX +0.2%, Euro Stoxx 50 +0.2%, FTSE -0.0%, CAC +0.0%",
    "ratings": {
-    "SPY": 5.3,
-    "QQQ": 5.3
+    "SPY": 5.6,
+    "QQQ": 5.6
    }
   },
   {
    "key": "futures",
    "name": "US futures",
    "dot": "live",
-   "detail": "ES -0.06%, NQ -0.23%, RTY -0.20% vs the Dec 28 close",
+   "detail": "ES +0.07%, NQ +0.26%, RTY +0.01% vs the Dec 29 close",
    "ratings": {
-    "SPY": 5.1,
-    "QQQ": 4.7
+    "SPY": 5.6,
+    "QQQ": 6.1
    }
   },
   {
    "key": "cross",
    "name": "Cross-asset",
    "dot": "live",
-   "detail": "VIX +1.5%, Dollar -0.1%, 10-yr note -0.2%, Oil -0.4%, Gold -0.2%, Bitcoin -0.6%",
+   "detail": "VIX +0.3%, Dollar +0.0%, 10-yr note -0.1%, Oil -0.9%, Gold +0.5%, Bitcoin +1.2%",
    "ratings": {
-    "SPY": 5.8,
-    "QQQ": 5.8
+    "SPY": 5.7,
+    "QQQ": 5.7
    }
   },
   {
    "key": "yesterday",
    "name": "Yesterday",
    "dot": "closed",
-   "detail": "SPY -0.22%, QQQ -0.32%; SPY closed at 88% of its range",
+   "detail": "SPY -0.31%, QQQ -0.58%; SPY closed at 42% of its range",
    "ratings": {
-    "SPY": 6.9,
-    "QQQ": 7.0
+    "SPY": 4.2,
+    "QQQ": 3.2
    }
   },
   {
@@ -166,27 +178,27 @@
    "name": "Headlines (B)",
    "dot": "live",
    "ratings": {
-    "SPY": 4.3,
-    "QQQ": 4.3
+    "SPY": 4.8,
+    "QQQ": 4.8
    },
-   "detail": "42 headlines \u00b7 16 positive, 15 negative \u00b7 themes: Tech and AI, Fed and rates, Trade and tariffs",
+   "detail": "45 headlines \u00b7 15 positive, 15 negative \u00b7 themes: Tech and AI, Fed and rates, Trade and tariffs",
    "in_score": false
   },
   {
    "key": "calendar",
    "name": "Event calendar (C)",
    "dot": "live",
-   "risk": "NONE",
-   "detail": "No medium or high-impact US releases today",
+   "risk": "HIGH",
+   "detail": "FOMC Meeting Minutes at 1:00 PM CT",
    "in_score": false
   }
  ],
  "news": {
-  "n": 42,
-  "pos": 16,
+  "n": 45,
+  "pos": 15,
   "neg": 15,
-  "net": -0.04,
-  "rating": 4.3,
+  "net": -0.023,
+  "rating": 4.8,
   "themes": [
    "Tech and AI",
    "Fed and rates",
@@ -194,27 +206,26 @@
   ],
   "feeds": 6
  },
- "vix": 15.69,
+ "vix": 15.55,
  "raw": {
-  "^GDAXI": 0.072,
-  "^STOXX50E": 0.109,
-  "^FTSE": -0.094,
-  "^FCHI": -0.005,
-  "^VIX": 1.488,
-  "DX-Y.NYB": -0.087,
-  "JPY=X": -0.014,
-  "CL=F": -0.399,
-  "GC=F": -0.202,
-  "BTC-USD": -0.642,
-  "ZN=F": -0.177,
-  "ES=F": -0.057,
-  "NQ=F": -0.235,
-  "RTY=F": -0.195,
-  "^N225": 1.349,
-  "^HSI": 0.503,
-  "000001.SS": 0.249,
-  "^KS11": 1.933
+  "^GDAXI": 0.192,
+  "^STOXX50E": 0.185,
+  "^FTSE": -0.008,
+  "^FCHI": 0.027,
+  "^VIX": 0.323,
+  "DX-Y.NYB": 0.01,
+  "JPY=X": -0.154,
+  "CL=F": -0.889,
+  "GC=F": 0.453,
+  "BTC-USD": 1.161,
+  "ZN=F": -0.103,
+  "ES=F": 0.067,
+  "NQ=F": 0.261,
+  "RTY=F": 0.007,
+  "^N225": 0.501,
+  "^HSI": 1.003,
+  "000001.SS": 0.591,
+  "^KS11": -1.158
  },
- "frozen": true,
- "frozen_label": "Call frozen at the open"
+ "frozen": false
 }

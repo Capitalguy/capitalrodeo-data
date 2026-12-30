@@ -1,16 +1,8 @@
 {
- "asof": "2026-12-29T14:30-06:00",
- "asof_label": "2:30 PM CT",
+ "asof": "2026-12-30T02:05-06:00",
+ "asof_label": "2:05 AM CT",
  "calendar": {
   "days": [
-   {
-    "date": "2026-12-25",
-    "label": "Fri Dec 25",
-    "today": false,
-    "past": true,
-    "ok": true,
-    "events": []
-   },
    {
     "date": "2026-12-28",
     "label": "Mon Dec 28",
@@ -59,8 +51,8 @@
    {
     "date": "2026-12-29",
     "label": "Tue Dec 29",
-    "today": true,
-    "past": false,
+    "today": false,
+    "past": true,
     "ok": true,
     "events": [
      {
@@ -92,7 +84,7 @@
    {
     "date": "2026-12-30",
     "label": "Wed Dec 30",
-    "today": false,
+    "today": true,
     "past": false,
     "ok": true,
     "events": [
@@ -300,6 +292,51 @@
       "released": false
      }
     ]
+   },
+   {
+    "date": "2027-01-06",
+    "label": "Wed Jan 6",
+    "today": false,
+    "past": false,
+    "ok": true,
+    "events": [
+     {
+      "time": "7:15 AM",
+      "ts": "2027-01-06T07:15:00-06:00",
+      "event": "ADP Employment Change",
+      "impact": "Medium",
+      "actual": "",
+      "consensus": "",
+      "previous": "76K",
+      "tone": null,
+      "surprise": null,
+      "released": false
+     },
+     {
+      "time": "9:30 AM",
+      "ts": "2027-01-06T09:30:00-06:00",
+      "event": "EIA Crude Oil Imports Change",
+      "impact": "Medium",
+      "actual": "",
+      "consensus": "",
+      "previous": "",
+      "tone": null,
+      "surprise": null,
+      "released": false
+     },
+     {
+      "time": "9:30 AM",
+      "ts": "2027-01-06T09:30:00-06:00",
+      "event": "EIA Crude Oil Stocks Change",
+      "impact": "Medium",
+      "actual": "",
+      "consensus": "",
+      "previous": "",
+      "tone": null,
+      "surprise": null,
+      "released": false
+     }
+    ]
    }
   ],
   "next_high": {
@@ -317,139 +354,141 @@
  },
  "news": [
   {
-   "title": "Gold Futures Fall As Market Awaits Fed Minutes",
-   "url": "https://www.wsj.com/finance/commodities-futures/gold-rises-market-attention-turns-to-fed-minutes-599f0e2f?mod=rss_markets_main",
-   "source": "WSJ",
-   "time": "1:19 PM",
-   "age_min": 71,
-   "topic": "Fed and rates",
-   "tone": "neutral",
-   "outlets": [
-    "WSJ"
-   ],
-   "score": 3.51
-  },
-  {
-   "title": "Google says attacker stole code of Gemini AI models in cyber breach",
-   "url": "https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html",
+   "title": "Treasury yields edge higher ahead of Fed minutes, as traders weigh a January hike",
+   "url": "https://www.cnbc.com/2026/12/30/us-treasurys-bonds-yields.html",
    "source": "CNBC",
-   "time": "1:44 PM",
-   "age_min": 45,
-   "topic": "Megacap earnings",
-   "tone": "bearish",
-   "outlets": [
-    "CNBC",
-    "Fox Business"
-   ],
-   "score": 3.37
-  },
-  {
-   "title": "U.S. Stocks Slip as Treasury Yields Climb",
-   "url": "https://www.wsj.com/finance/stocks/nasdaq-futures-follow-asia-europe-higher-72318904?mod=rss_markets_main",
-   "source": "WSJ",
-   "time": "1:21 PM",
-   "age_min": 69,
-   "topic": "Bonds and yields",
+   "time": "1:49 AM",
+   "age_min": 15,
+   "topic": "Fed and rates",
    "tone": "bullish",
    "outlets": [
+    "CNBC",
+    "Reuters",
     "WSJ",
     "Yahoo Finance"
    ],
-   "score": 3.19
+   "score": 7.51
   },
   {
-   "title": "U.S. GDP could show no growth at the end of 2026 \u2014 but don\u2019t be fooled",
-   "url": "https://www.marketwatch.com/bulletins/redirect/go?g=3a6dfe6d-cea5-4728-868e-732e3cdeabf8&mod=mw_rss_bulletins",
-   "source": "MarketWatch",
-   "time": "1:10 PM",
-   "age_min": 80,
-   "topic": "Growth",
-   "tone": "bearish",
-   "outlets": [
-    "MarketWatch"
-   ],
-   "score": 2.93
-  },
-  {
-   "title": "US Stocks Dip on Google Breach as Bond Yields Rise: Markets Wrap",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-28/stock-market-today-dow-s-p-live-updates",
-   "source": "Bloomberg",
-   "time": "1:52 PM",
-   "age_min": 38,
-   "topic": "Bonds and yields",
-   "tone": "bullish",
-   "outlets": [
-    "Bloomberg"
-   ],
-   "score": 2.55
-  },
-  {
-   "title": "Opinion | Should Credit-Card Interest Rates Be Capped?",
-   "url": "https://www.wsj.com/opinion/should-credit-card-interest-rates-be-capped-1d27affe?mod=rss_markets_main",
-   "source": "WSJ",
-   "time": "10:07 AM",
-   "age_min": 263,
-   "topic": "Fed and rates",
-   "tone": "bullish",
-   "outlets": [
-    "WSJ"
-   ],
-   "score": 2.51
-  },
-  {
-   "title": "Wall St eases as AI worries, rising yields spur caution",
-   "url": "https://www.reuters.com/business/us-stock-futures-slip-ai-trade-cuba-jitters-persist-yields-jump-2026-12-29/",
+   "title": "Indian stocks set for muted start to New Year as earnings take focus",
+   "url": "https://www.reuters.com/world/india/indian-stocks-set-muted-start-new-year-earnings-take-focus-2026-12-30/",
    "source": "Reuters",
-   "time": "1:52 PM",
-   "age_min": 38,
-   "topic": "Bonds and yields",
+   "time": "1:32 AM",
+   "age_min": 33,
+   "topic": "Megacap earnings",
    "tone": "neutral",
    "outlets": [
     "Reuters"
    ],
-   "score": 2.48
+   "score": 2.43
   },
   {
-   "title": "Trump Eyes Renewed Iran Strikes During Israel Talks, As Big Question Mark Hangs Over Cuba",
-   "url": "https://www.zerohedge.com/geopolitical/trump-mulls-resumption-iran-strikes-meetings-israelis-question-mark-hangs-over-cuba",
-   "source": "ZeroHedge",
-   "time": "1:55 PM",
-   "age_min": 35,
-   "topic": "Geopolitics",
-   "tone": "bearish",
-   "outlets": [
-    "CNBC",
-    "ZeroHedge"
-   ],
-   "score": 2.46
-  },
-  {
-   "title": "S&P 500 Forms \u2018Death Cross\u2019 Signal as Stocks Slip on Cuba, Tech",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-29/us-stock-futures-dip-amid-ai-chip-tension-us-strikes-on-cuba",
-   "source": "Bloomberg",
-   "time": "1:57 PM",
-   "age_min": 33,
-   "topic": "Market moves",
+   "title": "Dow, S&P 500, Nasdaq Futures Recover Overnight Ahead Of Fed December Minutes \u2014 PANW, RBLX, AAPL, FTNT In Focus",
+   "url": "https://stocktwits.com/news-articles/markets/equity/dow-sp500-nasdaq-futures-today-cuba-iran-santa-rally-fed-minutes-year-enddow-sp500-nasdaq-futures-today-cuba-iran-santa-rally-fed-minutes-year-end/cNdyNLuRaf8?.tsrc=rss",
+   "source": "Stocktwits",
+   "time": "9:47 PM",
+   "age_min": 257,
+   "topic": "Fed and rates",
    "tone": "neutral",
    "outlets": [
-    "Bloomberg",
-    "MarketWatch"
+    "MarketWatch",
+    "Stocktwits"
    ],
-   "score": 2.46
+   "score": 2.13
   },
   {
-   "title": "Stocks falter for a second day as longer-dated Treasury yields rise",
-   "url": "https://www.cnbc.com/2026/12/28/stock-market-today-live-updates.html",
+   "title": "Oracle lines up to $15.7 billion from Broadcom for OpenAI chips, report says",
+   "url": "https://www.cnbc.com/2026/12/30/oracle-broadcom-financing-openai-chips.html",
    "source": "CNBC",
-   "time": "1:12 PM",
-   "age_min": 78,
-   "topic": "Bonds and yields",
-   "tone": "bullish",
+   "time": "12:23 AM",
+   "age_min": 102,
+   "topic": "Megacap earnings",
+   "tone": "neutral",
    "outlets": [
     "CNBC"
    ],
-   "score": 2.25
+   "score": 1.94
+  },
+  {
+   "title": "China's stock market is headed for its worst year since 2022. Here\u2019s what to expect in 2027",
+   "url": "https://www.cnbc.com/2026/12/30/china-stock-slump-ai-2027.html",
+   "source": "CNBC",
+   "time": "10:51 PM",
+   "age_min": 193,
+   "topic": "Trade and tariffs",
+   "tone": "bearish",
+   "outlets": [
+    "CNBC"
+   ],
+   "score": 1.85
+  },
+  {
+   "title": "China Curbs \u2018Cash-for-Clunkers\u2019 Subsidy, Showing Stimulus Limits",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-30/china-curbs-cash-for-clunkers-subsidy-showing-stimulus-limits",
+   "source": "Bloomberg",
+   "time": "11:12 PM",
+   "age_min": 173,
+   "topic": "Trade and tariffs",
+   "tone": "neutral",
+   "outlets": [
+    "Bloomberg"
+   ],
+   "score": 1.81
+  },
+  {
+   "title": "Asian bank cyberattacks led to $20 million in unauthorized transfers. Customers could face longer waits",
+   "url": "https://www.cnbc.com/2026/12/30/asia-bank-cyberattacks-transfer-delays.html",
+   "source": "CNBC",
+   "time": "1:50 AM",
+   "age_min": 14,
+   "topic": "Banks and credit",
+   "tone": "neutral",
+   "outlets": [
+    "CNBC"
+   ],
+   "score": 1.75
+  },
+  {
+   "title": "Jim Cramer Sees Weeks of \u2018Purgatory\u2019 for Stocks After Death Cross Hits S&P 500 and Dow",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/jim-cramer-sees-weeks-purgatory-033136820.html?.tsrc=rss",
+   "source": "Yahoo Finance",
+   "time": "9:31 PM",
+   "age_min": 273,
+   "topic": "Market moves",
+   "tone": "bearish",
+   "outlets": [
+    "Bloomberg",
+    "MarketWatch",
+    "Yahoo Finance"
+   ],
+   "score": 1.66
+  },
+  {
+   "title": "Prediction: $10,000 Invested in Nvidia Stock Will Be Worth This Much by the End of 2027",
+   "url": "https://www.fool.com/investing/2026/12/30/prediction-usd10-000-invested-in-nvidia-stock-will-be-worth-this-much-by-the-end-of-2027/?.tsrc=rss",
+   "source": "Motley Fool",
+   "time": "12:20 AM",
+   "age_min": 105,
+   "topic": "Megacap earnings",
+   "tone": "bullish",
+   "outlets": [
+    "Motley Fool"
+   ],
+   "score": 1.53
+  },
+  {
+   "title": "Stocks Edge Up as 2026 Nears End, Yen Advances: Markets Wrap",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-29/stock-market-today-dow-s-p-live-updates",
+   "source": "Bloomberg",
+   "time": "12:07 AM",
+   "age_min": 118,
+   "topic": "Market moves",
+   "tone": "neutral",
+   "outlets": [
+    "Bloomberg"
+   ],
+   "score": 1.52
   }
  ],
- "news_pool": 149
+ "news_pool": 192
 }
