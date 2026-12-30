@@ -1,6 +1,6 @@
 {
- "asof": "2026-12-30T12:45-06:00",
- "asof_label": "12:45 PM CT",
+ "asof": "2026-12-30T13:00-06:00",
+ "asof_label": "1:00 PM CT",
  "calendar": {
   "days": [
    {
@@ -340,13 +340,13 @@
    }
   ],
   "next_high": {
-   "time": "1:00 PM",
-   "ts": "2026-12-30T13:00:00-06:00",
-   "event": "FOMC Minutes",
+   "time": "7:30 AM",
+   "ts": "2026-12-31T07:30:00-06:00",
+   "event": "Continuing Jobless Claims",
    "impact": "High",
    "actual": "",
    "consensus": "",
-   "previous": "",
+   "previous": "1652K",
    "tone": null,
    "surprise": null,
    "released": false
@@ -358,7 +358,7 @@
    "url": "https://www.marketwatch.com/livecoverage/stock-market-today-nasdaq-up-dow-sp500-flat-tech-stronger-treasury-yield-up-fed-minutes",
    "source": "MarketWatch",
    "time": "12:04 PM",
-   "age_min": 41,
+   "age_min": 56,
    "topic": "Fed and rates",
    "tone": "bearish",
    "outlets": [
@@ -368,14 +368,27 @@
     "WSJ",
     "Yahoo Finance"
    ],
-   "score": 9.03
+   "score": 8.75
+  },
+  {
+   "title": "Minutes of the Federal Open Market Committee, December 8-9, 2026",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm",
+   "source": "Federal Reserve",
+   "time": "1:00 PM",
+   "age_min": 0,
+   "topic": "Fed and rates",
+   "tone": "neutral",
+   "outlets": [
+    "Federal Reserve"
+   ],
+   "score": 4.8
   },
   {
    "title": "The 10-year Treasury yield is on track to finish the year above 5% for the first time since 2001. Here\u2019s how stocks have typically performed.",
    "url": "https://www.marketwatch.com/story/the-10-year-treasury-yield-is-on-track-to-finish-the-year-above-5-for-the-first-time-since-2001-heres-how-stocks-have-typically-performed-827c3ae4?mod=mw_rss_topstories",
    "source": "MarketWatch",
    "time": "12:34 PM",
-   "age_min": 11,
+   "age_min": 26,
    "topic": "Bonds and yields",
    "tone": "bullish",
    "outlets": [
@@ -383,113 +396,99 @@
     "Bloomberg",
     "MarketWatch"
    ],
-   "score": 4.19
+   "score": 4.06
   },
   {
    "title": "Emerging market investor mood at 2-year low as Fed, AI fears mount, HSBC survey shows",
    "url": "https://www.reuters.com/markets/europe/emerging-market-investor-mood-2-year-low-fed-ai-fears-mount-hsbc-survey-shows-2026-12-30/",
    "source": "Reuters",
    "time": "9:44 AM",
-   "age_min": 181,
+   "age_min": 196,
    "topic": "Fed and rates",
    "tone": "bearish",
    "outlets": [
     "Reuters"
    ],
-   "score": 3.07
+   "score": 2.98
   },
   {
    "title": "How far is the Fed willing to go to smother inflation? Meeting minutes may offer more clues about the December vote \u2014 and the next one.",
    "url": "https://www.marketwatch.com/story/how-far-is-the-fed-willing-to-go-to-smother-inflation-meeting-minutes-may-offer-more-clues-about-the-december-vote-and-the-next-one-494a11a5?mod=mw_rss_topstories",
    "source": "MarketWatch",
    "time": "10:41 AM",
-   "age_min": 124,
+   "age_min": 139,
    "topic": "Fed and rates",
    "tone": "bearish",
    "outlets": [
     "MarketWatch"
    ],
-   "score": 3.07
+   "score": 2.98
+  },
+  {
+   "title": "FOMC Minutes Preview: Focus On Appetite For Another Hike",
+   "url": "https://www.zerohedge.com/markets/fomc-minutes-preview-focus-appetite-another-hike",
+   "source": "ZeroHedge",
+   "time": "12:52 PM",
+   "age_min": 8,
+   "topic": "Fed and rates",
+   "tone": "neutral",
+   "outlets": [
+    "ZeroHedge"
+   ],
+   "score": 2.65
   },
   {
    "title": "Fed Hike Expectations Hold U.S. Dollar Near 22-Month High",
    "url": "https://www.wsj.com/finance/currencies/bearish-bets-add-to-pressure-on-euro-195afec0?mod=rss_markets_main",
    "source": "WSJ",
    "time": "9:42 AM",
-   "age_min": 183,
+   "age_min": 198,
    "topic": "Fed and rates",
    "tone": "neutral",
    "outlets": [
     "WSJ"
    ],
-   "score": 2.66
+   "score": 2.58
   },
   {
    "title": "Treasury yields ease as market waits to learn what\u2019s been on Fed minds",
    "url": "https://www.marketwatch.com/bulletins/redirect/go?g=732cbe5f-2bd5-4d77-8ab9-17cb7495219b&mod=mw_rss_bulletins",
    "source": "MarketWatch",
    "time": "8:52 AM",
-   "age_min": 233,
+   "age_min": 248,
    "topic": "Fed and rates",
    "tone": "bullish",
    "outlets": [
     "MarketWatch"
    ],
-   "score": 2.5
-  },
-  {
-   "title": "Amazon and 4 Other Tech Giants Could Outspend the Rest of the S&P 500 and Still Disappoint Wall Street",
-   "url": "https://www.benzinga.com/markets/prediction-markets/26/12/64513545/big-tech-sp500-spending-2027?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral&.tsrc=rss",
-   "source": "Benzinga",
-   "time": "12:23 PM",
-   "age_min": 21,
-   "topic": "Megacap earnings",
-   "tone": "bearish",
-   "outlets": [
-    "Benzinga",
-    "Euronews"
-   ],
-   "score": 2.47
+   "score": 2.42
   },
   {
    "title": "Google says the Gemini hack was material. It hasn\u2019t said why",
    "url": "https://www.cnbc.com/2026/12/30/google-says-the-gemini-hack-was-material-it-hasnt-said-why.html",
    "source": "CNBC",
    "time": "12:24 PM",
-   "age_min": 21,
+   "age_min": 36,
    "topic": "Megacap earnings",
    "tone": "neutral",
    "outlets": [
     "CNBC"
    ],
-   "score": 2.3
+   "score": 2.23
   },
   {
    "title": "ICE Futures May Soon Be Used to Bet on Jobs, Inflation Data",
    "url": "https://www.bloomberg.com/news/articles/2026-12-30/ice-joins-race-with-kalshi-to-create-futures-tied-to-us-jobs-inflation-data",
    "source": "Bloomberg",
    "time": "8:16 AM",
-   "age_min": 269,
+   "age_min": 284,
    "topic": "Inflation",
    "tone": "neutral",
    "outlets": [
     "Bloomberg"
    ],
-   "score": 2.23
-  },
-  {
-   "title": "Stocks Tumble on Weakness in Technology Shares: Markets Wrap",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-29/stock-market-today-dow-s-p-live-updates",
-   "source": "Bloomberg",
-   "time": "12:37 PM",
-   "age_min": 8,
-   "topic": "Market moves",
-   "tone": "bearish",
-   "outlets": [
-    "Bloomberg"
-   ],
-   "score": 2.18
+   "score": 2.16
   }
  ],
- "news_pool": 156
+ "news_pool": 157
 }
