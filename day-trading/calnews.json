@@ -1,6 +1,6 @@
 {
- "asof": "2026-12-31T05:00-06:00",
- "asof_label": "5:00 AM CT",
+ "asof": "2026-12-31T05:15-06:00",
+ "asof_label": "5:15 AM CT",
  "calendar": {
   "days": [
    {
@@ -466,7 +466,7 @@
    "url": "https://www.marketwatch.com/livecoverage/stock-market-today-dow-sp500-nasdaq-down-hawkish-fed-bond-yields-up-oil-iran",
    "source": "MarketWatch",
    "time": "3:45 AM",
-   "age_min": 75,
+   "age_min": 90,
    "topic": "Fed and rates",
    "tone": "bearish",
    "outlets": [
@@ -474,14 +474,14 @@
     "MarketWatch",
     "WSJ"
    ],
-   "score": 5.9
+   "score": 5.72
   },
   {
    "title": "Oil prices jump 6% on report Trump is weighing major new strikes on Iran, heads for biggest annual gain in 5 years",
    "url": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html",
    "source": "CNBC",
    "time": "4:34 AM",
-   "age_min": 25,
+   "age_min": 40,
    "topic": "Geopolitics",
    "tone": "bullish",
    "outlets": [
@@ -490,27 +490,40 @@
     "MarketWatch",
     "WSJ"
    ],
-   "score": 4.9
+   "score": 4.75
+  },
+  {
+   "title": "6 predictions for 2027: Volatility, Fed woes, OpenAI booming, and more",
+   "url": "https://finance.yahoo.com/technology/article/6-predictions-for-2027-volatility-fed-woes-openai-booming-and-more-110000659.html?.tsrc=rss",
+   "source": "Yahoo Finance",
+   "time": "5:00 AM",
+   "age_min": 15,
+   "topic": "Fed and rates",
+   "tone": "bearish",
+   "outlets": [
+    "Yahoo Finance"
+   ],
+   "score": 3.23
   },
   {
    "title": "The Bond Market Is Sending a Strong Signal the Fed Is Behind the Curve",
    "url": "https://mishtalk.com/economics/the-bond-market-is-sending-a-strong-signal-the-fed-is-behind-the-curve/",
    "source": "Mishtalk",
    "time": "4:00 AM",
-   "age_min": 60,
+   "age_min": 75,
    "topic": "Fed and rates",
    "tone": "bullish",
    "outlets": [
     "Mishtalk"
    ],
-   "score": 2.69
+   "score": 2.6
   },
   {
    "title": "These 2 S&P 500 ETFs Could Be Better Buys Than VOO Heading Into 2027",
    "url": "https://247wallst.com/investing/etf/2026/12/31/these-2-sp-500-etfs-could-be-better-buys-than-voo-heading-into-2027/?.tsrc=rss",
    "source": "247wallst",
    "time": "4:27 AM",
-   "age_min": 32,
+   "age_min": 47,
    "topic": "Market moves",
    "tone": "bullish",
    "outlets": [
@@ -518,88 +531,72 @@
     "Motley Fool",
     "Stocktwits"
    ],
-   "score": 2.38
+   "score": 2.31
   },
   {
    "title": "Copper prices are surging. Here are the winners and losers from Trump\u2019s latest tariff action.",
    "url": "https://www.marketwatch.com/story/copper-prices-are-surging-here-are-the-winners-and-losers-from-trumps-latest-tariff-action-0bbc7af1?mod=mw_rss_topstories",
    "source": "MarketWatch",
    "time": "3:59 AM",
-   "age_min": 61,
+   "age_min": 76,
    "topic": "Trade and tariffs",
    "tone": "bearish",
    "outlets": [
     "MarketWatch"
    ],
-   "score": 2.26
+   "score": 2.19
+  },
+  {
+   "title": "Nvidia loses its No. 1 title. Is it the next IBM, Microsoft, GE, or Apple?",
+   "url": "https://finance.yahoo.com/markets/article/nvidia-lost-the-stock-market-crown-history-says-that-usually-ends-in-a-rebound-chart-of-the-day-110000278.html",
+   "source": "Yahoo Finance",
+   "time": "5:08 AM",
+   "age_min": 7,
+   "topic": "Megacap earnings",
+   "tone": "bearish",
+   "outlets": [
+    "Yahoo Finance"
+   ],
+   "score": 2.13
   },
   {
    "title": "Treasury, Gilt Yields Jump in Shortened Trading Day",
    "url": "https://www.wsj.com/articles/treasury-yields-jump-as-oil-prices-rise-73b94106?mod=rss_markets_main",
    "source": "WSJ",
    "time": "2:39 AM",
-   "age_min": 141,
+   "age_min": 156,
    "topic": "Bonds and yields",
    "tone": "bullish",
    "outlets": [
     "WSJ"
    ],
-   "score": 2.18
+   "score": 2.11
+  },
+  {
+   "title": "Nvidia lost the stock market crown. History says that usually ends in a rebound: Chart of the Day",
+   "url": "https://finance.yahoo.com/markets/article/nvidia-lost-the-stock-market-crown-history-says-that-usually-ends-in-a-rebound-chart-of-the-day-110000278.html?.tsrc=rss",
+   "source": "Yahoo Finance",
+   "time": "5:00 AM",
+   "age_min": 15,
+   "topic": "Megacap earnings",
+   "tone": "bearish",
+   "outlets": [
+    "Yahoo Finance"
+   ],
+   "score": 2.09
   },
   {
    "title": "Copper Jumps After U.S. Imposes New Tariff",
    "url": "https://www.wsj.com/finance/commodities-futures/copper-jumps-after-u-s-imposes-new-tariff-ac47ca50?mod=rss_markets_main",
    "source": "WSJ",
    "time": "2:55 AM",
-   "age_min": 125,
+   "age_min": 140,
    "topic": "Trade and tariffs",
    "tone": "neutral",
    "outlets": [
     "WSJ"
    ],
-   "score": 2.03
-  },
-  {
-   "title": "Wheat Set for First Annual Gain Since 2022 on War Disruptions",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-31/wheat-set-for-first-annual-gain-since-2022-on-war-disruptions",
-   "source": "Bloomberg",
-   "time": "11:06 PM",
-   "age_min": 354,
-   "topic": "Geopolitics",
-   "tone": "bearish",
-   "outlets": [
-    "Bloomberg",
-    "Reuters"
-   ],
-   "score": 1.94
-  },
-  {
-   "title": "Oil Jump Weighs on Stocks and Bonds Into Year-End: Markets Wrap",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-30/stock-market-today-dow-s-p-live-updates",
-   "source": "Bloomberg",
-   "time": "3:42 AM",
-   "age_min": 78,
-   "topic": "Oil and energy",
-   "tone": "bullish",
-   "outlets": [
-    "Bloomberg"
-   ],
-   "score": 1.8
-  },
-  {
-   "title": "Yes Bank Shares Fall After SMFG\u2019s $5.7 Billion Control Deal",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-31/japan-s-smfg-to-get-control-of-yes-bank-in-5-7-billion-deal",
-   "source": "Bloomberg",
-   "time": "11:03 PM",
-   "age_min": 357,
-   "topic": "Banks and credit",
-   "tone": "bullish",
-   "outlets": [
-    "Bloomberg",
-    "Reuters",
-    "WSJ"
-   ],
-   "score": 1.75
+   "score": 1.97
   }
  ],
  "news_pool": 196
