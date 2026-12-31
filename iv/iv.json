@@ -1,8 +1,8 @@
 {
  "session": "pre",
  "session_label": "Premarket \u00b7 options open 8:30 AM CT",
- "asof": "2026-12-31T03:30-06:00",
- "asof_label": "3:30 AM CT",
+ "asof": "2026-12-31T03:45-06:00",
+ "asof_label": "3:45 AM CT",
  "session_date": "2026-12-30",
  "regime": {
   "head": "Normal \u00b7 options fairly priced",
@@ -68,7 +68,7 @@
    "sym": "SPY",
    "name": "S&P 500",
    "src": "VIX",
-   "price": 727.03,
+   "price": 727.76,
    "iv": 14.8,
    "iv90": 15.4,
    "hv": 20.2,
@@ -103,21 +103,21 @@
      0.93
     ],
     "w": [
-     15.16,
+     15.17,
      2.08
     ],
     "m": [
-     31.06,
+     31.09,
      4.27
     ]
    },
-   "week": 15.16
+   "week": 15.17
   },
   {
    "sym": "QQQ",
    "name": "Nasdaq-100",
    "src": "VXN",
-   "price": 667.15,
+   "price": 667.89,
    "iv": 21.4,
    "iv90": 22.3,
    "hv": 27.4,
@@ -148,25 +148,25 @@
    "signal": "Neutral",
    "moves": {
     "d": [
-     8.99,
+     9.0,
      1.35
     ],
     "w": [
-     20.11,
+     20.13,
      3.01
     ],
     "m": [
-     41.21,
+     41.26,
      6.18
     ]
    },
-   "week": 20.11
+   "week": 20.13
   },
   {
    "sym": "IWM",
    "name": "Russell 2000",
    "src": "option chain",
-   "price": 261.46,
+   "price": 261.78,
    "iv": 17.9,
    "iv90": 18.4,
    "hv": 18.7,
@@ -194,21 +194,21 @@
      1.13
     ],
     "w": [
-     6.59,
+     6.6,
      2.52
     ],
     "m": [
-     13.51,
+     13.53,
      5.17
     ]
    },
-   "week": 6.59
+   "week": 6.6
   },
   {
    "sym": "TLT",
    "name": "20y+ Treasuries",
    "src": "VXTLT",
-   "price": 78.45,
+   "price": 78.48,
    "iv": 10.8,
    "iv90": 11.4,
    "hv": 8.4,
@@ -257,7 +257,7 @@
    "sym": "GLD",
    "name": "Gold",
    "src": "GVZ",
-   "price": 327.15,
+   "price": 326.52,
    "iv": 25.4,
    "iv90": 24.9,
    "hv": 24.7,
@@ -288,19 +288,19 @@
    "signal": "Sell premium",
    "moves": {
     "d": [
-     5.23,
+     5.22,
      1.6
     ],
     "w": [
-     11.7,
+     11.68,
      3.58
     ],
     "m": [
-     23.99,
+     23.94,
      7.33
     ]
    },
-   "week": 11.7
+   "week": 11.68
   },
   {
    "sym": "XLF",
@@ -711,6 +711,6 @@
   "vix_now": 17.76,
   "vix_close": 16.87,
   "factor": 1.0528,
-  "spy_pre": 727.03
+  "spy_pre": 727.76
  }
 }
