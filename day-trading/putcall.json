@@ -468,12 +468,12 @@
   "biggest": "Jan 15"
  },
  "intraday": {
-  "asof": "2026-12-31T15:00-06:00",
-  "asof_label": "3:00 PM CT",
+  "asof": "2026-12-31T15:05-06:00",
+  "asof_label": "3:05 PM CT",
   "SPY": {
-   "ratio": 1.482,
-   "calls": 5116457.0,
-   "puts": 7582979.0,
+   "ratio": 1.481,
+   "calls": 5171117.0,
+   "puts": 7659954.0,
    "avg20": 0.945,
    "n_hist": 10,
    "rating": 5.1,
@@ -484,9 +484,9 @@
    }
   },
   "QQQ": {
-   "ratio": 1.113,
-   "calls": 3554456.0,
-   "puts": 3955291.0,
+   "ratio": 1.112,
+   "calls": 3597306.0,
+   "puts": 3998879.0,
    "avg20": 1.016,
    "n_hist": 10,
    "rating": 5.1,
@@ -587,6 +587,15 @@
    "qqq_ratio": 1.045,
    "qqq_calls": 3682946.0,
    "qqq_puts": 3850155.0
+  },
+  {
+   "date": "2026-12-31",
+   "spy_ratio": 1.481,
+   "spy_calls": 5171117.0,
+   "spy_puts": 7659954.0,
+   "qqq_ratio": 1.112,
+   "qqq_calls": 3597306.0,
+   "qqq_puts": 3998879.0
   }
  ]
 }
