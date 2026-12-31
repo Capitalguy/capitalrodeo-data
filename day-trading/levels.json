@@ -1,6 +1,6 @@
 {
- "asof": "2026-12-31T04:50-06:00",
- "asof_label": "4:50 AM CT",
+ "asof": "2026-12-31T04:55-06:00",
+ "asof_label": "4:55 AM CT",
  "SPY": {
   "last": 727.88,
   "prev_close": 729.58,
@@ -69,7 +69,7 @@
   }
  },
  "QQQ": {
-  "last": 667.2,
+  "last": 667.23,
   "prev_close": 669.55,
   "chg_pct": -0.35,
   "levels": [
@@ -77,13 +77,13 @@
     "key": "Yesterday high",
     "price": 677.92,
     "group": "prior",
-    "dist_pct": 1.61
+    "dist_pct": 1.6
    },
    {
     "key": "Overnight high",
     "price": 670.05,
     "group": "overnight",
-    "dist_pct": 0.43
+    "dist_pct": 0.42
    },
    {
     "key": "Yesterday close",
@@ -95,7 +95,7 @@
     "key": "Premarket high",
     "price": 668.58,
     "group": "premarket",
-    "dist_pct": 0.21
+    "dist_pct": 0.2
    },
    {
     "key": "Overnight / premarket low",
@@ -114,7 +114,7 @@
    "key": "Premarket high",
    "price": 668.58,
    "group": "premarket",
-   "dist_pct": 0.21
+   "dist_pct": 0.2
   },
   "support": {
    "key": "Overnight / premarket low",
@@ -129,8 +129,8 @@
    "strike": 667.0,
    "straddle": 6.55,
    "move_pct": 0.98,
-   "low": 660.65,
-   "high": 673.75,
+   "low": 660.68,
+   "high": 673.78,
    "quotes": "last quotes from the prior session",
    "model_range_pct": 1.49
   }
@@ -138,14 +138,14 @@
  "vix_term": {
   "vix9d": 14.8,
   "vix9d_prev": 13.08,
-  "vix": 17.68,
+  "vix": 17.63,
   "vix_prev": 16.82,
   "vix3m": 19.12,
   "vix3m_prev": 18.45,
   "vix6m": 21.38,
   "vix6m_prev": 20.96,
-  "ratio_3m": 0.925,
-  "ratio_9d": 0.837,
+  "ratio_3m": 0.922,
+  "ratio_9d": 0.839,
   "rating": 5.4,
   "state": "Normal"
  },
@@ -154,34 +154,34 @@
    {
     "sym": "AVGO",
     "name": "Broadcom",
-    "last": 390.0,
-    "chg_pct": -0.94,
-    "spy_pts": -0.026,
-    "qqq_pts": -0.047
-   },
-   {
-    "sym": "NVDA",
-    "name": "Nvidia",
-    "last": 135.5,
-    "chg_pct": -0.86,
-    "spy_pts": -0.064,
-    "qqq_pts": -0.081
-   },
-   {
-    "sym": "AMZN",
-    "name": "Amazon",
-    "last": 269.5,
-    "chg_pct": -0.86,
-    "spy_pts": -0.034,
-    "qqq_pts": -0.047
+    "last": 389.89,
+    "chg_pct": -0.97,
+    "spy_pts": -0.027,
+    "qqq_pts": -0.048
    },
    {
     "sym": "GOOGL",
     "name": "Alphabet",
-    "last": 279.63,
-    "chg_pct": -0.86,
-    "spy_pts": -0.036,
-    "qqq_pts": -0.056
+    "last": 279.49,
+    "chg_pct": -0.91,
+    "spy_pts": -0.038,
+    "qqq_pts": -0.059
+   },
+   {
+    "sym": "AMZN",
+    "name": "Amazon",
+    "last": 269.67,
+    "chg_pct": -0.8,
+    "spy_pts": -0.032,
+    "qqq_pts": -0.044
+   },
+   {
+    "sym": "NVDA",
+    "name": "Nvidia",
+    "last": 135.6,
+    "chg_pct": -0.78,
+    "spy_pts": -0.059,
+    "qqq_pts": -0.074
    },
    {
     "sym": "META",
