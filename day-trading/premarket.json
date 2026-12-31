@@ -1,6 +1,6 @@
 {
- "asof": "2026-12-31T03:45-06:00",
- "asof_label": "3:45 AM CT",
+ "asof": "2026-12-31T04:00-06:00",
+ "asof_label": "4:00 AM CT",
  "session_date": "2026-12-31",
  "prior_session": "2026-12-30",
  "instruments": {
@@ -17,9 +17,9 @@
    "prev_close": 729.61,
    "exp_gap_pct": null,
    "exp_open": 729.61,
-   "range_pct": 1.1,
-   "range_lo": 725.61,
-   "range_hi": 733.61,
+   "range_pct": 1.09,
+   "range_lo": 725.64,
+   "range_hi": 733.58,
    "gap_fill": null,
    "agreement": 0,
    "groups": {
@@ -67,9 +67,9 @@
    "prev_close": 669.63,
    "exp_gap_pct": null,
    "exp_open": 669.63,
-   "range_pct": 1.5,
-   "range_lo": 664.62,
-   "range_hi": 674.64,
+   "range_pct": 1.49,
+   "range_lo": 664.64,
+   "range_hi": 674.62,
    "gap_fill": null,
    "agreement": 0,
    "groups": {
@@ -125,7 +125,7 @@
    "key": "europe",
    "name": "Europe",
    "dot": "live",
-   "detail": "DAX +0.3%, Euro Stoxx 50 +0.1%, FTSE -0.0%, CAC -0.6%",
+   "detail": "DAX +0.3%, Euro Stoxx 50 +0.1%, FTSE -0.1%, CAC -0.6%",
    "ratings": {
     "SPY": 5.0,
     "QQQ": 5.0
@@ -145,7 +145,7 @@
    "key": "cross",
    "name": "Cross-asset",
    "dot": "live",
-   "detail": "VIX +5.3%, Dollar +0.0%, Bitcoin +5.4%",
+   "detail": "VIX +4.6%, Dollar -0.0%, Bitcoin +5.5%",
    "ratings": {
     "SPY": 7.2,
     "QQQ": 7.2
@@ -194,18 +194,18 @@
   ],
   "feeds": 6
  },
- "vix": 17.76,
+ "vix": 17.64,
  "raw": {
   "^GDAXI": 0.27,
   "^STOXX50E": 0.143,
-  "^FTSE": -0.042,
-  "^FCHI": -0.613,
-  "^VIX": 5.338,
-  "DX-Y.NYB": 0.024,
-  "JPY=X": 0.056,
+  "^FTSE": -0.111,
+  "^FCHI": -0.625,
+  "^VIX": 4.626,
+  "DX-Y.NYB": -0.03,
+  "JPY=X": 0.097,
   "CL=F": null,
   "GC=F": null,
-  "BTC-USD": 5.434,
+  "BTC-USD": 5.49,
   "ZN=F": null,
   "ES=F": null,
   "NQ=F": null,
