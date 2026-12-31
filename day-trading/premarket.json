@@ -1,6 +1,6 @@
 {
- "asof": "2026-12-31T06:45-06:00",
- "asof_label": "6:45 AM CT",
+ "asof": "2026-12-31T07:00-06:00",
+ "asof_label": "7:00 AM CT",
  "session_date": "2026-12-31",
  "prior_session": "2026-12-30",
  "instruments": {
@@ -18,8 +18,8 @@
    "exp_gap_pct": null,
    "exp_open": 729.61,
    "range_pct": 1.1,
-   "range_lo": 725.58,
-   "range_hi": 733.64,
+   "range_lo": 725.59,
+   "range_hi": 733.63,
    "gap_fill": null,
    "agreement": 0,
    "groups": {
@@ -68,8 +68,8 @@
    "exp_gap_pct": null,
    "exp_open": 669.63,
    "range_pct": 1.5,
-   "range_lo": 664.59,
-   "range_hi": 674.67,
+   "range_lo": 664.6,
+   "range_hi": 674.66,
    "gap_fill": null,
    "agreement": 0,
    "groups": {
@@ -145,7 +145,7 @@
    "key": "cross",
    "name": "Cross-asset",
    "dot": "live",
-   "detail": "VIX +6.4%, Dollar +0.1%, Bitcoin +5.8%",
+   "detail": "VIX +6.0%, Dollar +0.1%, Bitcoin +5.8%",
    "ratings": {
     "SPY": 7.4,
     "QQQ": 7.4
@@ -166,10 +166,10 @@
    "name": "Headlines (B)",
    "dot": "live",
    "ratings": {
-    "SPY": 6.3,
-    "QQQ": 6.3
+    "SPY": 6.6,
+    "QQQ": 6.6
    },
-   "detail": "40 headlines \u00b7 13 positive, 12 negative \u00b7 themes: Geopolitics, Oil and energy, Tech and AI",
+   "detail": "42 headlines \u00b7 15 positive, 12 negative \u00b7 themes: Geopolitics, Oil and energy, Tech and AI",
    "in_score": false
   },
   {
@@ -182,11 +182,11 @@
   }
  ],
  "news": {
-  "n": 40,
-  "pos": 13,
+  "n": 42,
+  "pos": 15,
   "neg": 12,
-  "net": 0.027,
-  "rating": 6.3,
+  "net": 0.038,
+  "rating": 6.6,
   "themes": [
    "Geopolitics",
    "Oil and energy",
@@ -194,18 +194,18 @@
   ],
   "feeds": 6
  },
- "vix": 17.94,
+ "vix": 17.88,
  "raw": {
   "^GDAXI": 0.27,
   "^STOXX50E": 0.143,
   "^FTSE": -0.002,
-  "^FCHI": -0.477,
-  "^VIX": 6.406,
-  "DX-Y.NYB": 0.094,
-  "JPY=X": 0.102,
+  "^FCHI": -0.452,
+  "^VIX": 6.05,
+  "DX-Y.NYB": 0.061,
+  "JPY=X": 0.112,
   "CL=F": null,
   "GC=F": null,
-  "BTC-USD": 5.751,
+  "BTC-USD": 5.832,
   "ZN=F": null,
   "ES=F": null,
   "NQ=F": null,
