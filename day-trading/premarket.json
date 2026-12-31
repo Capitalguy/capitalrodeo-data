@@ -1,13 +1,13 @@
 {
- "asof": "2026-12-31T07:30-06:00",
- "asof_label": "7:30 AM CT",
+ "asof": "2026-12-31T07:45-06:00",
+ "asof_label": "7:45 AM CT",
  "session_date": "2026-12-31",
  "prior_session": "2026-12-30",
  "instruments": {
   "SPY": {
    "rating": 5.5,
    "raw_rating": 5.5,
-   "mood": 5.4,
+   "mood": 5.5,
    "mood_label": "Neutral",
    "split": false,
    "pulled": false,
@@ -17,16 +17,16 @@
    "prev_close": 729.61,
    "exp_gap_pct": null,
    "exp_open": 729.61,
-   "range_pct": 1.1,
-   "range_lo": 725.59,
-   "range_hi": 733.63,
+   "range_pct": 1.11,
+   "range_lo": 725.58,
+   "range_hi": 733.64,
    "gap_fill": null,
    "agreement": 0,
    "groups": {
     "asia": 6.3,
     "europe": 5.4,
     "futures": 5.5,
-    "cross": 7.5,
+    "cross": 7.6,
     "yesterday": 2.8
    },
    "yday": {
@@ -57,7 +57,7 @@
   "QQQ": {
    "rating": 5.5,
    "raw_rating": 5.5,
-   "mood": 5.6,
+   "mood": 5.7,
    "mood_label": "Neutral",
    "split": false,
    "pulled": false,
@@ -68,15 +68,15 @@
    "exp_gap_pct": null,
    "exp_open": 669.63,
    "range_pct": 1.5,
-   "range_lo": 664.6,
-   "range_hi": 674.66,
+   "range_lo": 664.59,
+   "range_hi": 674.67,
    "gap_fill": null,
    "agreement": 0,
    "groups": {
     "asia": 6.3,
     "europe": 5.4,
     "futures": 5.5,
-    "cross": 7.5,
+    "cross": 7.6,
     "yesterday": 3.5
    },
    "yday": {
@@ -145,10 +145,10 @@
    "key": "cross",
    "name": "Cross-asset",
    "dot": "live",
-   "detail": "VIX +6.3%, Dollar +0.1%, Bitcoin +5.5%",
+   "detail": "VIX +6.5%, Dollar +0.2%, Bitcoin +5.5%",
    "ratings": {
-    "SPY": 7.5,
-    "QQQ": 7.5
+    "SPY": 7.6,
+    "QQQ": 7.6
    }
   },
   {
@@ -166,10 +166,10 @@
    "name": "Headlines (B)",
    "dot": "live",
    "ratings": {
-    "SPY": 6.1,
-    "QQQ": 6.1
+    "SPY": 5.6,
+    "QQQ": 5.6
    },
-   "detail": "41 headlines \u00b7 14 positive, 9 negative \u00b7 themes: Trade and tariffs, Geopolitics, Oil and energy",
+   "detail": "41 headlines \u00b7 13 positive, 9 negative \u00b7 themes: Trade and tariffs, Geopolitics, Oil and energy",
    "in_score": false
   },
   {
@@ -183,10 +183,10 @@
  ],
  "news": {
   "n": 41,
-  "pos": 14,
+  "pos": 13,
   "neg": 9,
-  "net": 0.019,
-  "rating": 6.1,
+  "net": 0.003,
+  "rating": 5.6,
   "themes": [
    "Trade and tariffs",
    "Geopolitics",
@@ -194,18 +194,18 @@
   ],
   "feeds": 6
  },
- "vix": 17.9,
+ "vix": 17.95,
  "raw": {
   "^GDAXI": 0.27,
   "^STOXX50E": 0.143,
   "^FTSE": -0.008,
   "^FCHI": -0.281,
-  "^VIX": 6.287,
-  "DX-Y.NYB": 0.136,
-  "JPY=X": 0.162,
+  "^VIX": 6.465,
+  "DX-Y.NYB": 0.182,
+  "JPY=X": 0.199,
   "CL=F": null,
   "GC=F": null,
-  "BTC-USD": 5.51,
+  "BTC-USD": 5.473,
   "ZN=F": null,
   "ES=F": null,
   "NQ=F": null,
