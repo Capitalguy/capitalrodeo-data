@@ -1,6 +1,6 @@
 {
- "asof": "2026-12-31T02:30-06:00",
- "asof_label": "2:30 AM CT",
+ "asof": "2026-12-31T02:45-06:00",
+ "asof_label": "2:45 AM CT",
  "session_date": "2026-12-31",
  "prior_session": "2026-12-30",
  "instruments": {
@@ -17,9 +17,9 @@
    "prev_close": 729.61,
    "exp_gap_pct": null,
    "exp_open": 729.61,
-   "range_pct": 1.09,
-   "range_lo": 725.64,
-   "range_hi": 733.58,
+   "range_pct": 1.08,
+   "range_lo": 725.66,
+   "range_hi": 733.56,
    "gap_fill": null,
    "agreement": 0,
    "groups": {
@@ -68,8 +68,8 @@
    "exp_gap_pct": null,
    "exp_open": 669.63,
    "range_pct": 1.49,
-   "range_lo": 664.64,
-   "range_hi": 674.62,
+   "range_lo": 664.65,
+   "range_hi": 674.61,
    "gap_fill": null,
    "agreement": 0,
    "groups": {
@@ -145,7 +145,7 @@
    "key": "cross",
    "name": "Cross-asset",
    "dot": "live",
-   "detail": "VIX +4.5%, Dollar +0.2%, Bitcoin +6.0%",
+   "detail": "VIX +4.0%, Dollar +0.2%, Bitcoin +5.9%",
    "ratings": {
     "SPY": 7.8,
     "QQQ": 7.8
@@ -166,10 +166,10 @@
    "name": "Headlines (B)",
    "dot": "live",
    "ratings": {
-    "SPY": 3.6,
-    "QQQ": 3.6
+    "SPY": 4.2,
+    "QQQ": 4.2
    },
-   "detail": "43 headlines \u00b7 13 positive, 17 negative \u00b7 themes: Tech and AI, Fed and rates, Trade and tariffs",
+   "detail": "42 headlines \u00b7 14 positive, 16 negative \u00b7 themes: Tech and AI, Fed and rates, Trade and tariffs",
    "in_score": false
   },
   {
@@ -182,11 +182,11 @@
   }
  ],
  "news": {
-  "n": 43,
-  "pos": 13,
-  "neg": 17,
-  "net": -0.066,
-  "rating": 3.6,
+  "n": 42,
+  "pos": 14,
+  "neg": 16,
+  "net": -0.046,
+  "rating": 4.2,
   "themes": [
    "Tech and AI",
    "Fed and rates",
@@ -194,18 +194,18 @@
   ],
   "feeds": 6
  },
- "vix": 17.62,
+ "vix": 17.54,
  "raw": {
   "^GDAXI": 0.27,
   "^STOXX50E": 0.143,
-  "^FTSE": 0.086,
-  "^FCHI": -0.572,
-  "^VIX": 4.508,
-  "DX-Y.NYB": 0.199,
-  "JPY=X": 0.076,
+  "^FTSE": 0.062,
+  "^FCHI": -0.623,
+  "^VIX": 4.033,
+  "DX-Y.NYB": 0.173,
+  "JPY=X": 0.11,
   "CL=F": null,
   "GC=F": null,
-  "BTC-USD": 6.036,
+  "BTC-USD": 5.888,
   "ZN=F": null,
   "ES=F": null,
   "NQ=F": null,
