@@ -1,8 +1,8 @@
 {
- "asof": "2026-12-31T10:50-06:00",
- "asof_label": "10:50 AM CT",
+ "asof": "2026-12-31T10:55-06:00",
+ "asof_label": "10:55 AM CT",
  "session_date": "2026-12-31",
- "minutes": 145,
+ "minutes": 150,
  "instruments": {
   "SPY": {
    "rating": 1.0,
@@ -10,24 +10,24 @@
    "day_type": "Trend day down",
    "call": 5.5,
    "follow": null,
-   "last": 721.11,
+   "last": 720.77,
    "open": 728.3,
-   "vwap": 724.6,
+   "vwap": 724.53,
    "or_high": 729.15,
    "or_low": 724.81,
-   "day_pct": -1.16,
-   "since_open_pct": -0.99,
+   "day_pct": -1.21,
+   "since_open_pct": -1.03,
    "gap_pct": -0.18,
    "pace": 1.0,
    "signals": {
-    "vwap": -0.922,
+    "vwap": -0.89,
     "or": -1.0,
     "breadth": -1.0,
-    "lead": -0.622,
-    "risk": -0.419,
-    "fear": -0.558,
-    "volume": 0.004,
-    "rates": -0.531,
+    "lead": -0.604,
+    "risk": -0.455,
+    "fear": -0.501,
+    "volume": 0.006,
+    "rates": -0.554,
     "morning": -1.0
    }
   },
@@ -37,24 +37,24 @@
    "day_type": "Trend day down",
    "call": 5.5,
    "follow": null,
-   "last": 659.24,
+   "last": 658.78,
    "open": 668.35,
-   "vwap": 664.63,
+   "vwap": 664.57,
    "or_high": 669.53,
    "or_low": 664.1,
-   "day_pct": -1.54,
-   "since_open_pct": -1.36,
+   "day_pct": -1.61,
+   "since_open_pct": -1.43,
    "gap_pct": -0.18,
-   "pace": 1.2,
+   "pace": 1.19,
    "signals": {
-    "vwap": -0.914,
+    "vwap": -0.869,
     "or": -1.0,
     "breadth": -1.0,
     "lead": -1.0,
-    "risk": -0.419,
-    "fear": -0.558,
-    "volume": -0.4,
-    "rates": -0.531,
+    "risk": -0.455,
+    "fear": -0.501,
+    "volume": -0.38,
+    "rates": -0.554,
     "morning": -1.0
    }
   }
@@ -65,10 +65,10 @@
    "name": "VWAP",
    "dot": "live",
    "ratings": {
-    "SPY": 1.4,
-    "QQQ": 1.4
+    "SPY": 1.5,
+    "QQQ": 1.6
    },
-   "detail": "SPY: Below VWAP 724.60 (-0.48%), VWAP falling \u00b7 QQQ below"
+   "detail": "SPY: Below VWAP 724.53 (-0.52%), VWAP falling \u00b7 QQQ below"
   },
   {
    "key": "or",
@@ -88,37 +88,37 @@
     "SPY": 1.0,
     "QQQ": 1.0
    },
-   "detail": "0 of 11 sectors and 4 of the top 50 holdings green"
+   "detail": "0 of 11 sectors and 3 of the top 50 holdings green"
   },
   {
    "key": "lead",
    "name": "Leadership",
    "dot": "live",
    "ratings": {
-    "SPY": 2.7,
+    "SPY": 2.8,
     "QQQ": 1.0
    },
-   "detail": "RSP +0.04% vs SPY, IWM -0.13% vs SPY \u00b7 QQQ -0.38% vs SPY"
+   "detail": "RSP +0.05% vs SPY, IWM -0.13% vs SPY \u00b7 QQQ -0.40% vs SPY"
   },
   {
    "key": "risk",
    "name": "Risk appetite",
    "dot": "live",
    "ratings": {
-    "SPY": 3.6,
-    "QQQ": 3.6
+    "SPY": 3.5,
+    "QQQ": 3.5
    },
-   "detail": "Tech, financials, discretionary -1.03% vs utilities, staples, health care -0.52% since open"
+   "detail": "Tech, financials, discretionary -1.09% vs utilities, staples, health care -0.55% since open"
   },
   {
    "key": "fear",
    "name": "Fear",
    "dot": "live",
    "ratings": {
-    "SPY": 3.0,
-    "QQQ": 3.0
+    "SPY": 3.2,
+    "QQQ": 3.2
    },
-   "detail": "VIX 18.80, +6.7% since open"
+   "detail": "VIX 18.68, +6.0% since open"
   },
   {
    "key": "volume",
@@ -126,19 +126,19 @@
    "dot": "live",
    "ratings": {
     "SPY": 5.5,
-    "QQQ": 3.7
+    "QQQ": 3.8
    },
-   "detail": "SPY 100% of normal for this time \u00b7 QQQ 120% of normal for this time"
+   "detail": "SPY 100% of normal for this time \u00b7 QQQ 119% of normal for this time"
   },
   {
    "key": "rates",
    "name": "Rates and dollar",
    "dot": "live",
    "ratings": {
-    "SPY": 3.1,
-    "QQQ": 3.1
+    "SPY": 3.0,
+    "QQQ": 3.0
    },
-   "detail": "10-yr +5.3 bp, dollar +0.32% since open"
+   "detail": "10-yr +5.3 bp, dollar +0.35% since open"
   },
   {
    "key": "morning",
@@ -148,8 +148,8 @@
     "SPY": 1.0,
     "QQQ": 1.0
    },
-   "detail": "SPY: Premarket call 5.5 \u00b7 no clear morning lean \u00b7 -0.99% since open \u00b7 QQQ -1.36%"
+   "detail": "SPY: Premarket call 5.5 \u00b7 no clear morning lean \u00b7 -1.03% since open \u00b7 QQQ -1.43%"
   }
  ],
- "next_update": "10:55 AM CT"
+ "next_update": "11:00 AM CT"
 }
