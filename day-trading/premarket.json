@@ -1,6 +1,6 @@
 {
- "asof": "2026-12-31T08:15-06:00",
- "asof_label": "8:15 AM CT",
+ "asof": "2026-12-31T08:30-06:00",
+ "asof_label": "8:30 AM CT",
  "session_date": "2026-12-31",
  "prior_session": "2026-12-30",
  "instruments": {
@@ -18,15 +18,15 @@
    "exp_gap_pct": null,
    "exp_open": 729.61,
    "range_pct": 1.09,
-   "range_lo": 725.63,
-   "range_hi": 733.59,
+   "range_lo": 725.65,
+   "range_hi": 733.57,
    "gap_fill": null,
    "agreement": 0,
    "groups": {
     "asia": 6.3,
     "europe": 5.4,
     "futures": 5.5,
-    "cross": 7.7,
+    "cross": 7.8,
     "yesterday": 2.8
    },
    "yday": {
@@ -68,15 +68,15 @@
    "exp_gap_pct": null,
    "exp_open": 669.63,
    "range_pct": 1.49,
-   "range_lo": 664.63,
-   "range_hi": 674.63,
+   "range_lo": 664.65,
+   "range_hi": 674.61,
    "gap_fill": null,
    "agreement": 0,
    "groups": {
     "asia": 6.3,
     "europe": 5.4,
     "futures": 5.5,
-    "cross": 7.7,
+    "cross": 7.8,
     "yesterday": 3.5
    },
    "yday": {
@@ -145,10 +145,10 @@
    "key": "cross",
    "name": "Cross-asset",
    "dot": "live",
-   "detail": "VIX +4.9%, Dollar +0.1%, Bitcoin +5.7%",
+   "detail": "VIX +4.2%, Dollar +0.2%, Bitcoin +5.5%",
    "ratings": {
-    "SPY": 7.7,
-    "QQQ": 7.7
+    "SPY": 7.8,
+    "QQQ": 7.8
    }
   },
   {
@@ -166,10 +166,10 @@
    "name": "Headlines (B)",
    "dot": "live",
    "ratings": {
-    "SPY": 6.0,
-    "QQQ": 6.0
+    "SPY": 7.0,
+    "QQQ": 7.0
    },
-   "detail": "41 headlines \u00b7 16 positive, 10 negative \u00b7 themes: Trade and tariffs, Geopolitics, Oil and energy",
+   "detail": "40 headlines \u00b7 16 positive, 8 negative \u00b7 themes: Trade and tariffs, Geopolitics, Tech and AI",
    "in_score": false
   },
   {
@@ -182,30 +182,30 @@
   }
  ],
  "news": {
-  "n": 41,
+  "n": 40,
   "pos": 16,
-  "neg": 10,
-  "net": 0.016,
-  "rating": 6.0,
+  "neg": 8,
+  "net": 0.053,
+  "rating": 7.0,
   "themes": [
    "Trade and tariffs",
    "Geopolitics",
-   "Oil and energy"
+   "Tech and AI"
   ],
   "feeds": 6
  },
- "vix": 17.67,
+ "vix": 17.57,
  "raw": {
   "^GDAXI": 0.27,
   "^STOXX50E": 0.143,
   "^FTSE": -0.008,
   "^FCHI": -0.281,
-  "^VIX": 4.864,
-  "DX-Y.NYB": 0.123,
-  "JPY=X": 0.191,
+  "^VIX": 4.211,
+  "DX-Y.NYB": 0.168,
+  "JPY=X": 0.222,
   "CL=F": null,
   "GC=F": null,
-  "BTC-USD": 5.715,
+  "BTC-USD": 5.509,
   "ZN=F": null,
   "ES=F": null,
   "NQ=F": null,
@@ -215,5 +215,6 @@
   "000001.SS": 0.765,
   "^KS11": 0.0
  },
- "frozen": false
+ "frozen": true,
+ "frozen_label": "Call frozen at the open"
 }
